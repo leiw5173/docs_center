@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "scope": "directory",
+      "target": "competition/竞赛教程",
+      "language": "zh",
+      "reason": "竞赛教程面向中文参赛者。"
+    },
+    {
+      "scope": "directory",
+      "target": "hardware/key_stone/k1/k1_docs/k1_usermanual",
+      "language": "en",
+      "reason": "K1 芯片用户手册以英文发布。"
+    },
+    {
+      "scope": "directory",
+      "target": "hardware/key_stone/k3/k3_docs/k3_usermanual",
+      "language": "en",
+      "reason": "K3 芯片用户手册以英文发布。"
+    }
+  ]
+}
