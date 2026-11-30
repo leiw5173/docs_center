@@ -91,14 +91,18 @@ test('Quick Start overview points at the approved repository Markdown', () => {
     for (const group of children.zh.get('teaching')) assert.ok(page.includes(`## ${group.title}`));
 });
 
-test('human catalog contains just the bilingual directory and links its GitHub sources', () => {
+test('human catalog keeps the bilingual directory and collapses its linked top-level sections', () => {
     const doc = fs.readFileSync(path.join(root, 'docs/category-catalog.md'), 'utf8');
     assert.deepEqual(doc.match(/^#+ .+$/gm), ['# 文档中心目录表', '## 中文', '## English']);
-    const rendered = new MarkdownIt().parse(doc, {});
-    assert.equal(rendered.filter(token => token.type === 'list_item_open').length, navigation.zh.size + navigation.en.size);
-    assert.match(doc, /\[快速上手\]\(\.\.\/zh\/teaching\.md\)/);
+    const rendered = new MarkdownIt({ html: true }).parse(doc, {});
+    const sections = ['zh', 'en'].flatMap(lang => children[lang].get(null).filter(entry => children[lang].has(entry.id)));
+    const listItems = rendered.filter(token => token.type === 'list_item_open').length;
+    assert.equal(doc.match(/^<details>$/gm).length, sections.length);
+    assert.equal(doc.match(/^<summary>/gm).length, sections.length);
+    assert.equal(listItems + sections.length, navigation.zh.size + navigation.en.size);
+    assert.match(doc, /<summary><a href="\.\.\/zh\/teaching\.md">快速上手<\/a><\/summary>/);
     assert.match(doc, /\[Bianbu\]\(https:\/\/github\.com\/spacemit-com\/docs-bianbu\/blob\/main\/zh\/root_overview\.md\)/);
     assert.match(doc, /\[使用手册\]\(https:\/\/github\.com\/spacemit-com\/docs-tool\/tree\/main\/zh\/user_guide\)/);
-    assert.match(doc, /^- Get Started（待至少一个下级文档发布）$/m);
+    assert.match(doc, /^<summary>Get Started（待至少一个下级文档发布）<\/summary>$/m);
     assert.match(doc, /\/docs-ai\/blob\/[a-f0-9]{40}\/zh\/application_tools\/langchain\.md\)（历史版本）/);
 });

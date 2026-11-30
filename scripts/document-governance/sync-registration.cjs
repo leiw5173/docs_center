@@ -22,6 +22,8 @@ const escape = text => text.replace(/[\\\[\]_*\x60]/g, '\\$&')
     .replace(/^(\d{1,9})([.)])(?=\s|$)/, '$1\\$2')
     .replace(/^([+#-])(?=\s|$)/, '\\$1')
     .replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const escapeHtml = text => text.replace(/[&<>"]/g, char =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]);
 const segment = part => encodeURIComponent(part).replace(/[!'()*]/g, char =>
     '%' + char.charCodeAt(0).toString(16).toUpperCase());
 const encodePath = file => file.split('/').map(segment).join('/');
@@ -86,19 +88,33 @@ function governanceIndexes() {
 
 function renderNavigation() {
     const output = ['# 文档中心目录表', ''];
+    const suffix = entry => [
+        entry.showWhen ? `（${conditions[entry.showWhen]}）` : '',
+        binding(entry)?.githubRevision ? '（历史版本）' : '',
+    ].join('');
     for (const [language, name] of [['zh', '中文'], ['en', 'English']]) {
         const tree = children[language];
         const render = (entry, depth) => {
             const title = escape(entry.title);
             const link = directoryLink(entry, tree);
-            const status = entry.showWhen ? `（${conditions[entry.showWhen]}）` : '';
-            const history = binding(entry)?.githubRevision ? '（历史版本）' : '';
-            output.push(`${'  '.repeat(depth)}- ${link ? `[${title}](${link})` : title}${status}${history}`);
+            output.push(`${'  '.repeat(depth)}- ${link ? `[${title}](${link})` : title}${suffix(entry)}`);
             for (const child of tree.get(entry.id) || []) render(child, depth + 1);
         };
         output.push(`## ${name}`, '');
-        for (const entry of tree.get(null)) render(entry, 0);
-        output.push('');
+        for (const entry of tree.get(null)) {
+            const subdirectories = tree.get(entry.id);
+            if (!subdirectories?.length) {
+                render(entry, 0);
+                output.push('');
+                continue;
+            }
+            const title = escapeHtml(entry.title);
+            const link = directoryLink(entry, tree);
+            const summary = link ? `<a href="${escapeHtml(link)}">${title}</a>` : title;
+            output.push('<details>', `<summary>${summary}${escapeHtml(suffix(entry))}</summary>`, '');
+            for (const child of subdirectories) render(child, 0);
+            output.push('', '</details>', '');
+        }
     }
     return output.join('\n');
 }
