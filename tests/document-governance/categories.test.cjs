@@ -4,6 +4,7 @@ const { execFileSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const yaml = require('js-yaml');
+const MarkdownIt = require('markdown-it');
 const { activeTargets, catalog, children, directoryTargets, label, loadCategories, navigation } =
     require('../../scripts/document-governance/categories.cjs');
 
@@ -93,7 +94,8 @@ test('Quick Start overview points at the approved repository Markdown', () => {
 test('human catalog contains just the bilingual directory and links its GitHub sources', () => {
     const doc = fs.readFileSync(path.join(root, 'docs/category-catalog.md'), 'utf8');
     assert.deepEqual(doc.match(/^#+ .+$/gm), ['# 文档中心目录表', '## 中文', '## English']);
-    assert.equal(doc.match(/^ *- /gm).length, navigation.zh.size + navigation.en.size);
+    const rendered = new MarkdownIt().parse(doc, {});
+    assert.equal(rendered.filter(token => token.type === 'list_item_open').length, navigation.zh.size + navigation.en.size);
     assert.match(doc, /\[快速上手\]\(\.\.\/zh\/teaching\.md\)/);
     assert.match(doc, /\[Bianbu\]\(https:\/\/github\.com\/spacemit-com\/docs-bianbu\/blob\/main\/zh\/root_overview\.md\)/);
     assert.match(doc, /\[使用手册\]\(https:\/\/github\.com\/spacemit-com\/docs-tool\/tree\/main\/zh\/user_guide\)/);

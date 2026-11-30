@@ -18,7 +18,10 @@ function formWithTargets(targets) {
     return yaml.dump(form, { lineWidth: 120, noRefs: true });
 }
 
-const escape = text => text.replace(/[\\\[\]_*\x60]/g, '\\$&').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const escape = text => text.replace(/[\\\[\]_*\x60]/g, '\\$&')
+    .replace(/^(\d{1,9})([.)])(?=\s|$)/, '$1\\$2')
+    .replace(/^([+#-])(?=\s|$)/, '\\$1')
+    .replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const segment = part => encodeURIComponent(part).replace(/[!'()*]/g, char =>
     '%' + char.charCodeAt(0).toString(16).toUpperCase());
 const encodePath = file => file.split('/').map(segment).join('/');
