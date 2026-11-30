@@ -11517,7 +11517,8 @@
             "language": "zh",
             "sourcePath": "ai/application_tools/langchain.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "zh/application_tools/langchain.md"
+            "repositoryPath": "zh/application_tools/langchain.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11533,7 +11534,8 @@
             "language": "en",
             "sourcePath": "ai/application_tools/langchain.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "en/application_tools/langchain.md"
+            "repositoryPath": "en/application_tools/langchain.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11555,7 +11557,8 @@
             "language": "zh",
             "sourcePath": "ai/application_tools/ollama.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "zh/application_tools/ollama.md"
+            "repositoryPath": "zh/application_tools/ollama.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11571,7 +11574,8 @@
             "language": "en",
             "sourcePath": "ai/application_tools/ollama.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "en/application_tools/ollama.md"
+            "repositoryPath": "en/application_tools/ollama.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11593,7 +11597,8 @@
             "language": "zh",
             "sourcePath": "ai/application_tools/localai.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "zh/application_tools/localai.md"
+            "repositoryPath": "zh/application_tools/localai.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11609,7 +11614,8 @@
             "language": "en",
             "sourcePath": "ai/application_tools/localai.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "en/application_tools/localai.md"
+            "repositoryPath": "en/application_tools/localai.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11631,7 +11637,8 @@
             "language": "zh",
             "sourcePath": "ai/application_tools/openwebui.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "zh/application_tools/openwebui.md"
+            "repositoryPath": "zh/application_tools/openwebui.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11647,7 +11654,8 @@
             "language": "en",
             "sourcePath": "ai/application_tools/openwebui.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "en/application_tools/openwebui.md"
+            "repositoryPath": "en/application_tools/openwebui.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11669,7 +11677,8 @@
             "language": "zh",
             "sourcePath": "ai/application_tools/llamaindex.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "zh/application_tools/llamaindex.md"
+            "repositoryPath": "zh/application_tools/llamaindex.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -11685,7 +11694,8 @@
             "language": "en",
             "sourcePath": "ai/application_tools/llamaindex.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "en/application_tools/llamaindex.md"
+            "repositoryPath": "en/application_tools/llamaindex.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -14510,7 +14520,8 @@
             "language": "zh",
             "sourcePath": "ai/application_tools/openwebui.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "zh/application_tools/openwebui.md"
+            "repositoryPath": "zh/application_tools/openwebui.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -14526,7 +14537,8 @@
             "language": "en",
             "sourcePath": "ai/application_tools/openwebui.md",
             "repository": "spacemit-com/docs-ai",
-            "repositoryPath": "en/application_tools/openwebui.md"
+            "repositoryPath": "en/application_tools/openwebui.md",
+            "githubRevision": "2d6945a210bee66ab17f44d179e4712b222ba4d7"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -15176,7 +15188,8 @@
             "language": "zh",
             "sourcePath": "software/SDK/ros/k3/03-参考方案/3.3-机械臂/3.3.4-摇骰子游戏.md",
             "repository": "spacemit-com/docs-ros",
-            "repositoryPath": "zh/k3/03-参考方案/3.3-机械臂/3.3.4-摇骰子游戏.md"
+            "repositoryPath": "zh/k3/03-参考方案/3.3-机械臂/3.3.4-摇骰子游戏.md",
+            "githubRevision": "b271f839ce838ed37ee5d287d67429e337f424b4"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -16702,7 +16715,8 @@
             "language": "zh",
             "sourcePath": "software/SDK/ros/k3/05-机器人开发/5.2-运动控制/5.2.3-夹爪控制.md",
             "repository": "spacemit-com/docs-ros",
-            "repositoryPath": "zh/k3/05-机器人开发/5.2-运动控制/5.2.3-夹爪控制.md"
+            "repositoryPath": "zh/k3/05-机器人开发/5.2-运动控制/5.2.3-夹爪控制.md",
+            "githubRevision": "b271f839ce838ed37ee5d287d67429e337f424b4"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -16740,7 +16754,8 @@
             "language": "zh",
             "sourcePath": "software/SDK/ros/k3/05-机器人开发/5.2-运动控制/5.2.4-机械臂控制.md",
             "repository": "spacemit-com/docs-ros",
-            "repositoryPath": "zh/k3/05-机器人开发/5.2-运动控制/5.2.4-机械臂控制.md"
+            "repositoryPath": "zh/k3/05-机器人开发/5.2-运动控制/5.2.4-机械臂控制.md",
+            "githubRevision": "b271f839ce838ed37ee5d287d67429e337f424b4"
           },
           "placement": "primary",
           "legacyNavIds": [
@@ -16778,7 +16793,8 @@
             "language": "zh",
             "sourcePath": "software/SDK/ros/k3/05-机器人开发/5.2-运动控制/5.2.5-机械臂组件控制.md",
             "repository": "spacemit-com/docs-ros",
-            "repositoryPath": "zh/k3/05-机器人开发/5.2-运动控制/5.2.5-机械臂组件控制.md"
+            "repositoryPath": "zh/k3/05-机器人开发/5.2-运动控制/5.2.5-机械臂组件控制.md",
+            "githubRevision": "b271f839ce838ed37ee5d287d67429e337f424b4"
           },
           "placement": "primary",
           "legacyNavIds": [

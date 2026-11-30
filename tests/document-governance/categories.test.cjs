@@ -89,3 +89,14 @@ test('Quick Start overview points at the approved repository Markdown', () => {
     const page = fs.readFileSync(path.join(root, source.repositoryPath), 'utf8');
     for (const group of children.zh.get('teaching')) assert.ok(page.includes(`## ${group.title}`));
 });
+
+test('human catalog contains just the bilingual directory and links its GitHub sources', () => {
+    const doc = fs.readFileSync(path.join(root, 'docs/category-catalog.md'), 'utf8');
+    assert.deepEqual(doc.match(/^#+ .+$/gm), ['# 文档中心目录表', '## 中文', '## English']);
+    assert.equal(doc.match(/^ *- /gm).length, navigation.zh.size + navigation.en.size);
+    assert.match(doc, /\[快速上手\]\(\.\.\/zh\/teaching\.md\)/);
+    assert.match(doc, /\[Bianbu\]\(https:\/\/github\.com\/spacemit-com\/docs-bianbu\/blob\/main\/zh\/root_overview\.md\)/);
+    assert.match(doc, /\[使用手册\]\(https:\/\/github\.com\/spacemit-com\/docs-tool\/tree\/main\/zh\/user_guide\)/);
+    assert.match(doc, /^- Get Started（待至少一个下级文档发布）$/m);
+    assert.match(doc, /\/docs-ai\/blob\/[a-f0-9]{40}\/zh\/application_tools\/langchain\.md\)（历史版本）/);
+});

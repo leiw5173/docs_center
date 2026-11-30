@@ -2,10 +2,12 @@ const fs = require('node:fs');
 const path = require('node:path');
 const yaml = require('js-yaml');
 const { activeTargets, catalog, children, directoryTargets, label, navigation } = require('./categories.cjs');
+const { repositories } = require('../../document-center/registry.json');
 
 const root = path.resolve(__dirname, '../..');
 const formFile = path.join(root, '.github/ISSUE_TEMPLATE/document-registration.yml');
 const docFile = path.join(root, 'docs/category-catalog.md');
+const branches = new Map(repositories.map(({ repository, branch }) => [repository.toLowerCase(), branch]));
 const formText = fs.readFileSync(formFile, 'utf8');
 const form = yaml.load(formText);
 const field = form.body.find(entry => entry.id === 'category');
@@ -16,24 +18,11 @@ function formWithTargets(targets) {
     return yaml.dump(form, { lineWidth: 120, noRefs: true });
 }
 
-function replaceSection(doc, name, content) {
-    const start = `<!-- ${name}:start -->`;
-    const end = `<!-- ${name}:end -->`;
-    if (doc.split(start).length !== 2 || doc.split(end).length !== 2 || doc.indexOf(start) > doc.indexOf(end)) {
-        throw Error(`Missing or invalid category catalog markers: ${name}`);
-    }
-    return doc.slice(0, doc.indexOf(start) + start.length) + '\n\n' + content + '\n\n' + doc.slice(doc.indexOf(end));
-}
-
-function targetsTable(targets) {
-    return [
-        '| 目标分类 | 栏目 | 目录节点 ID |',
-        '| --- | --- | --- |',
-        ...targets.map(target => `| ${label(target)} | ${target.path[0]} | \`${target.id}\` |`),
-    ].join('\n');
-}
-
 const escape = text => text.replace(/[\\\[\]_*\x60]/g, '\\$&').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const segment = part => encodeURIComponent(part).replace(/[!'()*]/g, char =>
+    '%' + char.charCodeAt(0).toString(16).toUpperCase());
+const encodePath = file => file.split('/').map(segment).join('/');
+const binding = entry => entry.overviewSource || entry.source;
 const conditions = {
     'source-published': '待对应语言正文发布',
     'child-published': '待至少一个下级文档发布',
@@ -43,6 +32,39 @@ const languageIndexText = {
     zh: ['分类概述', '从下面各栏目的概述进入对应文档。'],
     en: ['Category overviews', 'Open a category overview to find its documentation.'],
 };
+
+function sourceLink(source, kind) {
+    const repository = source.repository.toLowerCase();
+    const file = encodePath(source.repositoryPath);
+    if (repository === catalog.governanceRepository.toLowerCase()) return '../' + file;
+    const origin = 'https://github.com/' + source.repository;
+    const ref = source.githubRevision || branches.get(repository);
+    return ref ? `${origin}/${kind}/${segment(ref)}/${file}` : origin;
+}
+
+function directoryLink(entry, tree) {
+    const source = binding(entry);
+    if (source) return sourceLink(source, 'blob');
+    if (entry.kind !== 'directory') return null;
+
+    const pending = [...(tree.get(entry.id) || [])];
+    const descendants = [];
+    for (const child of pending) {
+        const childSource = binding(child);
+        if (childSource) descendants.push(childSource);
+        pending.push(...(tree.get(child.id) || []));
+    }
+    const first = descendants[0];
+    if (!first || descendants.some(item => item.repository.toLowerCase() !== first.repository.toLowerCase())) return null;
+
+    const folders = descendants.map(item => path.posix.dirname(item.repositoryPath).split('/'));
+    const common = folders[0].slice();
+    for (const folder of folders) {
+        while (common.length && (common.length > folder.length ||
+            common.some((part, index) => part !== folder[index]))) common.pop();
+    }
+    return common.length ? sourceLink({ repository: first.repository, repositoryPath: common.join('/') }, 'tree') : null;
+}
 
 function governanceIndexes() {
     return Object.entries(languageIndexText).map(([language, [heading, introduction]]) => {
@@ -60,23 +82,22 @@ function governanceIndexes() {
 }
 
 function renderNavigation() {
-    const output = [];
+    const output = ['# 文档中心目录表', ''];
     for (const [language, name] of [['zh', '中文'], ['en', 'English']]) {
         const tree = children[language];
         const render = (entry, depth) => {
-            const suffix = entry.showWhen ? `（${conditions[entry.showWhen]}）` : '';
-            output.push(`${'  '.repeat(depth)}- ${escape(entry.title)}${suffix}`);
+            const title = escape(entry.title);
+            const link = directoryLink(entry, tree);
+            const status = entry.showWhen ? `（${conditions[entry.showWhen]}）` : '';
+            const history = binding(entry)?.githubRevision ? '（历史版本）' : '';
+            output.push(`${'  '.repeat(depth)}- ${link ? `[${title}](${link})` : title}${status}${history}`);
             for (const child of tree.get(entry.id) || []) render(child, depth + 1);
         };
-        output.push(`### ${name}`, '');
-        for (const entry of tree.get(null)) {
-            output.push('<details>', `<summary>${escape(entry.title)}${entry.showWhen ? `（${conditions[entry.showWhen]}）` : ''}</summary>`, '');
-            for (const child of tree.get(entry.id) || []) render(child, 0);
-            if (!tree.has(entry.id)) output.push('此入口直接打开栏目页。');
-            output.push('', '</details>', '');
-        }
+        output.push(`## ${name}`, '');
+        for (const entry of tree.get(null)) render(entry, 0);
+        output.push('');
     }
-    return output.join('\n').trimEnd();
+    return output.join('\n');
 }
 
 for (const index of Object.values(navigation)) {
@@ -94,14 +115,7 @@ if (process.argv.includes('--directory-form')) {
     process.stdout.write(formWithTargets(directoryTargets));
 } else {
     const doc = fs.readFileSync(docFile, 'utf8');
-    const mode = catalog.registrationMode === 'legacy' ? '兼容接入选项' : '统一目录接入选项';
-    const sections = [
-        ['metadata', `目录核对日期 ${catalog.verifiedOn}。当前表单使用${mode}。`],
-        ['categories', targetsTable(activeTargets)],
-        ['directory-targets', targetsTable(directoryTargets)],
-        ['navigation', renderNavigation()],
-    ];
-    const updatedDoc = sections.reduce((text, [name, content]) => replaceSection(text, name, content), doc);
+    const updatedDoc = renderNavigation();
     const changed = [[formFile, formText, formWithTargets(activeTargets)], [docFile, doc, updatedDoc], ...governanceIndexes()]
         .filter(([, before, after]) => before !== after);
     const check = process.argv.includes('--check');

@@ -1,1674 +1,1498 @@
 # 文档中心目录表
 
-治理仓库的 [目录配置](../document-center/categories.json) 登记中英文完整目录、同级顺序、正文来源和展示条件。新增、移动、改名或调整展示范围时，由文档团队先确认，再修改这一份配置。节点 ID 用于定位和保留旧入口，调整显示名或位置时沿用原 ID。
+## 中文
 
-<!-- metadata:start -->
+- 开始
+- [硬件](../zh/hardware.md)
+  - [芯片](https://github.com/spacemit-com/docs-chip/blob/main/zh/index.md)
+    - [K 系列 AI CPU 芯片](https://github.com/spacemit-com/docs-chip/tree/main/zh/key_stone)
+      - [K1](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_docs/root_overview.md)
+        - [数据手册](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_docs/k1_ds.md)
+        - [硬件设计资源与指南](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_hw/index.md)
+          - [硬件设计指南](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_hw/k1_hw_design_guide.md)
+          - [硬件设计资源](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_hw/k1_hw_resources.md)
+          - [硬件 AVL](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_hw/k1_hw_avl.md)
+          - [AVL 兼容性验证标准操作流程（SOP）](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_hw/avl_veri_sop.md)
+          - [硬件常见问题](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_hw/k1_hw_faq.md)
+        - [SDK](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_sw/k1_sdk_user_guide.md)
+          - [软件常见问题](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k1/k1_sw/k1_sw_faq.md)
+      - [K3](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_docs/root_overview.md)
+        - [数据手册](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_docs/k3_ds.md)
+        - [硬件设计资源与指南](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_hw/index.md)
+          - [硬件设计指南](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_hw/k3_hw_design_guide.md)
+          - [硬件设计 Buglist](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_hw/k3_hw_design_buglist.md)
+          - [硬件 AVL](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_hw/k3_hw_avl.md)
+          - [硬件设计资源](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_hw/k3_hw_resources.md)
+          - [硬件方案 FAQ](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_hw/k3_hw_faq.md)
+        - [SDK](https://github.com/spacemit-com/docs-chip/blob/main/zh/key_stone/k3/k3_sw/k3_sdk_user_guide.md)
+    - [P 系列电源芯片](https://github.com/spacemit-com/docs-chip/tree/main/zh/power_stone)
+      - [P1](https://github.com/spacemit-com/docs-chip/blob/main/zh/power_stone/p1/p1_docs/root_overview.md)
+        - [数据手册](https://github.com/spacemit-com/docs-chip/blob/main/zh/power_stone/p1/p1_docs/p1_ds.md)
+        - [硬件设计资源与指南](https://github.com/spacemit-com/docs-chip/blob/main/zh/power_stone/p1/p1_hw/index.md)
+          - [PCB 布局布线指南](https://github.com/spacemit-com/docs-chip/blob/main/zh/power_stone/p1/p1_hw/p1_pcb_guide.md)
+      - [P3](https://github.com/spacemit-com/docs-chip/blob/main/zh/power_stone/p3/p3_docs/root_overview.md)
+        - [数据手册](https://github.com/spacemit-com/docs-chip/blob/main/zh/power_stone/p3/p3_docs/p3_ds.md)
+    - [V 系列服务器芯片](https://github.com/spacemit-com/docs-chip/tree/main/zh/vital_stone/v100/v100_docs)
+      - [V100](https://github.com/spacemit-com/docs-chip/blob/main/zh/vital_stone/v100/v100_docs/root_overview.md)
+  - [板卡与整机](https://github.com/spacemit-com/docs-product/blob/main/zh/index.md)
+    - [K3 系列](https://github.com/spacemit-com/docs-product/tree/main/zh/k3_series)
+      - [K3 Pico-ITX](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_pico/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_pico/pico_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_pico/pico_hw_resources.md)
+      - [K3 CoM260 Kit](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_com260/root_overview.md)
+        - [数据手册](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_com260/com260_ds.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_com260/com260_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_com260/com260_hw_resources.md)
+      - [K3 Shelf 阵列服务器](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_shelf/root_overview.md)
+      - [Cluster Server RV2768](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_rv2768/root_overview.md)
+        - [快速指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_rv2768/rv2768_quick_guide.md)
+        - [技术白皮书](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_rv2768/rv2768_white_paper.md)
+        - [Redfish 接口说明](https://github.com/spacemit-com/docs-product/blob/main/zh/k3_series/k3_rv2768/rv2768_redfish.md)
+    - [K1 系列](https://github.com/spacemit-com/docs-product/tree/main/zh/k1_series)
+      - [K1 MUSE Pi Pro](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_pi_pro/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_pi_pro/pi_pro_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_pi_pro/pi_pro_hw.md)
+      - [K1 MUSE Book](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_book/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_book/book_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_book/book_hw.md)
+      - [K1 MUSE Paper](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_paper/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_paper/paper_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_paper/paper_hw.md)
+      - [K1 MUSE Box](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_box/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_box/box_user_guide.md)
+      - [K1 RISC-V 实验箱](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_riscv_labkit/root_overview.md)
+      - [K1 MUSE Pi](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_pi/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_pi/pi_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_pi/pi_hw.md)
+      - [K1 RISC-V 集群服务器](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_shelf/root_overview.md)
+      - [K1 MUSE Card](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_card/root_overview.md)
+        - [用户使用指南](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_card/card_user_guide.md)
+        - [硬件设计资源](https://github.com/spacemit-com/docs-product/blob/main/zh/k1_series/k1_muse_card/card_hw.md)
+    - [V100 系列](https://github.com/spacemit-com/docs-product/tree/main/zh/v100_series)
+      - [C2201](https://github.com/spacemit-com/docs-product/blob/main/zh/v100_series/v100_c2201/root_overview.md)
+      - [S5236](https://github.com/spacemit-com/docs-product/blob/main/zh/v100_series/v100_s5236/root_overview.md)
+      - [G5201](https://github.com/spacemit-com/docs-product/blob/main/zh/v100_series/v100_g5201/root_overview.md)
+    - 生态板卡与设备（待有介绍或可读子项）
+    - [硬件配件](https://github.com/spacemit-com/docs-product/tree/main/zh/hw_accessories)
+      - [TF 卡扩展调试子板使用说明](https://github.com/spacemit-com/docs-product/blob/main/zh/hw_accessories/tf_card_debug_board.md)
+  - 支持与服务
+    - [售后服务](https://github.com/spacemit-com/docs-product/blob/main/zh/support_service/after_sales_service.md)
+    - [客户项目服务](https://github.com/spacemit-com/docs-service/blob/main/zh/partner_project_hub.md)
+- [操作系统](../zh/os.md)
+  - [Bianbu](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/root_overview.md)
+    - [简介](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/root_overview.md)
+    - [镜像](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/image.md)
+    - [更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/index.md)
+      - [Bianbu V2.2 更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/bianbu_2.2.md)
+      - [Bianbu V2.3 更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/bianbu_2.3.md)
+      - [Bianbu V4.0 更新说明(仅支持K3)](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/bianbu_4.0.md)
+      - [历史版本](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/history/index.md)
+        - [Bianbu V1.0 更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/history/bianbu_1.0.md)
+        - [Bianbu V2.0 更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/history/bianbu_2.0.md)
+        - [Bianbu V2.1 更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/history/bianbu_2.1.md)
+        - [Bianbu V3.0 更新说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/release_notes/history/bianbu_3.0.md)
+    - [Bianbu 用户指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/index.md)
+      - [GNOME](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/GNOME/index.md)
+        - [联网](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/GNOME/connection.md)
+        - [软件包管理](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/GNOME/package_management.md)
+        - [系统升级](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/GNOME/upgrade.md)
+      - [LXQt](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/desktop_introduction.md)
+        - [简介](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/desktop_introduction.md)
+        - [首次启动与会话](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/initial_setup_and_sessions.md)
+        - [应用及软件管理](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/software_management.md)
+        - [MUSE Pi](https://github.com/spacemit-com/docs-bianbu/tree/main/zh/user_guide/LXQt)
+          - [MUSE Pi Pro 拓展 I](https://github.com/spacemit-com/docs-bianbu/tree/main/zh/user_guide/LXQt)
+            - [MUSE Pi / MUSE Pi Pro 拓展 I/O 定义](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/MUSEPi_and_MUSEPiPro_expansion_IO_pinout.md)
+        - [远程桌面操作指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/K1_Remote_Connect.md)
+        - [常见问题解答](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/K1_FAQ.md)
+        - [MIPI 相机使用及常见问题](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/user_guide/LXQt/Camera_FAQ.md)
+    - [开发指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/index.md)
+      - [内核编译](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/kernel_compile.md)
+      - [Qt 使用指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/qt.md)
+      - [Javascript 使用指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/javascript.md)
+      - [Python 使用指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/python.md)
+      - [Docker 使用指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/docker.md)
+      - [集成开发环境](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/ide.md)
+      - [Coredump](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/coredump.md)
+      - [Perf 使用注意事项](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/perf.md)
+      - [AMD 显卡使用指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/amd.md)
+      - [read-only-rootfs-config 使用说明](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/system-restore.md)
+      - [包托管服务](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/dak.md)
+      - [K3 NOR第二启动介质配置指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/second_boot_device_guide.md)
+      - [RT-Linux 使用指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/rt-linux_guide.md)
+      - [ESOS 开发指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/development/esos-dev-guide.md)
+    - [系统集成](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/index.md)
+      - [Bianbu 1.0 ROOTFS 制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/bianbu_1.0_rootfs_create.md)
+      - [Bianbu 2.0 ROOTFS 制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/bianbu_2.0_rootfs_create.md)
+      - [Bianbu 2.1](https://github.com/spacemit-com/docs-bianbu/tree/main/zh/system_integration)
+        - [Bianbu 2.1/2.2 ROOTFS 制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/bianbu_2.1_rootfs_create.md)
+      - [Bianbu 3.0 ROOTFS 制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/bianbu_3.0_rootfs_create.md)
+      - [单应用 ROOTFS 制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/single_app_rootfs_create.md)
+      - [固件制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/image.md)
+      - [UEFI 固件与系统镜像制作指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/uefi_image.md)
+      - [Bianbu 4.0 ROOTFS 制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/bianbu_4.0_rootfs_create.md)
+      - [Bianbu 4.0 UEFI 镜像制作](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/bianbu_4.0_uefi_image_create.md)
+      - [ISO 镜像制作指南](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/system_integration/iso_image.md)
+    - [常见问题](https://github.com/spacemit-com/docs-bianbu/blob/main/zh/faqs.md)
+  - [Buildroot](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/root_overview.md)
+    - [K1 Buildroot](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/intro.md)
+      - [更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/release_notes/index.md)
+        - [历史版本](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/release_notes/history/index.md)
+          - [Buildroot 1.0 更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/release_notes/history/bl-v1.0.y.md)
+          - [Buildroot 2.0 更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/release_notes/history/bl-v2.0.y.md)
+          - [Buildroot 2.1 更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/release_notes/history/bl-v2.1.y.md)
+        - [Buildroot 2.2 更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/release_notes/bl-v2.2.y.md)
+      - [设备开发](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/index.md)
+        - [外设驱动](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/index.md)
+          - [USB](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/10-USB/index.md)
+            - [USB 通用开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/10-USB/1-USB-General-Developer-Guide.md)
+            - [USB Gadget 开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/10-USB/2-USB-Gadget-Developer-Guide.md)
+            - [USB 信号质量测试指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/10-USB/3-USB-SQ-Test-Guide.md)
+          - [WDT](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/23-WDT.md)
+          - [Display](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/12-Display.md)
+          - [GPADC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/gpadc.md)
+          - [DDR](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/ddr.md)
+          - [Audio](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/17-Audio.md)
+          - [SPI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/SPI.md)
+          - [QSPI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/07-QSPI.md)
+          - [Clock](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/16-Clock.md)
+          - [RTC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/rtc.md)
+          - [WIFI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/WIFI.md)
+          - [PMIC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/14-PMIC.md)
+          - [CAN](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/15-CAN.md)
+          - [SDHC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/08-SDHC.md)
+          - [UART](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/05-UART.md)
+          - [V2D](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/13-V2D.md)
+          - [PINCTRL](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/01-PINCTRL.md)
+          - [CPUFREQ](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/15-Cpufreq.md)
+          - [I2C](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/06-I2C.md)
+          - [EtherCAT](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/22-EtherCAT.md)
+          - [DMA](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/21-DMA.md)
+          - [GMAC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/09-GMAC.md)
+          - [CRYPTO](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/18-CRYPTO.md)
+          - [PWM](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/03-PWM.md)
+          - [GPIO](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/02-GPIO.md)
+          - [Thermal](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/thermal.md)
+          - [IR-RX](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/04-IR-RX.md)
+          - [BT](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/BT.md)
+          - [PCIe](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/peripheral_driver/11-PCIe.md)
+        - [设备管理](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/device_management.md)
+        - [方案管理](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/solution_management.md)
+        - [启动](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/boot.md)
+        - [Standby](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/standby.md)
+        - [产线测试工具](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/device/plt.md)
+      - [相机开发](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/camera/index.md)
+        - [Camera 开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/camera/camera_development_guide.md)
+        - [ISP API 开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/camera/isp_api_development_guide.md)
+        - [ISP PQ 工具用户指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/camera/isp_pq_tools_user_guide.md)
+      - [多媒体](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/index.md)
+        - [多媒体开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/mpp/index.md)
+          - [多媒体框架](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/mpp/01-multimedia_framework.md)
+          - [MPP](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/mpp/02-MPP.md)
+          - [VPU](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/mpp/03-VPU.md)
+          - [JPU](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/mpp/04-JPU.md)
+          - [CPP & ISP & MIPI-CSI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/mpp/05-CPP_ISP_MIPI-CSI.md)
+        - [Gstreamer 用户使用指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/media/gstreamer_user_guide.md)
+      - [图形编程](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/graphics/index.md)
+        - [K1 平台 AMD 显卡适配指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/graphics/AMD_graphics_card_adaptation_reference.md)
+        - [图形驱动框架](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/graphics/graphics_driver_framework.md)
+        - [图形编程指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/graphics/graphics_programming_guide.md)
+        - [OpenCL 编程指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/graphics/openCL_programming_guide.md)
+        - [SpacemiT 屏幕调试文档](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/graphics/panel_porting_guide.md)
+      - [系统排查](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/kernel_debug/index.md)
+        - [Linux 文件系统排查指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/kernel_debug/file_system_guide.md)
+        - [Linux DMA-BUF 调试指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/kernel_debug/dma_buf_debug_guide.md)
+        - [Linux 内存调试指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/kernel_debug/memory_debug_guide.md)
+        - [Linux 内存预留指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/kernel_debug/memory_reservation_guide.md)
+      - [镜像](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/image.md)
+      - [源码](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/source.md)
+      - [常见问题](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k1_buildroot/faqs.md)
+    - [K3 Buildroot](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/intro.md)
+      - [更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/release_notes/index.md)
+        - [Buildroot 1.0 更新说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/release_notes/bl-v1.0.y.md)
+      - [ESOS 开发](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/index.md)
+        - [ESOS 驱动](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/index.md)
+          - [I2C](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/i2c.md)
+          - [SPI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/spi.md)
+          - [PINCTRL](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/pinctrl.md)
+          - [PWM](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/pwm.md)
+          - [RUART](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/ruart.md)
+          - [RTIMER](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/rtimer.md)
+          - [RPMsg](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/rpmsg.md)
+          - [RGMAC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/rgmac.md)
+          - [RCAN](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/rcan.md)
+          - [DMA](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/dma.md)
+          - [GPIO](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_driver/gpio.md)
+        - [ESOS 开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_dev_guide.md)
+        - [ESOS电源管理](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_power.md)
+        - [ESOS 异构通讯](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/esos/esos_comm.md)
+      - [设备开发](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/index.md)
+        - [外设驱动](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/index.md)
+          - [USB](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/10-USB/index.md)
+            - [USB 通用开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/10-USB/1-USB-General-Developer-Guide.md)
+            - [USB Gadget 开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/10-USB/2-USB-Gadget-Developer-Guide.md)
+            - [USB 信号质量测试指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/10-USB/3-USB-SQ-Test-Guide.md)
+          - [Reset](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/Reset.md)
+          - [WDT](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/23-WDT.md)
+          - [Display](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/12-Display.md)
+          - [DDR](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/ddr.md)
+          - [Audio](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/17-Audio.md)
+          - [SPI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/SPI.md)
+          - [Timer](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/Timer.md)
+          - [Clock](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/16-Clock.md)
+          - [QSPI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/07-QSPI.md)
+          - [WIFI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/WIFI.md)
+          - [PMIC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/14-PMIC.md)
+          - [CAN](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/15-CAN.md)
+          - [SDHC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/08-SDHC.md)
+          - [UART](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/05-UART.md)
+          - [V2D](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/13-V2D.md)
+          - [PINCTRL](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/01-PINCTRL.md)
+          - [CPUFREQ](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/15-Cpufreq.md)
+          - [I2C](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/06-I2C.md)
+          - [DMA](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/21-DMA.md)
+          - [EtherCAT](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/22-EtherCAT.md)
+          - [RTC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/24-RTC.md)
+          - [GMAC](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/09-GMAC.md)
+          - [PWM](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/03-PWM.md)
+          - [GPIO](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/02-GPIO.md)
+          - [Thermal](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/thermal.md)
+          - [UFS](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/ufs.md)
+          - [IR-RX](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/04-IR-RX.md)
+          - [BT](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/BT.md)
+          - [PCIe](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/peripheral_driver/11-PCIe.md)
+        - [设备管理](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/device_management.md)
+        - [方案管理](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/solution_management.md)
+        - [启动](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/boot.md)
+        - [安全启动](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/secureboot.md)
+        - [Standby](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/standby.md)
+        - [HMP 异构多处理](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/hmp.md)
+        - [产线测试工具](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/plt.md)
+        - [产线写号](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/device/tlv.md)
+      - [多媒体](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/index.md)
+        - [多媒体开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/mpp/index.md)
+          - [多媒体框架](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/mpp/01-multimedia_framework.md)
+          - [MPP](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/mpp/02-MPP.md)
+          - [VPU](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/mpp/03-VPU.md)
+          - [MIPI-CSI](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/mpp/05-MIPI-CSI.md)
+        - [FFmpeg 用户使用指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/ffmpeg_user_guide.md)
+        - [Gstreamer 用户使用指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/media/gstreamer_user_guide.md)
+      - [图形编程](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/graphics/index.md)
+        - [图形驱动框架](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/graphics/graphics_driver_framework.md)
+        - [图形编程指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/graphics/graphics_programming_guide.md)
+        - [OpenCL 编程指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/graphics/openCL_programming_guide.md)
+        - [SpacemiT 屏幕调试文档](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/graphics/panel_porting_guide.md)
+      - [DPDK开发](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/dpdk/index.md)
+        - [K3 GMAC DPDK 用户使用指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/dpdk/k3_GMAC_DPDK_user_guide.md)
+      - [系统排查](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/kernel_debug/index.md)
+        - [Linux 文件系统排查指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/kernel_debug/file_system_guide.md)
+        - [Linux DMA-BUF 调试指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/kernel_debug/dma_buf_debug_guide.md)
+        - [Linux 内存调试指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/kernel_debug/memory_debug_guide.md)
+        - [Linux 内存预留指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/kernel_debug/memory_reservation_guide.md)
+      - [安全](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/index.md)
+        - [secure\_storage.md](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/secure_storage.md)
+        - [安全方案架构白皮书](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/white_paper.md)
+        - [安全特性支持矩阵](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/support_matrix.md)
+        - [TEE 架构与集成指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/tee_architecture.md)
+        - [TEE 镜像构建与烧录说明](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/tee_image.md)
+        - [key\_management\_lifecycle.md](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/key_management_lifecycle.md)
+        - [TA 开发指南](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/ta_guide.md)
+        - [CA 开发指南](https://github.com/spacemit-com/docs-buildroot/tree/main/zh/k3_buildroot/security)
+          - [CA 开发指南 / TEE Client API 参考](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/ca_guide.md)
+        - [TEE 示例集](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/examples.md)
+        - [debug\_guide.md](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/debug_guide.md)
+        - [key\_provisioning.md](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/security/key_provisioning.md)
+      - [镜像](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/image.md)
+      - [源码](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/source.md)
+      - [常见问题](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/k3_buildroot/faqs.md)
+    - [工具](https://github.com/spacemit-com/docs-buildroot/blob/main/zh/tools.md)
+  - [OpenHarmony](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/root_overview.md)
+    - [K1 OH5.0（即将废弃）](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/1_K1_OH5.0_intro.md)
+      - [K1\_OH5.0下载编译烧录说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/2_K1_OH5.0_build_flash.md)
+      - [K1\_OH5.0方案添加移植说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/3_K1_OH5.0_porting.md)
+      - [K1\_OH5.0系统定制说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/4_K1_OH5.0_customization.md)
+      - [K1\_OH5.0系统调试说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/5_K1_OH5.0_debugging.md)
+      - [K1\_OH5.0应用开发说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/6_K1_OH5.0_app_dev.md)
+      - [K1\_OH5.0AI构建开发说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/7_K1_OH5.0_ai_build.md)
+      - [K1\_OH5.0驱动开发说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/8_K1_OH5.0_driver_dev.md)
+      - [K1\_OH5.0方案OTA使用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/9_K1_OH5.0_ota.md)
+      - [K1\_OH5.0三方包移植说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/10_K1_OH5.0_third_party.md)
+      - [K1\_OH5.0工程测试应用使用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/11_K1_OH5.0_test_apps.md)
+      - [K1\_OH5.0 MIPI摄像头适配说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh5.0/12_K1_OH5.0_mipi_sensor.md)
+    - [K1 OH6.1](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh6.1/1_K1_OH6.1_intro.md)
+      - [K1\_OH6.1\_LTS下载编译烧录说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh6.1/2_K1_OH6.1_LTS_build_flash.md)
+      - [K1\_OH6.1方案添加移植说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh6.1/3_K1_OH6.1_porting.md)
+      - [K1\_OH6.1系统定制说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh6.1/4_K1_OH6.1_customization.md)
+      - [K1\_OH6.1系统调试说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh6.1/5_K1_OH6.1_debugging.md)
+      - [K1\_OH6.1 OTA使用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k1_oh6.1/6_K1_OH6.1_ota.md)
+    - [K3 OH6.1](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k3_oh6.1/1_K3_OH6.1_intro.md)
+      - [K3\_OH6.1\_LTS下载编译烧录说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k3_oh6.1/2_K3_OH6.1_LTS_build_flash.md)
+      - [K3\_OH6.1方案添加移植说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k3_oh6.1/3_K3_OH6.1_porting.md)
+      - [K3\_OH6.1系统定制说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k3_oh6.1/4_K3_OH6.1_customization.md)
+      - [K3\_OH6.1系统调试说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k3_oh6.1/5_K3_OH6.1_debugging.md)
+      - [K3\_OH6.1 OTA使用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/k3_oh6.1/6_K3_OH6.1_ota.md)
+    - [技术专题](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/index.md)
+      - [AI应用专题](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/index.md)
+        - [AI检测识别应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/1_OH_AI_yolo.md)
+        - [AI聊天应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/2_OH_AI_llmchat.md)
+        - [RVV应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/3_OH_AI_rvvdemo.md)
+        - [TTS应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/4_OH_AI_ttsdemo.md)
+        - [ASR应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/5_OH_AI_asrdemo.md)
+        - [OpenCV应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/6_OH_AI_opencvdemo.md)
+        - [VLM视觉问答应用说明](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_application/7_OH_AI_vlmdemo.md)
+      - [AI推理库专题](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_inference/index.md)
+        - [SpaceMIT K3 AI 推理库使用文档（llama.cpp C API](https://github.com/spacemit-com/docs-openharmony/tree/main/zh/technical_topics/ai_inference)
+          - [SpaceMIT K3 AI 推理库使用文档（llama.cpp C API / OpenHarmony 6.1 LTS）](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_inference/1_OH6.1_ai_inference_lib.md)
+        - [K3 模型性能实测对比](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/ai_inference/2_OH6.1_modelzoo_perf.md)
+      - [功耗优化专题](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/power_debug/index.md)
+        - [K1 OH平台功耗调试参考](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/power_debug/1_K1_OH_power_debug.md)
+      - [浏览器开发专题](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/web/index.md)
+        - [浏览器开发环境搭建](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/web/1_oh61_web.md)
+      - [多屏开发专题](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/multi_screen/index.md)
+        - [多屏（Multi-Screen）二次开发指南](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/multi_screen/1_OH6.1_multiscreen_dev.md)
+      - [Skill](https://github.com/spacemit-com/docs-openharmony/blob/main/zh/technical_topics/skills/index.md)
+  - [OpenWrt](https://github.com/spacemit-com/docs-openwrt/blob/main/zh/root_overview.md)
+    - [下载和编译](https://github.com/spacemit-com/docs-openwrt/blob/main/zh/openwrt_quickstart.md)
+    - [设备管理](https://github.com/spacemit-com/docs-openwrt/blob/main/zh/openwrt_device_management.md)
+    - [方案管理](https://github.com/spacemit-com/docs-openwrt/blob/main/zh/openwrt_solution_management.md)
+    - [支持的硬件设备](https://github.com/spacemit-com/docs-openwrt/blob/main/zh/support_devices.md)
+  - [其他生态系统](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/root_overview.md)
+    - [Ubuntu](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/ubuntu/index.md)
+      - [1. Ubuntu烧录启动指南](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/ubuntu/1_ubuntu_flashing.md)
+    - [openKylin](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/openkylin/index.md)
+      - [1. openKylin烧录启动指南](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/openkylin/1_openkylin_flashing.md)
+    - [openEuler](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/openeuler/index.md)
+      - [1. openEuler烧录启动指南](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/openeuler/1_openeuler_flashing.md)
+- [软件栈](https://github.com/spacemit-com/docs-ai/tree/main/zh)
+  - [概述](https://github.com/spacemit-com/docs-ai/blob/main/zh/intro/root_overview.md)
+  - [应用软件栈](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/index.md)
+    - [AI SDK](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/ai-sdk.md)
+    - [LLM SDK](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/llmsdk.md)
+    - [Speech SDK](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/speechsdk.md)
+    - [LangChain](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/zh/application_tools/langchain.md)（历史版本）
+    - [Ollama](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/zh/application_tools/ollama.md)（历史版本）
+    - [localAI](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/zh/application_tools/localai.md)（历史版本）
+    - [openwebUI](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/zh/application_tools/openwebui.md)（历史版本）
+    - [LlamaIndex](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/zh/application_tools/llamaindex.md)（历史版本）
+  - [计算软件栈](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/index.md)
+    - [AI 计算软件栈概述](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack.md)
+    - [AI 计算软件栈列表](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/index.md)
+      - [SpacemiT-ONNXRuntime](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/onnxruntime.md)
+      - [ONNXRuntime EP 加速算子](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/onnxruntime_ep_ops.md)
+      - [ONNXRuntime EP FAQ](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/onnxruntime_ep_faq.md)
+      - [xslim](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/xslim.md)
+      - [llama.cpp](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/llama.cpp.md)
+      - [vLLM](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/vllm.md)
+      - [Triton](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/triton.md)
+      - [快速入门指南](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/quick_start.md)
+      - [ModelZoo](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/ai_compute_stack/modelzoo.md)
+    - [计算机视觉库](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/cv_library.md)
+    - [其他数学库](https://github.com/spacemit-com/docs-ai/blob/main/zh/compute_stack/math_library.md)
+  - [计算架构](https://github.com/spacemit-com/docs-ai/blob/main/zh/architecture/index.md)
+    - [设计理念](https://github.com/spacemit-com/docs-ai/blob/main/zh/architecture/concept.md)
+    - [Matrix 扩展指令集](https://github.com/spacemit-com/docs-ai/blob/main/zh/architecture/instruction.md)
+    - [SpacemiT AI 矩阵扩展指令集](https://github.com/spacemit-com/docs-ai/blob/main/zh/architecture/ime_extension.md)
+- [常用工具](../zh/tools.md)
+  - [进迭云](https://github.com/spacemit-com/docs-cloud/blob/main/zh/index.md)
+    - [进迭云平台使用指南](https://github.com/spacemit-com/docs-cloud/blob/main/zh/cloud_user_guide.md)
+  - [使用手册](https://github.com/spacemit-com/docs-tool/tree/main/zh/user_guide)
+    - [交叉编译工具链使用手册](https://github.com/spacemit-com/docs-tool/blob/main/zh/user_guide/cross_compiler_user_guide.md)
+    - [刷机工具使用手册](https://github.com/spacemit-com/docs-tool/blob/main/zh/user_guide/flasher_user_guide.md)
+    - [JTAG 调试工具使用手册](https://github.com/spacemit-com/docs-tool/blob/main/zh/user_guide/jtag_debug_user_guide.md)
+    - [Trace 使用手册](https://github.com/spacemit-com/docs-tool/blob/main/zh/user_guide/trace_user_guide.md)
+  - [SpacemiT Studio](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/index.md)
+    - [产品概述](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/overview.md)
+    - [快速入门](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/quick_start.md)
+    - [用户指南](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/index.md)
+      - [开发工具](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/dev_tools/index.md)
+        - [烧录工具](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/dev_tools/flash.md)
+        - [系统工具](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/dev_tools/system_tools.md)
+        - [远程设备共享](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/dev_tools/remote_access.md)
+      - [设备管理](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/devices.md)
+      - [终端面板](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/terminal.md)
+      - [案例](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/cases.md)
+      - [云上开发](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/cloud.md)
+      - [应用中心](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/app_store.md)
+      - [SpacemiT AI 助手](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/ai.md)
+      - [设置](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/user_guide/settings.md)
+    - [常见问题](https://github.com/spacemit-com/docs-tool/blob/main/zh/studio/faq.md)
+- [快速上手](../zh/teaching.md)
+  - [Bianbu 使用文档及案例集](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/index.md)
+    - [1. K1 MUSE Pi Pro 教学资料](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/01_Muse_Pi_Pro%E6%95%99%E5%AD%A6%E8%B5%84%E6%96%99.md)
+    - [2. ROS2 使用说明](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/02_ROS2%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+    - [3. gpiozero 使用说明](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/03_gpiozero%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+    - [4. 外设模块参考说明](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/04_%E5%A4%96%E8%AE%BE%E6%A8%A1%E5%9D%97%E5%8F%82%E8%80%83%E8%AF%B4%E6%98%8E.md)
+    - [5. SpacemiT AI SDK](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/05_SpacemiT%20AI%20SDK.md)
+    - [6. AI基础模块参考说明](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/06_AI%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9D%97%E5%8F%82%E8%80%83%E8%AF%B4%E6%98%8E.md)
+    - [7. 综合应用案例目录](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/07_%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8%E6%A1%88%E4%BE%8B%E7%9B%AE%E5%BD%95.md)
+    - [8. 案例1—AI聊天机器人](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/08_%E6%A1%88%E4%BE%8B1%E2%80%94AI%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA.md)
+    - [9. 案例2—人脸识别应用](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/09_%E6%A1%88%E4%BE%8B2%E2%80%94%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%E5%BA%94%E7%94%A8.md)
+    - [10. 案例3—语音控制电机](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/10_%E6%A1%88%E4%BE%8B3%E2%80%94%E8%AF%AD%E9%9F%B3%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA.md)
+    - [11. 案例4—数字识别系统](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/11_%E6%A1%88%E4%BE%8B4%E2%80%94%E6%95%B0%E5%AD%97%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F.md)
+    - [12. 案例5—IMU惯导模块使用](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/12_%E6%A1%88%E4%BE%8B5%E2%80%94IMU%E6%83%AF%E5%AF%BC%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8.md)
+    - [13. 案例6—驱动开发和使用](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/13_%E6%A1%88%E4%BE%8B6%E2%80%94%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E5%92%8C%E4%BD%BF%E7%94%A8.md)
+    - [14. 案例7—基于EtherCAT控制电机](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/14_%E6%A1%88%E4%BE%8B7%E2%80%94%E5%9F%BA%E4%BA%8EEtherCAT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA.md)
+    - [15. 常见问题解答](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/01_Bianbu_%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/15_%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94.md)
+  - [AI 大模型开发文档及案例集](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/02_AI_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/index.md)
+    - [1. 基于 K1 AI CPU 大模型部署落地](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/02_AI_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/01_%E5%9F%BA%E4%BA%8EK1_AI_CPU%E7%9A%84%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E8%90%BD%E5%9C%B0.md)
+    - [2. 进迭云平台使用指南](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/02_AI_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/02_Bianbu_Cloud%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
+    - [3. 大模型部署指南](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/02_AI_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/03_%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md)
+  - [OpenHarmony 文档及案例集](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/03_OpenHarmony_%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/index.md)
+    - [简介](https://github.com/spacemit-com/docs-events/blob/main/zh/%E7%AB%9E%E8%B5%9B%E6%95%99%E7%A8%8B/03_OpenHarmony_%E6%96%87%E6%A1%A3%E5%8F%8A%E6%A1%88%E4%BE%8B%E9%9B%86/%E7%AE%80%E4%BB%8B.md)
+- [AI Computer 专题](https://github.com/spacemit-com/docs-ai/tree/main/zh)
+  - [基础 SDK](https://github.com/spacemit-com/docs-ai/tree/main/zh/application_tools)
+    - [AI SDK](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/ai-sdk.md)
+    - [LLM SDK](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/llmsdk.md)
+    - [Speech SDK](https://github.com/spacemit-com/docs-ai/blob/main/zh/application_tools/speechsdk.md)
+  - [Agent 应用](https://github.com/spacemit-com/docs-ai/tree/main/zh)
+    - [应用综述](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/index.md)
+    - [AI NAS](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ainas.md)
+    - [知了(Zenow)](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/zenow.md)
+    - [与会(Yumeet)](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/yumeet.md)
+    - [File2MD](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/file2md.md)
+    - [见智(Seewise)](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/seewise.md)
+    - [点将(Agentforce)](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/agentforce.md)
+    - [Claude Code](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/claude.md)
+    - [OpenClaw](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/openclaw.md)
+    - [Hermes](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/hermes.md)
+    - [DeepSeek Harness](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ds_harness.md)
+    - [多路视频分析(YOLO Demo)](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/multi_stream_vision.md)
+    - [多路语音识别(Multi-Stream ASR)](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/multi_stream_asr.md)
+    - [openwebUI](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/zh/application_tools/openwebui.md)（历史版本）
+    - [SpacemiT AI Lab](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/aicomputer_solution/ailab.md)
+- [AI Robot 专题](https://github.com/spacemit-com/docs-ai/blob/main/zh/solutions/airobot_solution_list.md)
+  - [K3](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/index.md)
+    - [1. 平台概览](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/01-%E5%B9%B3%E5%8F%B0%E6%A6%82%E8%A7%88.md)
+    - [2. 快速入门](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/index.md)
+      - [2.1 上电开机](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.1-%E4%B8%8A%E7%94%B5%E5%BC%80%E6%9C%BA.md)
+      - [2.2 镜像烧录](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.2-%E9%95%9C%E5%83%8F%E7%83%A7%E5%BD%95.md)
+      - [2.3 构建编译](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.3-%E6%9E%84%E5%BB%BA%E7%BC%96%E8%AF%91.md)
+      - [2.4 示例运行](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.4-%E7%A4%BA%E4%BE%8B%E8%BF%90%E8%A1%8C.md)
+    - [3. 参考方案](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/index.md)
+      - [3.1 桌面机器人 Reachy-mini](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.1-%E6%A1%8C%E9%9D%A2%E6%9C%BA%E5%99%A8%E4%BA%BAReachy-mini.md)
+      - [3.2 轮式机器人 Linksee](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.2-%E8%BD%AE%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BALinksee.md)
+      - [3.3 机械臂](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/index.md)
+        - [3.3.1 LeRobot 真机训练推理](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.1-%E7%9C%9F%E6%9C%BA%E8%AE%AD%E7%BB%83%E6%8E%A8%E7%90%86.md)
+        - [3.3.2 LeRobot 仿真训练推理](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.2-%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E6%8E%A8%E7%90%86.md)
+        - [3.3.3 LeRobot ONNX部署指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.3-ONNX%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md)
+        - [3.3.4 摇骰子游戏](https://github.com/spacemit-com/docs-ros/blob/b271f839ce838ed37ee5d287d67429e337f424b4/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.4-%E6%91%87%E9%AA%B0%E5%AD%90%E6%B8%B8%E6%88%8F.md)（历史版本）
+      - [3.4 人型机器人 Humanoid](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.4-%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BAHumanoid.md)
+      - [3.5 智能视频分析 Rivision](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.5-%E6%99%BA%E8%83%BD%E8%A7%86%E9%A2%91%E5%88%86%E6%9E%90Rivision.md)
+      - [3.6 四足机器人 Unitree Go2](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.6-%E5%9B%9B%E8%B6%B3%E6%9C%BA%E5%99%A8%E4%BA%BAUnitree-Go2.md)
+    - [4. AI与算法](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/index.md)
+      - [4.1 语音](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/index.md)
+        - [4.1.1 ASR](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.1-ASR.md)
+        - [4.1.2 TTS](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.2-TTS.md)
+        - [4.1.3 VAD](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.3-VAD.md)
+        - [4.1.4 声纹](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.4-%E5%A3%B0%E7%BA%B9.md)
+      - [4.2 视觉](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/index.md)
+        - [4.2.1 目标检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.1-%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B.md)
+        - [4.2.2 实例分割](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.2-%E5%AE%9E%E4%BE%8B%E5%88%86%E5%89%B2.md)
+        - [4.2.3 人体姿态](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.3-%E4%BA%BA%E4%BD%93%E5%A7%BF%E6%80%81.md)
+        - [4.2.4 人脸检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.4-%E4%BA%BA%E8%84%B8%E6%A3%80%E6%B5%8B.md)
+        - [4.2.5 手势识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.5-%E6%89%8B%E5%8A%BF%E8%AF%86%E5%88%AB.md)
+        - [4.2.6 图像分类](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.6-%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BB.md)
+        - [4.2.7 表情与情绪识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.7-%E8%A1%A8%E6%83%85%E4%B8%8E%E6%83%85%E7%BB%AA%E8%AF%86%E5%88%AB.md)
+        - [4.2.8 行为识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.8-%E8%A1%8C%E4%B8%BA%E8%AF%86%E5%88%AB.md)
+        - [4.2.9 多目标跟踪](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.9-%E5%A4%9A%E7%9B%AE%E6%A0%87%E8%B7%9F%E8%B8%AA.md)
+        - [4.2.10 人脸识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.10-%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB.md)
+      - [4.3 强化学习](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.3-%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md)
+      - [4.4 LLM](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.4-LLM.md)
+      - [4.5 Agent](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.5-Agent.md)
+      - [4.6 VLM](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.6-VLM.md)
+      - [4.7 语音控制](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.7-%E8%AF%AD%E9%9F%B3%E6%8E%A7%E5%88%B6.md)
+    - [5. 机器人开发](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/index.md)
+      - [5.1 机器感知](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/index.md)
+        - [5.1.1 目标检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.1-%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B.md)
+        - [5.1.2 人脸检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.2-%E4%BA%BA%E8%84%B8%E6%A3%80%E6%B5%8B.md)
+        - [5.1.3 人型检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.3-%E4%BA%BA%E5%9E%8B%E6%A3%80%E6%B5%8B.md)
+        - [5.1.4 人体姿态](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.4-%E4%BA%BA%E4%BD%93%E5%A7%BF%E6%80%81.md)
+        - [5.1.5 手势识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.5-%E6%89%8B%E5%8A%BF%E8%AF%86%E5%88%AB.md)
+        - [5.1.6 实例分割](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.6-%E5%AE%9E%E4%BE%8B%E5%88%86%E5%89%B2.md)
+        - [5.1.7 语义分割](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.7-%E8%AF%AD%E4%B9%89%E5%88%86%E5%89%B2.md)
+        - [5.1.8 目标跟踪](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.8-%E7%9B%AE%E6%A0%87%E8%B7%9F%E8%B8%AA.md)
+        - [5.1.9 动作识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.9-%E5%8A%A8%E4%BD%9C%E8%AF%86%E5%88%AB.md)
+      - [5.2 运动控制](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/index.md)
+        - [5.2.1 底盘控制](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.1-%E5%BA%95%E7%9B%98%E6%8E%A7%E5%88%B6.md)
+        - [5.2.2 云台控制](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.2-%E4%BA%91%E5%8F%B0%E6%8E%A7%E5%88%B6.md)
+        - [5.2.3 夹爪控制](https://github.com/spacemit-com/docs-ros/blob/b271f839ce838ed37ee5d287d67429e337f424b4/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.3-%E5%A4%B9%E7%88%AA%E6%8E%A7%E5%88%B6.md)（历史版本）
+        - [5.2.4 机械臂控制](https://github.com/spacemit-com/docs-ros/blob/b271f839ce838ed37ee5d287d67429e337f424b4/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.4-%E6%9C%BA%E6%A2%B0%E8%87%82%E6%8E%A7%E5%88%B6.md)（历史版本）
+        - [5.2.5 机械臂组件控制](https://github.com/spacemit-com/docs-ros/blob/b271f839ce838ed37ee5d287d67429e337f424b4/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.5-%E6%9C%BA%E6%A2%B0%E8%87%82%E7%BB%84%E4%BB%B6%E6%8E%A7%E5%88%B6.md)（历史版本）
+      - [5.3 定位导航](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/index.md)
+        - [5.3.1 cartographer](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.1-cartographer.md)
+        - [5.3.2 slam\_toolbox](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.2-slam_toolbox.md)
+        - [5.3.3 rtabmap](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.3-rtabmap.md)
+        - [5.3.4 ORB-SLAM3](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.4-orbslam3.md)
+        - [5.3.5 SpacemiT VSLAM](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.5-spacemit-vslam.md)
+      - [5.4 路径规划](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.4-%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92/index.md)
+        - [5.4 nav2](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.4-%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92/5.4-nav2.md)
+      - [5.5 媒体传输](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.5-%E5%AA%92%E4%BD%93%E4%BC%A0%E8%BE%93/index.md)
+        - [5.5.1 编码](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.5-%E5%AA%92%E4%BD%93%E4%BC%A0%E8%BE%93/5.5.1-%E7%BC%96%E7%A0%81.md)
+        - [5.5.2 解码](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.5-%E5%AA%92%E4%BD%93%E4%BC%A0%E8%BE%93/5.5.2-%E8%A7%A3%E7%A0%81.md)
+      - [5.6 基础传感器](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/index.md)
+        - [5.6.2 IMU](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.2-IMU.md)
+        - [5.6.3 电机](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.3-%E7%94%B5%E6%9C%BA.md)
+        - [5.6.4 雷达](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.4-%E9%9B%B7%E8%BE%BE.md)
+        - [5.6.5 按键](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.5-%E6%8C%89%E9%94%AE.md)
+        - [5.6.6 电源](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.6-%E7%94%B5%E6%BA%90.md)
+        - [5.6.7 LED](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.7-LED.md)
+        - [5.6.8 IO](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.8-IO.md)
+        - [5.6.9 WiFi](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.9-WiFi.md)
+        - [5.6.11 NFC](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.11-NFC.md)
+        - [5.6.12 光感](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.12-%E5%85%89%E6%84%9F.md)
+    - [6. 系统与平台](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/index.md)
+      - [6.1 系统服务](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/index.md)
+        - [6.1.1 dma](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/6.1.1-dma.md)
+        - [6.1.2 shm](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/6.1.2-shm.md)
+        - [6.1.3 sys](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/6.1.3-sys.md)
+      - [6.2 外设与驱动](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/index.md)
+        - [6.2.1 电机](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.1-%E7%94%B5%E6%9C%BA.md)
+        - [6.2.2 雷达](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.2-%E9%9B%B7%E8%BE%BE.md)
+        - [6.2.3 IMU](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.3-IMU.md)
+        - [6.2.4 按键](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.4-%E6%8C%89%E9%94%AE.md)
+        - [6.2.5 光感](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.5-%E5%85%89%E6%84%9F.md)
+        - [6.2.6 IO](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.6-IO.md)
+        - [6.2.7 NFC](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.7-NFC.md)
+        - [6.2.8 WiFi](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.8-WiFi.md)
+        - [6.2.9 LED](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.9-LED.md)
+        - [6.2.10 5G](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.10-5G.md)
+        - [6.2.11 pm](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.11-pm.md)
+        - [6.2.12 gimbal](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.12-gimbal.md)
+      - [6.3 多媒体](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/index.md)
+        - [6.3.1 mpp](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/6.3.1-mpp.md)
+        - [6.3.3 audio](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/6.3.3-audio.md)
+        - [6.3.4 音频算法](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/6.3.4-%E9%9F%B3%E9%A2%91%E7%AE%97%E6%B3%95.md)
+      - [6.4 实时系统](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/index.md)
+        - [6.4.1 实时Linux](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/6.4.1-%E5%AE%9E%E6%97%B6Linux.md)
+        - [6.4.2 实时RTOS](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/6.4.2-%E5%AE%9E%E6%97%B6RTOS.md)
+        - [6.4.3 异构通信](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/6.4.3-%E5%BC%82%E6%9E%84%E9%80%9A%E4%BF%A1.md)
+      - [6.5  高性能计算](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/index.md)
+        - [6.5.1 OpenCV RVV](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.1-OpenCV-RVV.md)
+        - [6.5.2 Eigen RVV](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.2-Eigen-RVV.md)
+        - [6.5.3 OpenBLAS RVV](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.3-OpenBLAS-RVV.md)
+        - [6.5.4 OpenVML RVV](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.4-OpenVML-RVV.md)
+      - [6.6  ROS2](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/index.md)
+        - [6.6.1 ROS2 安装](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/6.6.1-ROS2-INSTALL.md)
+        - [6.6.2 ROS2 相机传感器使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/6.6.2-ROS2-Camera-Usage.md)
+    - [7. 版本说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/index.md)
+      - [V20260330](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/7.1-V20260330.md)
+      - [V20260430](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/7.2-V20260430.md)
+      - [V20260530](https://github.com/spacemit-com/docs-ros/blob/main/zh/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/7.3-V20260530.md)
+  - [K1](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/index.md)
+    - [简介](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/intro.md)
+    - [镜像](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/image.md)
+    - [1.快速开始](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/index.md)
+      - [1.1 硬件介绍](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.1_Hardware_Overview/index.md)
+        - [1.1.1 MUSE Pi Pro介绍](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.1_Hardware_Overview/1.1.1_MUSE_Pi_Pro.md)
+      - [1.2 系统烧录](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.2_System_Flashing/index.md)
+        - [1.2.1 MUSE Pi Pro系统烧录](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.2_System_Flashing/1.2.1_MUSE_Pi_Pro.md)
+      - [1.3 入门配置](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.3_Environment_Setup.md)
+      - [1.4 远程连接](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.4_Remote_Access.md)
+      - [1.5 资源汇总](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.5_Resources_Summary.md)
+      - [1.6 支持的硬件清单](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/01_Quick_start/1.6_Supported_Hardware_List.md)
+    - [2.ROS2\_LXQT 基础使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/index.md)
+      - [2.1 系统功能清单](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.1_System_Functional_Specification.md)
+      - [2.2 开发文档明细列表](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.2_Detailed_List_of_Development_Documents.md)
+      - [2.3 系统依赖安装](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.3_System_Dependency_Installation.md)
+      - [2.4 Python使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.4_Python_Usage.md)
+      - [2.5 C++使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.5_CPP_Usage.md)
+      - [2.6 Docker 资源指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.6_Docker_Usage/index.md)
+        - [2.6.1 Docker 环境设置](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.6_Docker_Usage/2.6.1_Docker_setup.md)
+        - [2.6.2 Node-RED 使用指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.6_Docker_Usage/2.6.2_Node-RED_Usage.md)
+        - [2.6.3 JupyterLab 使用指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.6_Docker_Usage/2.6.3_JupyterLab_Usage.md)
+        - [2.6.4 DemoZoo 容器使用指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.6_Docker_Usage/2.6.4_DemoZoo_Usage.md)
+      - [2.7 开机自启](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/02_System_configuration/2.7_Automatic_Startup.md)
+    - [3.基础应用开发](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/index.md)
+      - [3.1 图像采集与应用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/index.md)
+        - [3.1.1 MIPI相机使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/3.1.1_Using_MIPI_Camera.md)
+        - [3.1.2 USB相机使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/3.1.2_Using_USB_Camera.md)
+        - [3.1.3 Python 使用 USB 相机](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/3.1.3_USB_Camera_Python_Usage.md)
+      - [3.2 语音采集与播放](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/index.md)
+        - [麦克风硬件调试说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.1_Mic_Hardware_Preparation.md)
+        - [扬声器硬件调试说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.2_Speaker_Hardware_Preparation.md)
+        - [3.2.1 USB 麦克风使用说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.3_USB_Microphone_Audio_Capture.md)
+        - [3.2.2 环形麦克风使用说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.4_Using_Array_Microphone.md)
+      - [3.3 引脚应用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.3_Pin_Applications/index.md)
+        - [3.3.1 引脚定义说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.3_Pin_Applications/3.3.1_Pin_Definitions.md)
+        - [3.3.2 GPIO 应用说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.3_Pin_Applications/3.3.2_GPIO_Applications.md)
+        - [3.3.3 PWM 使用说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.3_Pin_Applications/3.3.3_Using_PWM.md)
+        - [3.3.4 I2C 使用说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.3_Pin_Applications/3.3.4_Using_I2C.md)
+        - [3.3.5 SPI 使用说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.3_Pin_Applications/3.3.5_Using_SPI_.md)
+      - [3.4 多媒体应用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.4_Multimedia_Applications/index.md)
+        - [3.4.1 JDK 简介](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.4_Multimedia_Applications/3.4.1_Introduction_to_JDK.md)
+        - [3.4.2 JDK JDK 示例参考](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.4_Multimedia_Applications/3.4.2_JDK_Reference_Examples.md)
+        - [3.4.3 JDK API 接口说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.4_Multimedia_Applications/3.4.3_JDK_API_Descriptions.md)
+      - [3.5 RVV优化库](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/index.md)
+        - [3.5.1 OpenCV RVV 使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.1_opencv_rvv.md)
+        - [3.5.2 Eigen RVV 使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.2_eigen-rvv.md)
+        - [3.5.3 OpenBLAS RVV 使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.3_openblas-rvv.md)
+        - [3.5.4 OpenVML RVV 使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.4_openVML-rvv.md)
+      - [3.6 SDK 集成](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.6_SDK_integration/index.md)
+        - [3.6.1 深度相机](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.6_SDK_integration/3.6.1_Depth_Camera.md)
+      - [3.7 图像处理加速](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.7_Image_processing_acceleration/index.md)
+        - [3.7.1 OpenCL 图像预处理加速](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.7_Image_processing_acceleration/3.7.1_opengl_img_preproc_acc.md)
+      - [3.8 RealSense 深度相机使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.8_realsense_usage/index.md)
+        - [3.8.1 Realsense D4xx 系列深度相机使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.8_realsense_usage/3.8.1_realsense_D4xx.md)
+        - [3.8.2 Realsense L515 深度相机使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/03_Basic_applications/3.8_realsense_usage/3.8.2_realsense_L515.md)
+    - [4.模型开发指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/04_Model_deployment/index.md)
+      - [4.1 Demo Zoo 介绍](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/04_Model_deployment/4.1_Demo_Zoo_Overview.md)
+      - [4.2 Python 推理示例](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/04_Model_deployment/4.2_Python_Inference_Example.md)
+      - [4.3 C++ 推理示例](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/04_Model_deployment/4.3_CPP_Inference_Example.md)
+      - [4.4 YOLOv8 训练部署全流程](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/04_Model_deployment/4.4_Training_and_Deployment_Pipeline.md)
+    - [5.AI 算法使用指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/index.md)
+      - [5.0 预备知识](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.0_preliminary_knowledge.md)
+      - [5.1.快速开始](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/index.md)
+        - [5.1.1 语音活动检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.1_Voice_Activity_Detection.md)
+        - [5.1.2 语音转文本](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.2_Speech_to_Text.md)
+        - [5.1.3 大语音模型](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.3_Large_Language_Models.md)
+        - [5.1.4 语音输入大模型输出](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.4_Speech_Input_LLM_Output.md)
+        - [5.1.5 文本转语音](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.5_Text_to_Speech.md)
+        - [5.1.6 函数调用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.6_Function_Call.md)
+        - [5.1.7 视觉语言模型](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.7_Vision_Language_Model.md)
+        - [5.1.8 开放词汇检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.8_LLMDet.md)
+      - [5.2 AI 框架集成](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.2_AI_Framework_Support/index.md)
+        - [5.2.1 Ultralytics 使用指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/05_AI_Feature_Experience/5.2_AI_Framework_Support/5.2.1_ultralytics_usage.md)
+    - [6. 机器人应用开发](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/index.md)
+      - [6.1 操作系统准备](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.1_OS_Preparation/index.md)
+        - [6.1.1 AI Robot安装](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.1_OS_Preparation/6.1.1_Bianbu_Robot_Installation.md)
+        - [6.1.2 ROS2安装](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.1_OS_Preparation/6.1.2_ROS2_Installation.md)
+      - [6.2 ROS2 API 速查](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/index.md)
+        - [6.2.1 相机系统](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.1_Camera_System/index.md)
+          - [USB 相机节点](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.1_Camera_System/1_USB_Camera_Node.md)
+          - [ROS2 MIPI Camera 节点 API](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.1_Camera_System/2_ROS_Camera_Coding.md)
+        - [6.2.2 人机交互](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/index.md)
+          - [消息接口说明](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/1_Message_Interface_Description.md)
+          - [音频采集节点](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/2_Audio_Acquisition_Node.md)
+          - [VAD 节点](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/3_VAD_Node.md)
+          - [ASR 节点](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/4_ASR_Node.md)
+        - [6.2.3 机器感知](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.3_Robot_Perception/index.md)
+        - [6.2.4 传感系统](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.4_Sensor_System/index.md)
+          - [激光雷达使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.4_Sensor_System/1_Using_LiDAR.md)
+          - [CMP10A IMU 使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.2_ROS2_API/6.2.4_Sensor_System/2_CMP10A_IMU.md)
+      - [6.3 视觉 DNN 算法库 (ROS2)](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/index.md)
+        - [6.3.1 目标检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.1_Object_Detection/index.md)
+          - [YOLO](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.1_Object_Detection/6.3.1.1_YOLO.md)
+        - [6.3.2 图像分类](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.2_Image_Classification/index.md)
+          - [mobilenetv2](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.2_Image_Classification/6.3.2.1_mobilenetv2.md)
+        - [6.3.3 图像分割](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.3_Image_Segmentation/index.md)
+          - [UNet](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.3_Image_Segmentation/6.3.3.1_unet.md)
+      - [6.4 机器人应用模块 (ROS2)](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/index.md)
+        - [6.4.1 机器感知](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/index.md)
+          - [人体姿态检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/1_pose_detection.md)
+          - [YOLO-World 物体检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/2_yoloworld_detection.md)
+          - [小车人体跟随](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/3_Robot_Human_Following.md)
+          - [OCR 光学字符识别](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/4_OCR.md)
+          - [YOLOE 物体检测](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/5_YOLOE_Detection.md)
+        - [6.4.2 人机交互](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/index.md)
+          - [语音转文字（ASR）](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/1_Speech_to_Text.md)
+          - [文字转语音（TTS）](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/Text_To_Speech.md)
+          - [LLM 模型聊天](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/2_LLM_Applications.md)
+          - [声源定位](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/3_circle_mic_sound_location.md)
+        - [6.4.3 建图导航](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/index.md)
+          - [SLAM 建图](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/1_SLAM_Mapping.md)
+          - [navigation2导航](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/2_Navigation2.md)
+          - [VSLAM（SVO 系列）](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/3_VSLAM.md)
+          - [动态跟随目标](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/4_Dynamic_Object_Following.md)
+          - [基于RTAB‐Map的VSLAM](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/5_RTAB%E2%80%90Map_VSLAM.md)
+        - [6.4.4 AI 机械臂](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.4_AI_Robotic_Arm/index.md)
+          - [LeRobot 使用指南](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.4_AI_Robotic_Arm/1_lerobot.md)
+        - [6.4.5 控制协议](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.5_Control_Protocol/index.md)
+          - [基于 Ethercat 控制电机](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.5_Control_Protocol/Ethercat_motor_driver.md)
+      - [6.5 机器人应用案例](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/index.md)
+        - [6.5.1 人机交互](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.1_human-robot-interaction/index.md)
+          - [小车跟随及语音交互](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.1_human-robot-interaction/1_agv-follow.md)
+          - [机械臂智慧零售](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.1_human-robot-interaction/2_smart-retail.md)
+        - [6.5.2 环境感知](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.2_environmental-perception/index.md)
+          - [小车建图导航](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.2_environmental-perception/1_slam%26navigation.md)
+        - [6.5.3 大语言模型](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.3_large-language-model/index.md)
+          - [AI聊天机器人](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.3_large-language-model/1_ai-chat.md)
+        - [6.5.4 轮趣科技ROS差速小车适配](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.4_WHEELTEC-robot-adaptation/index.md)
+          - [轮趣科技ROS差速小车适配](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.4_WHEELTEC-robot-adaptation/1_adaptation-for-WHEELTEC-robot.md)
+      - [6.6 机器人仿真开发](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.6_Robot_Simulation_Development/index.md)
+        - [6.6.1 Isaac Sim 仿真建图](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.6_Robot_Simulation_Development/6.6.1_Isaac_ROS_VSLAM.md)
+        - [6.6.2 Isaac Sim 仿真导航](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.6_Robot_Simulation_Development/6.6.2_Isaac_ROS_Navigation.md)
+      - [6.7 ROS2 开发工具使用](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.7_ROS2_Development_Tool_Usage/index.md)
+        - [6.7.1 windows下的ros2-rviz2可视化](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/06_Robot_development/6.7_ROS2_Development_Tool_Usage/6.7.1_Windows_ros2_rviz2.md)
+    - [7. 进阶开发](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/07_Advanced_development/index.md)
+      - [7.2 perf + FlameGraph 使用教程](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/07_Advanced_development/7.2_perf.md)
+      - [7.1 模型量化开发](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/07_Advanced_development/7.1_Model_Quantization.md)
+      - [7.3 Netdata 使用教程](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/07_Advanced_development/7.3_netdata.md)
+    - [FAQ](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/faqs.md)
+    - [附录](https://github.com/spacemit-com/docs-ros/blob/main/zh/k1/Appendix.md)
 
-目录核对日期 2026-11-30。当前表单使用兼容接入选项。
+## English
 
-<!-- metadata:end -->
-
-## 当前接入表单
-
-业务仓库接入时，选择顶级栏目或直接子类，例如「操作系统 / Bianbu」。表单自动关联节点 ID。完整目录还包括更深的子目录和正文入口，接入表单只提供可承载来源的位置。
-
-<!-- categories:start -->
-
-| 目标分类 | 栏目 | 目录节点 ID |
-| --- | --- | --- |
-| 硬件 | 硬件 | `hardware` |
-| 硬件 / 芯片 | 硬件 | `hardware/hardware-5dcfdf80b583fa3f` |
-| 硬件 / 板卡与整机 | 硬件 | `hardware/hardware-7e1f3854607bec1f` |
-| 硬件 / 支持与服务 | 硬件 | `hardware/hardware-dbbe5bbf851d8f07` |
-| 操作系统 | 操作系统 | `os` |
-| 操作系统 / Bianbu | 操作系统 | `os/os-27e42591c00b5520` |
-| 操作系统 / OpenWrt | 操作系统 | `os/os-67f32b0ec33df526` |
-| 操作系统 / Buildroot | 操作系统 | `os/os-f4b5b1e54b76e98d` |
-| 操作系统 / OpenHarmony | 操作系统 | `os/os-8aa903fa0d71df65` |
-| 操作系统 / 其他生态系统 | 操作系统 | `os/os-caddd22b1aaa7c4a` |
-| 操作系统 / 镜像安装 | 操作系统 | `os/csv-717ffbdfa8cf697ff011` |
-| AI软件栈 | AI软件栈 | `ai` |
-| AI软件栈 / 应用软件栈 | AI软件栈 | `ai/csv-2dffc483229dd457db01` |
-| AI软件栈 / 计算软件栈 | AI软件栈 | `ai/ai-be2aa334995df2f5` |
-| AI软件栈 / 计算架构 | AI软件栈 | `ai/csv-868f64211636a2fd17d0` |
-| 应用案例 | 应用案例 | `cases` |
-| 应用案例 / Robot 应用 | 应用案例 | `cases/cases-0de8e427fbbfcf6f` |
-| 应用案例 / Computer 应用 | 应用案例 | `cases/cases-bf554e640638f372` |
-| 应用案例 / 教学与实践 | 应用案例 | `cases/cases-teaching-practice` |
-| 常用工具 | 常用工具 | `tools` |
-| 常用工具 / 进迭云 | 常用工具 | `tools/csv-92c9ce85db6851f65a96` |
-| 常用工具 / 使用手册 | 常用工具 | `tools/tools-common-manuals` |
-| 常用工具 / SpacemiT Studio | 常用工具 | `tools/tools-d90c6909d3eab047` |
-
-<!-- categories:end -->
-
-## 统一目录的接入位置
-
-下面的选项从中文目录的前两级生成。发布后端仍校验旧栏目代码，当前表单使用兼容位置。试点验证新目录可用于接入、候选预览和发布后，再将目录配置中的 `registrationMode` 切到 `directory` 并重新生成表单。
-
-<!-- directory-targets:start -->
-
-| 目标分类 | 栏目 | 目录节点 ID |
-| --- | --- | --- |
-| 硬件 | 硬件 | `hardware` |
-| 硬件 / 芯片 | 硬件 | `hardware/hardware-5dcfdf80b583fa3f` |
-| 硬件 / 板卡与整机 | 硬件 | `hardware/hardware-7e1f3854607bec1f` |
-| 硬件 / 支持与服务 | 硬件 | `hardware/hardware-dbbe5bbf851d8f07` |
-| 操作系统 | 操作系统 | `os` |
-| 操作系统 / Bianbu | 操作系统 | `os/os-27e42591c00b5520` |
-| 操作系统 / Buildroot | 操作系统 | `os/os-f4b5b1e54b76e98d` |
-| 操作系统 / OpenHarmony | 操作系统 | `os/os-8aa903fa0d71df65` |
-| 操作系统 / OpenWrt | 操作系统 | `os/os-67f32b0ec33df526` |
-| 操作系统 / 其他生态系统 | 操作系统 | `os/os-caddd22b1aaa7c4a` |
-| 软件栈 | 软件栈 | `software-stack` |
-| 软件栈 / 应用软件栈 | 软件栈 | `software-stack/csv-2dffc483229dd457db01` |
-| 软件栈 / 计算软件栈 | 软件栈 | `software-stack/ai-be2aa334995df2f5` |
-| 软件栈 / 计算架构 | 软件栈 | `software-stack/csv-868f64211636a2fd17d0` |
-| 常用工具 | 常用工具 | `tools` |
-| 常用工具 / 进迭云 | 常用工具 | `tools/csv-92c9ce85db6851f65a96` |
-| 常用工具 / 使用手册 | 常用工具 | `tools/tools-common-manuals` |
-| 常用工具 / SpacemiT Studio | 常用工具 | `tools/tools-d90c6909d3eab047` |
-| 快速上手 | 快速上手 | `teaching` |
-| 快速上手 / Bianbu 使用文档及案例集 | 快速上手 | `teaching/csv-751e87bc2fcbe2d1f2a2` |
-| 快速上手 / AI 大模型开发文档及案例集 | 快速上手 | `teaching/cases-ai-model-practice` |
-| 快速上手 / OpenHarmony 文档及案例集 | 快速上手 | `teaching/csv-010dfcfe9ecc795cbecb` |
-| AI Computer 专题 | AI Computer 专题 | `ai-computer` |
-| AI Computer 专题 / 基础 SDK | AI Computer 专题 | `ai-computer/functional-sdks` |
-| AI Computer 专题 / Agent 应用 | AI Computer 专题 | `ai-computer/agent-applications` |
-| AI Robot 专题 | AI Robot 专题 | `robot` |
-| AI Robot 专题 / K3 | AI Robot 专题 | `robot/csv-3d76bc525f78b8e03e85` |
-| AI Robot 专题 / K1 | AI Robot 专题 | `robot/csv-f4cd5b30a6b1d2c34bc1` |
-
-<!-- directory-targets:end -->
-
-## 完整目录
-
-这里只展示目录配置中的标题与层级。当前需等待内容发布的入口带有展示条件。正文仓库和文件路径可在[目录配置](../document-center/categories.json)中按节点定位。按 GitHub 标题显示的入口在发布时读取所选版本的原文标题。
-
-<!-- navigation:start -->
-
-### 中文
-
-<details>
-<summary>开始</summary>
-
-此入口直接打开栏目页。
-
-</details>
-
-<details>
-<summary>硬件</summary>
-
-- 芯片
-  - K 系列 AI CPU 芯片
-    - K1
-      - 数据手册
-      - 硬件设计资源与指南
-        - 硬件设计指南
-        - 硬件设计资源
-        - 硬件 AVL
-        - AVL 兼容性验证标准操作流程（SOP）
-        - 硬件常见问题
-      - SDK
-        - 软件常见问题
-    - K3
-      - 数据手册
-      - 硬件设计资源与指南
-        - 硬件设计指南
-        - 硬件设计 Buglist
-        - 硬件 AVL
-        - 硬件设计资源
-        - 硬件方案 FAQ
-      - SDK
-  - P 系列电源芯片
-    - P1
-      - 数据手册
-      - 硬件设计资源与指南
-        - PCB 布局布线指南
-    - P3
-      - 数据手册
-  - V 系列服务器芯片
-    - V100
-- 板卡与整机
-  - K3 系列
-    - K3 Pico-ITX
-      - 用户使用指南
-      - 硬件设计资源
-    - K3 CoM260 Kit
-      - 数据手册
-      - 用户使用指南
-      - 硬件设计资源
-    - K3 Shelf 阵列服务器
-    - Cluster Server RV2768
-      - 快速指南
-      - 技术白皮书
-      - Redfish 接口说明
-  - K1 系列
-    - K1 MUSE Pi Pro
-      - 用户使用指南
-      - 硬件设计资源
-    - K1 MUSE Book
-      - 用户使用指南
-      - 硬件设计资源
-    - K1 MUSE Paper
-      - 用户使用指南
-      - 硬件设计资源
-    - K1 MUSE Box
-      - 用户使用指南
-    - K1 RISC-V 实验箱
-    - K1 MUSE Pi
-      - 用户使用指南
-      - 硬件设计资源
-    - K1 RISC-V 集群服务器
-    - K1 MUSE Card
-      - 用户使用指南
-      - 硬件设计资源
-  - V100 系列
-    - C2201
-    - S5236
-    - G5201
-  - 生态板卡与设备（待有介绍或可读子项）
-  - 硬件配件
-    - TF 卡扩展调试子板使用说明
-- 支持与服务
-  - 售后服务
-  - 客户项目服务
-
-</details>
-
-<details>
-<summary>操作系统</summary>
-
-- Bianbu
-  - 简介
-  - 镜像
-  - 更新说明
-    - Bianbu V2.2 更新说明
-    - Bianbu V2.3 更新说明
-    - Bianbu V4.0 更新说明(仅支持K3)
-    - 历史版本
-      - Bianbu V1.0 更新说明
-      - Bianbu V2.0 更新说明
-      - Bianbu V2.1 更新说明
-      - Bianbu V3.0 更新说明
-  - Bianbu 用户指南
-    - GNOME
-      - 联网
-      - 软件包管理
-      - 系统升级
-    - LXQt
-      - 简介
-      - 首次启动与会话
-      - 应用及软件管理
-      - MUSE Pi
-        - MUSE Pi Pro 拓展 I
-          - MUSE Pi / MUSE Pi Pro 拓展 I/O 定义
-      - 远程桌面操作指南
-      - 常见问题解答
-      - MIPI 相机使用及常见问题
-  - 开发指南
-    - 内核编译
-    - Qt 使用指南
-    - Javascript 使用指南
-    - Python 使用指南
-    - Docker 使用指南
-    - 集成开发环境
-    - Coredump
-    - Perf 使用注意事项
-    - AMD 显卡使用指南
-    - read-only-rootfs-config 使用说明
-    - 包托管服务
-    - K3 NOR第二启动介质配置指南
-    - RT-Linux 使用指南
-    - ESOS 开发指南
-  - 系统集成
-    - Bianbu 1.0 ROOTFS 制作
-    - Bianbu 2.0 ROOTFS 制作
-    - Bianbu 2.1
-      - Bianbu 2.1/2.2 ROOTFS 制作
-    - Bianbu 3.0 ROOTFS 制作
-    - 单应用 ROOTFS 制作
-    - 固件制作
-    - UEFI 固件与系统镜像制作指南
-    - Bianbu 4.0 ROOTFS 制作
-    - Bianbu 4.0 UEFI 镜像制作
-    - ISO 镜像制作指南
-  - 常见问题
-- Buildroot
-  - K1 Buildroot
-    - 更新说明
-      - 历史版本
-        - Buildroot 1.0 更新说明
-        - Buildroot 2.0 更新说明
-        - Buildroot 2.1 更新说明
-      - Buildroot 2.2 更新说明
-    - 设备开发
-      - 外设驱动
-        - USB
-          - USB 通用开发指南
-          - USB Gadget 开发指南
-          - USB 信号质量测试指南
-        - WDT
-        - Display
-        - GPADC
-        - DDR
-        - Audio
-        - SPI
-        - QSPI
-        - Clock
-        - RTC
-        - WIFI
-        - PMIC
-        - CAN
-        - SDHC
-        - UART
-        - V2D
-        - PINCTRL
-        - CPUFREQ
-        - I2C
-        - EtherCAT
-        - DMA
-        - GMAC
-        - CRYPTO
-        - PWM
-        - GPIO
-        - Thermal
-        - IR-RX
-        - BT
-        - PCIe
-      - 设备管理
-      - 方案管理
-      - 启动
-      - Standby
-      - 产线测试工具
-    - 相机开发
-      - Camera 开发指南
-      - ISP API 开发指南
-      - ISP PQ 工具用户指南
-    - 多媒体
-      - 多媒体开发指南
-        - 多媒体框架
-        - MPP
-        - VPU
-        - JPU
-        - CPP & ISP & MIPI-CSI
-      - Gstreamer 用户使用指南
-    - 图形编程
-      - K1 平台 AMD 显卡适配指南
-      - 图形驱动框架
-      - 图形编程指南
-      - OpenCL 编程指南
-      - SpacemiT 屏幕调试文档
-    - 系统排查
-      - Linux 文件系统排查指南
-      - Linux DMA-BUF 调试指南
-      - Linux 内存调试指南
-      - Linux 内存预留指南
-    - 镜像
-    - 源码
-    - 常见问题
-  - K3 Buildroot
-    - 更新说明
-      - Buildroot 1.0 更新说明
-    - ESOS 开发
-      - ESOS 驱动
-        - I2C
-        - SPI
-        - PINCTRL
-        - PWM
-        - RUART
-        - RTIMER
-        - RPMsg
-        - RGMAC
-        - RCAN
-        - DMA
-        - GPIO
-      - ESOS 开发指南
-      - ESOS电源管理
-      - ESOS 异构通讯
-    - 设备开发
-      - 外设驱动
-        - USB
-          - USB 通用开发指南
-          - USB Gadget 开发指南
-          - USB 信号质量测试指南
-        - Reset
-        - WDT
-        - Display
-        - DDR
-        - Audio
-        - SPI
-        - Timer
-        - Clock
-        - QSPI
-        - WIFI
-        - PMIC
-        - CAN
-        - SDHC
-        - UART
-        - V2D
-        - PINCTRL
-        - CPUFREQ
-        - I2C
-        - DMA
-        - EtherCAT
-        - RTC
-        - GMAC
-        - PWM
-        - GPIO
-        - Thermal
-        - UFS
-        - IR-RX
-        - BT
-        - PCIe
-      - 设备管理
-      - 方案管理
-      - 启动
-      - 安全启动
-      - Standby
-      - HMP 异构多处理
-      - 产线测试工具
-      - 产线写号
-    - 多媒体
-      - 多媒体开发指南
-        - 多媒体框架
-        - MPP
-        - VPU
-        - MIPI-CSI
-      - FFmpeg 用户使用指南
-      - Gstreamer 用户使用指南
-    - 图形编程
-      - 图形驱动框架
-      - 图形编程指南
-      - OpenCL 编程指南
-      - SpacemiT 屏幕调试文档
-    - DPDK开发
-      - K3 GMAC DPDK 用户使用指南
-    - 系统排查
-      - Linux 文件系统排查指南
-      - Linux DMA-BUF 调试指南
-      - Linux 内存调试指南
-      - Linux 内存预留指南
-    - 安全
-      - secure\_storage.md
-      - 安全方案架构白皮书
-      - 安全特性支持矩阵
-      - TEE 架构与集成指南
-      - TEE 镜像构建与烧录说明
-      - key\_management\_lifecycle.md
-      - TA 开发指南
-      - CA 开发指南
-        - CA 开发指南 / TEE Client API 参考
-      - TEE 示例集
-      - debug\_guide.md
-      - key\_provisioning.md
-    - 镜像
-    - 源码
-    - 常见问题
-  - 工具
-- OpenHarmony
-  - K1 OH5.0（即将废弃）
-    - K1\_OH5.0下载编译烧录说明
-    - K1\_OH5.0方案添加移植说明
-    - K1\_OH5.0系统定制说明
-    - K1\_OH5.0系统调试说明
-    - K1\_OH5.0应用开发说明
-    - K1\_OH5.0AI构建开发说明
-    - K1\_OH5.0驱动开发说明
-    - K1\_OH5.0方案OTA使用说明
-    - K1\_OH5.0三方包移植说明
-    - K1\_OH5.0工程测试应用使用说明
-    - K1\_OH5.0 MIPI摄像头适配说明
-  - K1 OH6.1
-    - K1\_OH6.1\_LTS下载编译烧录说明
-    - K1\_OH6.1方案添加移植说明
-    - K1\_OH6.1系统定制说明
-    - K1\_OH6.1系统调试说明
-    - K1\_OH6.1 OTA使用说明
-  - K3 OH6.1
-    - K3\_OH6.1\_LTS下载编译烧录说明
-    - K3\_OH6.1方案添加移植说明
-    - K3\_OH6.1系统定制说明
-    - K3\_OH6.1系统调试说明
-    - K3\_OH6.1 OTA使用说明
-  - 技术专题
-    - AI应用专题
-      - AI检测识别应用说明
-      - AI聊天应用说明
-      - RVV应用说明
-      - TTS应用说明
-      - ASR应用说明
-      - OpenCV应用说明
-      - VLM视觉问答应用说明
-    - AI推理库专题
-      - SpaceMIT K3 AI 推理库使用文档（llama.cpp C API
-        - SpaceMIT K3 AI 推理库使用文档（llama.cpp C API / OpenHarmony 6.1 LTS）
-      - K3 模型性能实测对比
-    - 功耗优化专题
-      - K1 OH平台功耗调试参考
-    - 浏览器开发专题
-      - 浏览器开发环境搭建
-    - 多屏开发专题
-      - 多屏（Multi-Screen）二次开发指南
-    - Skill
-- OpenWrt
-  - 下载和编译
-  - 设备管理
-  - 方案管理
-  - 支持的硬件设备
-- 其他生态系统
-  - Ubuntu
-    - 1. Ubuntu烧录启动指南
-  - openKylin
-    - 1. openKylin烧录启动指南
-  - openEuler
-    - 1. openEuler烧录启动指南
-
-</details>
-
-<details>
-<summary>软件栈</summary>
-
-- 概述
-- 应用软件栈
-  - AI SDK
-  - LLM SDK
-  - Speech SDK
-  - LangChain
-  - Ollama
-  - localAI
-  - openwebUI
-  - LlamaIndex
-- 计算软件栈
-  - AI 计算软件栈概述
-  - AI 计算软件栈列表
-    - SpacemiT-ONNXRuntime
-    - ONNXRuntime EP 加速算子
-    - ONNXRuntime EP FAQ
-    - xslim
-    - llama.cpp
-    - vLLM
-    - Triton
-    - 快速入门指南
-    - ModelZoo
-  - 计算机视觉库
-  - 其他数学库
-- 计算架构
-  - 设计理念
-  - Matrix 扩展指令集
-  - SpacemiT AI 矩阵扩展指令集
-
-</details>
-
-<details>
-<summary>常用工具</summary>
-
-- 进迭云
-  - 进迭云平台使用指南
-- 使用手册
-  - 交叉编译工具链使用手册
-  - 刷机工具使用手册
-  - JTAG 调试工具使用手册
-  - Trace 使用手册
-- SpacemiT Studio
-  - 产品概述
-  - 快速入门
-  - 用户指南
-    - 开发工具
-      - 烧录工具
-      - 系统工具
-      - 远程设备共享
-    - 设备管理
-    - 终端面板
-    - 案例
-    - 云上开发
-    - 应用中心
-    - SpacemiT AI 助手
-    - 设置
-  - 常见问题
-
-</details>
-
-<details>
-<summary>快速上手</summary>
-
-- Bianbu 使用文档及案例集
-  - 1. K1 MUSE Pi Pro 教学资料
-  - 2. ROS2 使用说明
-  - 3. gpiozero 使用说明
-  - 4. 外设模块参考说明
-  - 5. SpacemiT AI SDK
-  - 6. AI基础模块参考说明
-  - 7. 综合应用案例目录
-  - 8. 案例1—AI聊天机器人
-  - 9. 案例2—人脸识别应用
-  - 10. 案例3—语音控制电机
-  - 11. 案例4—数字识别系统
-  - 12. 案例5—IMU惯导模块使用
-  - 13. 案例6—驱动开发和使用
-  - 14. 案例7—基于EtherCAT控制电机
-  - 15. 常见问题解答
-- AI 大模型开发文档及案例集
-  - 1. 基于 K1 AI CPU 大模型部署落地
-  - 2. 进迭云平台使用指南
-  - 3. 大模型部署指南
-- OpenHarmony 文档及案例集
-  - 简介
-
-</details>
-
-<details>
-<summary>AI Computer 专题</summary>
-
-- 基础 SDK
-  - AI SDK
-  - LLM SDK
-  - Speech SDK
-- Agent 应用
-  - 应用综述
-  - AI NAS
-  - 知了(Zenow)
-  - 与会(Yumeet)
-  - File2MD
-  - 见智(Seewise)
-  - 点将(Agentforce)
-  - Claude Code
-  - OpenClaw
-  - Hermes
-  - DeepSeek Harness
-  - 多路视频分析(YOLO Demo)
-  - 多路语音识别(Multi-Stream ASR)
-  - openwebUI
-  - SpacemiT AI Lab
-
-</details>
-
-<details>
-<summary>AI Robot 专题</summary>
-
-- K3
-  - 1. 平台概览
-  - 2. 快速入门
-    - 2.1 上电开机
-    - 2.2 镜像烧录
-    - 2.3 构建编译
-    - 2.4 示例运行
-  - 3. 参考方案
-    - 3.1 桌面机器人 Reachy-mini
-    - 3.2 轮式机器人 Linksee
-    - 3.3 机械臂
-      - 3.3.1 LeRobot 真机训练推理
-      - 3.3.2 LeRobot 仿真训练推理
-      - 3.3.3 LeRobot ONNX部署指南
-      - 3.3.4 摇骰子游戏
-    - 3.4 人型机器人 Humanoid
-    - 3.5 智能视频分析 Rivision
-    - 3.6 四足机器人 Unitree Go2
-  - 4. AI与算法
-    - 4.1 语音
-      - 4.1.1 ASR
-      - 4.1.2 TTS
-      - 4.1.3 VAD
-      - 4.1.4 声纹
-    - 4.2 视觉
-      - 4.2.1 目标检测
-      - 4.2.2 实例分割
-      - 4.2.3 人体姿态
-      - 4.2.4 人脸检测
-      - 4.2.5 手势识别
-      - 4.2.6 图像分类
-      - 4.2.7 表情与情绪识别
-      - 4.2.8 行为识别
-      - 4.2.9 多目标跟踪
-      - 4.2.10 人脸识别
-    - 4.3 强化学习
-    - 4.4 LLM
-    - 4.5 Agent
-    - 4.6 VLM
-    - 4.7 语音控制
-  - 5. 机器人开发
-    - 5.1 机器感知
-      - 5.1.1 目标检测
-      - 5.1.2 人脸检测
-      - 5.1.3 人型检测
-      - 5.1.4 人体姿态
-      - 5.1.5 手势识别
-      - 5.1.6 实例分割
-      - 5.1.7 语义分割
-      - 5.1.8 目标跟踪
-      - 5.1.9 动作识别
-    - 5.2 运动控制
-      - 5.2.1 底盘控制
-      - 5.2.2 云台控制
-      - 5.2.3 夹爪控制
-      - 5.2.4 机械臂控制
-      - 5.2.5 机械臂组件控制
-    - 5.3 定位导航
-      - 5.3.1 cartographer
-      - 5.3.2 slam\_toolbox
-      - 5.3.3 rtabmap
-      - 5.3.4 ORB-SLAM3
-      - 5.3.5 SpacemiT VSLAM
-    - 5.4 路径规划
-      - 5.4 nav2
-    - 5.5 媒体传输
-      - 5.5.1 编码
-      - 5.5.2 解码
-    - 5.6 基础传感器
-      - 5.6.2 IMU
-      - 5.6.3 电机
-      - 5.6.4 雷达
-      - 5.6.5 按键
-      - 5.6.6 电源
-      - 5.6.7 LED
-      - 5.6.8 IO
-      - 5.6.9 WiFi
-      - 5.6.11 NFC
-      - 5.6.12 光感
-  - 6. 系统与平台
-    - 6.1 系统服务
-      - 6.1.1 dma
-      - 6.1.2 shm
-      - 6.1.3 sys
-    - 6.2 外设与驱动
-      - 6.2.1 电机
-      - 6.2.2 雷达
-      - 6.2.3 IMU
-      - 6.2.4 按键
-      - 6.2.5 光感
-      - 6.2.6 IO
-      - 6.2.7 NFC
-      - 6.2.8 WiFi
-      - 6.2.9 LED
-      - 6.2.10 5G
-      - 6.2.11 pm
-      - 6.2.12 gimbal
-    - 6.3 多媒体
-      - 6.3.1 mpp
-      - 6.3.3 audio
-      - 6.3.4 音频算法
-    - 6.4 实时系统
-      - 6.4.1 实时Linux
-      - 6.4.2 实时RTOS
-      - 6.4.3 异构通信
-    - 6.5  高性能计算
-      - 6.5.1 OpenCV RVV
-      - 6.5.2 Eigen RVV
-      - 6.5.3 OpenBLAS RVV
-      - 6.5.4 OpenVML RVV
-    - 6.6  ROS2
-      - 6.6.1 ROS2 安装
-      - 6.6.2 ROS2 相机传感器使用
-  - 7. 版本说明
-    - V20260330
-    - V20260430
-    - V20260530
-- K1
-  - 简介
-  - 镜像
-  - 1.快速开始
-    - 1.1 硬件介绍
-      - 1.1.1 MUSE Pi Pro介绍
-    - 1.2 系统烧录
-      - 1.2.1 MUSE Pi Pro系统烧录
-    - 1.3 入门配置
-    - 1.4 远程连接
-    - 1.5 资源汇总
-    - 1.6 支持的硬件清单
-  - 2.ROS2\_LXQT 基础使用
-    - 2.1 系统功能清单
-    - 2.2 开发文档明细列表
-    - 2.3 系统依赖安装
-    - 2.4 Python使用
-    - 2.5 C++使用
-    - 2.6 Docker 资源指南
-      - 2.6.1 Docker 环境设置
-      - 2.6.2 Node-RED 使用指南
-      - 2.6.3 JupyterLab 使用指南
-      - 2.6.4 DemoZoo 容器使用指南
-    - 2.7 开机自启
-  - 3.基础应用开发
-    - 3.1 图像采集与应用
-      - 3.1.1 MIPI相机使用
-      - 3.1.2 USB相机使用
-      - 3.1.3 Python 使用 USB 相机
-    - 3.2 语音采集与播放
-      - 麦克风硬件调试说明
-      - 扬声器硬件调试说明
-      - 3.2.1 USB 麦克风使用说明
-      - 3.2.2 环形麦克风使用说明
-    - 3.3 引脚应用
-      - 3.3.1 引脚定义说明
-      - 3.3.2 GPIO 应用说明
-      - 3.3.3 PWM 使用说明
-      - 3.3.4 I2C 使用说明
-      - 3.3.5 SPI 使用说明
-    - 3.4 多媒体应用
-      - 3.4.1 JDK 简介
-      - 3.4.2 JDK JDK 示例参考
-      - 3.4.3 JDK API 接口说明
-    - 3.5 RVV优化库
-      - 3.5.1 OpenCV RVV 使用
-      - 3.5.2 Eigen RVV 使用
-      - 3.5.3 OpenBLAS RVV 使用
-      - 3.5.4 OpenVML RVV 使用
-    - 3.6 SDK 集成
-      - 3.6.1 深度相机
-    - 3.7 图像处理加速
-      - 3.7.1 OpenCL 图像预处理加速
-    - 3.8 RealSense 深度相机使用
-      - 3.8.1 Realsense D4xx 系列深度相机使用
-      - 3.8.2 Realsense L515 深度相机使用
-  - 4.模型开发指南
-    - 4.1 Demo Zoo 介绍
-    - 4.2 Python 推理示例
-    - 4.3 C++ 推理示例
-    - 4.4 YOLOv8 训练部署全流程
-  - 5.AI 算法使用指南
-    - 5.0 预备知识
-    - 5.1.快速开始
-      - 5.1.1 语音活动检测
-      - 5.1.2 语音转文本
-      - 5.1.3 大语音模型
-      - 5.1.4 语音输入大模型输出
-      - 5.1.5 文本转语音
-      - 5.1.6 函数调用
-      - 5.1.7 视觉语言模型
-      - 5.1.8 开放词汇检测
-    - 5.2 AI 框架集成
-      - 5.2.1 Ultralytics 使用指南
-  - 6. 机器人应用开发
-    - 6.1 操作系统准备
-      - 6.1.1 AI Robot安装
-      - 6.1.2 ROS2安装
-    - 6.2 ROS2 API 速查
-      - 6.2.1 相机系统
-        - USB 相机节点
-        - ROS2 MIPI Camera 节点 API
-      - 6.2.2 人机交互
-        - 消息接口说明
-        - 音频采集节点
-        - VAD 节点
-        - ASR 节点
-      - 6.2.3 机器感知
-      - 6.2.4 传感系统
-        - 激光雷达使用
-        - CMP10A IMU 使用
-    - 6.3 视觉 DNN 算法库 (ROS2)
-      - 6.3.1 目标检测
-        - YOLO
-      - 6.3.2 图像分类
-        - mobilenetv2
-      - 6.3.3 图像分割
-        - UNet
-    - 6.4 机器人应用模块 (ROS2)
-      - 6.4.1 机器感知
-        - 人体姿态检测
-        - YOLO-World 物体检测
-        - 小车人体跟随
-        - OCR 光学字符识别
-        - YOLOE 物体检测
-      - 6.4.2 人机交互
-        - 语音转文字（ASR）
-        - 文字转语音（TTS）
-        - LLM 模型聊天
-        - 声源定位
-      - 6.4.3 建图导航
-        - SLAM 建图
-        - navigation2导航
-        - VSLAM（SVO 系列）
-        - 动态跟随目标
-        - 基于RTAB‐Map的VSLAM
-      - 6.4.4 AI 机械臂
-        - LeRobot 使用指南
-      - 6.4.5 控制协议
-        - 基于 Ethercat 控制电机
-    - 6.5 机器人应用案例
-      - 6.5.1 人机交互
-        - 小车跟随及语音交互
-        - 机械臂智慧零售
-      - 6.5.2 环境感知
-        - 小车建图导航
-      - 6.5.3 大语言模型
-        - AI聊天机器人
-      - 6.5.4 轮趣科技ROS差速小车适配
-        - 轮趣科技ROS差速小车适配
-    - 6.6 机器人仿真开发
-      - 6.6.1 Isaac Sim 仿真建图
-      - 6.6.2 Isaac Sim 仿真导航
-    - 6.7 ROS2 开发工具使用
-      - 6.7.1 windows下的ros2-rviz2可视化
-  - 7. 进阶开发
-    - 7.2 perf + FlameGraph 使用教程
-    - 7.1 模型量化开发
-    - 7.3 Netdata 使用教程
-  - FAQ
-  - 附录
-
-</details>
-
-### English
-
-<details>
-<summary>Start</summary>
-
-此入口直接打开栏目页。
-
-</details>
-
-<details>
-<summary>Hardware</summary>
-
-- Chips
-  - K Series AI CPUs
-    - K1 Brief
-      - User Manual
-        - Preface
-        - 1. Overview
-        - 2. Package
-        - 3. Pinout
-        - 4. Electrical Characteristics
-        - 5. Boot Modes
-        - 7. Interrupt Assignments
-        - 6. Address Mapping
-        - 8. CPU System
-        - 9. Top System
-        - 10. Memory & Storage
-        - 11. Video & Graphics
-        - 12. Display Subsystem
-        - 13. Video Capture Subsystem
-        - 14. RCPU Subsystem
-        - 15. High-Speed Interface System
-        - 16. Low-Speed Interface System
-      - Datasheet
-      - Hardware Design Resources and Guides
-        - Hardware Design Guide
-        - Hardware Design Resources
-        - Hardware AVL
-        - AVL Compatibility Verification SOP
-        - Hardware FAQ
-      - SDK Overview
-        - Software FAQ
-    - K3 Brief
-      - User Manual
-        - Preface
-        - 1. Overview
-        - 2. Package
-        - 3. Pinout
-        - 4. Electrical Characteristics
-        - 5. Boot Modes
-        - 6. Address Mapping
-        - 7. Interrupt Assignments
-        - 8. CPU Subsystem
-        - 9. Memory & Storage
-        - 10. Image Subsystem
-        - 11. Video Subsystem
-        - 12. Display Subsystem
-        - 13. Audio Subsystem
-        - 14. Connectivity Subsystem
-          - 14.1 PCIe 3.0 (IOMMU)
-          - 14.2 USB
-          - 14.3 Ethernet GMAC
-          - 14.4 CAN-FD Interface
-          - 14.5 SPI Interface
-          - 14.6 UART Interface
-          - 14.7 I2C Bus Interface
-          - 14.8 IR-RX Interface
-          - 14.9 eSPI
-        - 15. Security Subsystem
-        - 16. System Peripherals
-          - DMA
-          - HDMA
-          - Timer & Watchdog
-          - T-Sensor
-          - PWM
-          - Mailbox
-          - Spinlock
-          - GPIO
-          - Time-Out Monitor
-          - Power Management & Lower Power Mode Control
-          - JTAG
-        - 17. Clock & Reset
-      - Datasheet
-      - Hardware Design Resources and Guides
-        - Hardware Design Guide
-        - Hardware Design Buglist
-        - Hardware AVL
-        - Hardware Design Resources
-        - Hardware FAQ
-      - SDK Overview
-  - P Series Power ICs
-    - P1 Brief
-      - Datasheet
-      - Hardware Design Resources and Guides
-        - PCB Layout Guidelines
-    - P3 Brief
-      - Datasheet
-  - V Series Server CPUs
-    - Product Brief
-- Boards and Systems
-  - K3 Series
-    - K3 Pico-ITX Brief
-      - User Guide
-      - Hardware Design Resources
-    - K3 CoM260 Kit Brief
-      - Datasheet
-      - User Guide
-      - Hardware Design Resources
-    - K3 Shelf Array Server Brief
-    - Cluster Server RV2768 Brief
-      - Quick Guide
-      - Technical White Paper
-      - Redfish API Reference
-  - K1 Series
-    - K1 MUSE Pi Pro Brief
-      - User Guide
-      - Hardware Design Resources
-    - K1 MUSE Book Brief
-      - User Guide
-      - Hardware Design Resources
-    - K1 MUSE Paper Brief
-      - User Guide
-      - Hardware Design Resources
-    - K1 MUSE Box Brief
-      - User Guide
-    - K1 Lab Kit Brief
-    - K1 MUSE Pi Brief
-      - User Guide
-      - Hardware Design Resources
-    - K1 MUSE Shelf Brief
-    - K1 MUSE Card Brief
-      - User Guide
-      - Hardware Design Resources
-  - V100 Series
-    - V100 Computing Server C2201
-    - V100 Storage Server S5236
-    - V100 Intelligent Computing Server G5201
-  - Documentation group（待有介绍或可读子项）
-  - Hardware Accessories
-    - TF Card Debug Expansion Board User Guide
-- Support and Services
-  - After-sales Service
-  - partner project hub
-
-</details>
-
-<details>
-<summary>Operating Systems</summary>
-
-- Bianbu
-  - Introduction
-  - Images
-  - Release Notes
-    - Bianbu V2.2 Release Notes
-    - Bianbu V2.3 Release Notes
-    - Bianbu V4.0 Release Notes (K3 only)
-    - Release History
-      - Bianbu V1.0 Release Notes
-      - Bianbu V2.0 Release Notes
-      - Bianbu V2.1 Release Notes
-      - Bianbu V3.0 Release Notes
-  - Bianbu User Guide
-    - GNOME
-      - Network Connection
-      - Package Management
-      - System Upgrade
-    - Introduction
-      - Introduction
-      - Initial Setup and Sessions
-      - Application and Software Management
-      - MUSE Pi
+- Start
+- [Hardware](../en/hardware.md)
+  - [Chips](https://github.com/spacemit-com/docs-chip/blob/main/en/index.md)
+    - [K Series AI CPUs](https://github.com/spacemit-com/docs-chip/tree/main/en/key_stone)
+      - [K1 Brief](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/root_overview.md)
+        - [User Manual](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/index.md)
+          - [Preface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/00_preface.md)
+          - [1. Overview](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/1.Overview.md)
+          - [2. Package](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/2.Package.md)
+          - [3. Pinout](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/3.Pinout.md)
+          - [4. Electrical Characteristics](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/4.Electrical_Characteristics.md)
+          - [5. Boot Modes](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/5.Boot_Modes.md)
+          - [7. Interrupt Assignments](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/7.Interrupt_Assignments.md)
+          - [6. Address Mapping](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/6.Address_Mapping.md)
+          - [8. CPU System](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/8.CPU_System.md)
+          - [9. Top System](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/9.Top_System.md)
+          - [10. Memory & Storage](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/10.Memory_%26_Storage.md)
+          - [11. Video & Graphics](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/11.Video_%26_Graphics.md)
+          - [12. Display Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/12.Display_Subsystem.md)
+          - [13. Video Capture Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/13.Video_Capture_Subsystem.md)
+          - [14. RCPU Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/14.RCPU_Subsystem.md)
+          - [15. High-Speed Interface System](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/15.High-Speed_Interface_System.md)
+          - [16. Low-Speed Interface System](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_usermanual/16.Low-Speed_Interface_System.md)
+        - [Datasheet](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_docs/k1_ds.md)
+        - [Hardware Design Resources and Guides](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_hw/index.md)
+          - [Hardware Design Guide](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_hw/k1_hw_design_guide.md)
+          - [Hardware Design Resources](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_hw/k1_hw_resources.md)
+          - [Hardware AVL](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_hw/k1_hw_avl.md)
+          - [AVL Compatibility Verification SOP](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_hw/avl_veri_sop.md)
+          - [Hardware FAQ](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_hw/k1_hw_faq.md)
+        - [SDK Overview](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_sw/k1_sdk_user_guide.md)
+          - [Software FAQ](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k1/k1_sw/k1_sw_faq.md)
+      - [K3 Brief](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/root_overview.md)
+        - [User Manual](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/index.md)
+          - [Preface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/00_preface.md)
+          - [1. Overview](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/01_overview.md)
+          - [2. Package](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/02_package.md)
+          - [3. Pinout](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/03_pinout.md)
+          - [4. Electrical Characteristics](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/04_electrical.md)
+          - [5. Boot Modes](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/05_boot_modes.md)
+          - [6. Address Mapping](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/06_address_map.md)
+          - [7. Interrupt Assignments](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/07_interrupts.md)
+          - [8. CPU Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/08_cpu.md)
+          - [9. Memory & Storage](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/09_memory_storage.md)
+          - [10. Image Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/10_image.md)
+          - [11. Video Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/11_video.md)
+          - [12. Display Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/12_display.md)
+          - [13. Audio Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/13_audio.md)
+          - [14. Connectivity Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/index.md)
+            - [14.1 PCIe 3.0 (IOMMU)](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/pcie.md)
+            - [14.2 USB](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/usb.md)
+            - [14.3 Ethernet GMAC](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/ethernet_gmac.md)
+            - [14.4 CAN-FD Interface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/can_fd.md)
+            - [14.5 SPI Interface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/spi.md)
+            - [14.6 UART Interface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/uart.md)
+            - [14.7 I2C Bus Interface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/i2c.md)
+            - [14.8 IR-RX Interface](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/ir_rx.md)
+            - [14.9 eSPI](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/14_connectivity/espi.md)
+          - [15. Security Subsystem](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/15_security.md)
+          - [16. System Peripherals](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/index.md)
+            - [DMA](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/dma.md)
+            - [HDMA](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/hdma.md)
+            - [Timer & Watchdog](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/timer_watchdog.md)
+            - [T-Sensor](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/tsensor.md)
+            - [PWM](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/pwm.md)
+            - [Mailbox](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/mailbox.md)
+            - [Spinlock](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/spinlock.md)
+            - [GPIO](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/gpio.md)
+            - [Time-Out Monitor](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/timeout_monitor.md)
+            - [Power Management & Lower Power Mode Control](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/power_management.md)
+            - [JTAG](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/16_peripherals/jtag.md)
+          - [17. Clock & Reset](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_usermanual/17_clock_reset.md)
+        - [Datasheet](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_docs/k3_ds.md)
+        - [Hardware Design Resources and Guides](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_hw/index.md)
+          - [Hardware Design Guide](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_hw/k3_hw_design_guide.md)
+          - [Hardware Design Buglist](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_hw/k3_hw_design_buglist.md)
+          - [Hardware AVL](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_hw/k3_hw_avl.md)
+          - [Hardware Design Resources](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_hw/k3_hw_resources.md)
+          - [Hardware FAQ](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_hw/k3_hw_faq.md)
+        - [SDK Overview](https://github.com/spacemit-com/docs-chip/blob/main/en/key_stone/k3/k3_sw/k3_sdk_user_guide.md)
+    - [P Series Power ICs](https://github.com/spacemit-com/docs-chip/tree/main/en/power_stone)
+      - [P1 Brief](https://github.com/spacemit-com/docs-chip/blob/main/en/power_stone/p1/p1_docs/root_overview.md)
+        - [Datasheet](https://github.com/spacemit-com/docs-chip/blob/main/en/power_stone/p1/p1_docs/p1_ds.md)
+        - [Hardware Design Resources and Guides](https://github.com/spacemit-com/docs-chip/blob/main/en/power_stone/p1/p1_hw/index.md)
+          - [PCB Layout Guidelines](https://github.com/spacemit-com/docs-chip/blob/main/en/power_stone/p1/p1_hw/p1_pcb_guide.md)
+      - [P3 Brief](https://github.com/spacemit-com/docs-chip/blob/main/en/power_stone/p3/p3_docs/root_overview.md)
+        - [Datasheet](https://github.com/spacemit-com/docs-chip/blob/main/en/power_stone/p3/p3_docs/p3_ds.md)
+    - [V Series Server CPUs](https://github.com/spacemit-com/docs-chip/tree/main/en/vital_stone/v100/v100_docs)
+      - [Product Brief](https://github.com/spacemit-com/docs-chip/blob/main/en/vital_stone/v100/v100_docs/root_overview.md)
+  - [Boards and Systems](https://github.com/spacemit-com/docs-product/blob/main/en/index.md)
+    - [K3 Series](https://github.com/spacemit-com/docs-product/tree/main/en/k3_series)
+      - [K3 Pico-ITX Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_pico/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_pico/pico_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_pico/pico_hw_resources.md)
+      - [K3 CoM260 Kit Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_com260/root_overview.md)
+        - [Datasheet](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_com260/com260_ds.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_com260/com260_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_com260/com260_hw_resources.md)
+      - [K3 Shelf Array Server Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_shelf/root_overview.md)
+      - [Cluster Server RV2768 Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_rv2768/root_overview.md)
+        - [Quick Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_rv2768/rv2768_quick_guide.md)
+        - [Technical White Paper](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_rv2768/rv2768_white_paper.md)
+        - [Redfish API Reference](https://github.com/spacemit-com/docs-product/blob/main/en/k3_series/k3_rv2768/rv2768_redfish.md)
+    - [K1 Series](https://github.com/spacemit-com/docs-product/tree/main/en/k1_series)
+      - [K1 MUSE Pi Pro Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_pi_pro/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_pi_pro/pi_pro_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_pi_pro/pi_pro_hw.md)
+      - [K1 MUSE Book Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_book/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_book/book_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_book/book_hw.md)
+      - [K1 MUSE Paper Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_paper/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_paper/paper_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_paper/paper_hw.md)
+      - [K1 MUSE Box Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_box/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_box/box_user_guide.md)
+      - [K1 Lab Kit Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_riscv_labkit/root_overview.md)
+      - [K1 MUSE Pi Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_pi/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_pi/pi_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_pi/pi_hw.md)
+      - [K1 MUSE Shelf Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_shelf/root_overview.md)
+      - [K1 MUSE Card Brief](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_card/root_overview.md)
+        - [User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_card/card_user_guide.md)
+        - [Hardware Design Resources](https://github.com/spacemit-com/docs-product/blob/main/en/k1_series/k1_muse_card/card_hw.md)
+    - [V100 Series](https://github.com/spacemit-com/docs-product/tree/main/en/v100_series)
+      - [V100 Computing Server C2201](https://github.com/spacemit-com/docs-product/blob/main/en/v100_series/v100_c2201/root_overview.md)
+      - [V100 Storage Server S5236](https://github.com/spacemit-com/docs-product/blob/main/en/v100_series/v100_s5236/root_overview.md)
+      - [V100 Intelligent Computing Server G5201](https://github.com/spacemit-com/docs-product/blob/main/en/v100_series/v100_g5201/root_overview.md)
+    - Documentation group（待有介绍或可读子项）
+    - [Hardware Accessories](https://github.com/spacemit-com/docs-product/tree/main/en/hw_accessories)
+      - [TF Card Debug Expansion Board User Guide](https://github.com/spacemit-com/docs-product/blob/main/en/hw_accessories/tf_card_debug_board.md)
+  - [Support and Services](https://github.com/spacemit-com/docs-product/tree/main/en/support_service)
+    - [After-sales Service](https://github.com/spacemit-com/docs-product/blob/main/en/support_service/after_sales_service.md)
+    - partner project hub
+- [Operating Systems](../en/os.md)
+  - [Bianbu](https://github.com/spacemit-com/docs-bianbu/blob/main/en/root_overview.md)
+    - [Introduction](https://github.com/spacemit-com/docs-bianbu/blob/main/en/root_overview.md)
+    - [Images](https://github.com/spacemit-com/docs-bianbu/blob/main/en/image.md)
+    - [Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/index.md)
+      - [Bianbu V2.2 Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/bianbu_2.2.md)
+      - [Bianbu V2.3 Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/bianbu_2.3.md)
+      - [Bianbu V4.0 Release Notes (K3 only)](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/bianbu_4.0.md)
+      - [Release History](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/history/index.md)
+        - [Bianbu V1.0 Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/history/bianbu_1.0.md)
+        - [Bianbu V2.0 Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/history/bianbu_2.0.md)
+        - [Bianbu V2.1 Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/history/bianbu_2.1.md)
+        - [Bianbu V3.0 Release Notes](https://github.com/spacemit-com/docs-bianbu/blob/main/en/release_notes/history/bianbu_3.0.md)
+    - [Bianbu User Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/index.md)
+      - [GNOME](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/GNOME/index.md)
+        - [Network Connection](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/GNOME/connection.md)
+        - [Package Management](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/GNOME/package_management.md)
+        - [System Upgrade](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/GNOME/upgrade.md)
+      - [Introduction](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/desktop_introduction.md)
+        - [Introduction](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/desktop_introduction.md)
+        - [Initial Setup and Sessions](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/initial_setup_and_sessions.md)
+        - [Application and Software Management](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/software_management.md)
+        - [MUSE Pi](https://github.com/spacemit-com/docs-bianbu/tree/main/en/user_guide/LXQt)
+          - [Documentation group](https://github.com/spacemit-com/docs-bianbu/tree/main/en/user_guide/LXQt)
+            - [MUSE Pi / MUSE Pi Pro Expansion I/O Definitions](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/MUSEPi_and_MUSEPiPro_expansion_IO_pinout.md)
+        - [Remote Desktop Access Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/K1_Remote_Connect.md)
+        - [FAQ](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/K1_FAQ.md)
+        - [MIPI Camera Usage and FAQ](https://github.com/spacemit-com/docs-bianbu/blob/main/en/user_guide/LXQt/Camera_FAQ.md)
+    - [Development Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/index.md)
+      - [Kernel Compile](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/kernel_compile.md)
+      - [Qt User Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/qt.md)
+      - [Javascript User Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/javascript.md)
+      - [Python User Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/python.md)
+      - [Docker User Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/docker.md)
+      - [IDE](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/ide.md)
+      - [Coredump](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/coredump.md)
+      - [Perf Usage Note](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/perf.md)
+      - [AMD Graphics Card Usage Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/amd.md)
+      - [read-only-rootfs-config Usage Instructions](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/system-restore.md)
+      - [Package Hosting Service](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/dak.md)
+      - [K3 NOR Second Boot Device Configuration Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/second_boot_device_guide.md)
+      - [RT-Linux User Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/rt-linux_guide.md)
+      - [ESOS Development Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/development/esos-dev-guide.md)
+    - [System Integration](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/index.md)
+      - [Bianbu 1.0 ROOTFS Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/bianbu_1.0_rootfs_create.md)
+      - [Bianbu 2.0 ROOTFS Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/bianbu_2.0_rootfs_create.md)
+      - [Bianbu 2.1](https://github.com/spacemit-com/docs-bianbu/tree/main/en/system_integration)
+        - [Bianbu 2.1/2.2 ROOTFS Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/bianbu_2.1_rootfs_create.md)
+      - [Bianbu 3.0 ROOTFS Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/bianbu_3.0_rootfs_create.md)
+      - [Single Application ROOTFS Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/single_app_rootfs_create.md)
+      - [Image Creation Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/image.md)
+      - [UEFI Firmware and System Image Creation Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/uefi_image.md)
+      - [Bianbu 4.0 ROOTFS Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/bianbu_4.0_rootfs_create.md)
+      - [Bianbu 4.0 UEFI Image Creation](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/bianbu_4.0_uefi_image_create.md)
+      - [ISO Image Creation Guide](https://github.com/spacemit-com/docs-bianbu/blob/main/en/system_integration/iso_image.md)
+    - [FAQ](https://github.com/spacemit-com/docs-bianbu/blob/main/en/faqs.md)
+  - [Buildroot](https://github.com/spacemit-com/docs-buildroot/blob/main/en/root_overview.md)
+    - [Introduction](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/intro.md)
+      - [Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/release_notes/index.md)
+        - [Release History](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/release_notes/history/index.md)
+          - [Buildroot v1.0 Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/release_notes/history/bl-v1.0.y.md)
+          - [Buildroot v2.0 Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/release_notes/history/bl-v2.0.y.md)
+          - [Buildroot v2.1 Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/release_notes/history/bl-v2.1.y.md)
+        - [Buildroot v2.2 Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/release_notes/bl-v2.2.y.md)
+      - [Device Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/index.md)
+        - [Peripheral Drivers](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/index.md)
+          - [USB](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/10-USB/index.md)
+            - [USB General Developer Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/10-USB/1-USB-General-Developer-Guide.md)
+            - [USB Gadget Developer Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/10-USB/2-USB-Gadget-Developer-Guide.md)
+            - [USB SQ Test Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/10-USB/3-USB-SQ-Test-Guide.md)
+          - [WDT](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/23-WDT.md)
+          - [Display](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/12-Display.md)
+          - [GPADC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/gpadc.md)
+          - [DDR](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/ddr.md)
+          - [Audio](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/17-Audio.md)
+          - [SPI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/SPI.md)
+          - [QSPI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/07-QSPI.md)
+          - [Clock](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/16-Clock.md)
+          - [RTC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/rtc.md)
+          - [WIFI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/WIFI.md)
+          - [PMIC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/14-PMIC.md)
+          - [CAN](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/15-CAN.md)
+          - [SDHC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/08-SDHC.md)
+          - [UART](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/05-UART.md)
+          - [V2D](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/13-V2D.md)
+          - [PINCTRL](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/01-PINCTRL.md)
+          - [CPUFREQ](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/15-Cpufreq.md)
+          - [I2C](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/06-I2C.md)
+          - [EtherCAT](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/22-EtherCAT.md)
+          - [DMA](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/21-DMA.md)
+          - [GMAC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/09-GMAC.md)
+          - [CRYPTO](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/18-CRYPTO.md)
+          - [PWM](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/03-PWM.md)
+          - [GPIO](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/02-GPIO.md)
+          - [Thermal](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/thermal.md)
+          - [IR-RX](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/04-IR-RX.md)
+          - [BT](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/BT.md)
+          - [PCIe](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/peripheral_driver/11-PCIe.md)
+        - [Device Management](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/device_management.md)
+        - [Solution Management](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/solution_management.md)
+        - [Boot Development Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/boot.md)
+        - [Standby](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/standby.md)
+        - [Product Line Tool](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/device/plt.md)
+      - [Camera Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/camera/index.md)
+        - [Camera Development Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/camera/camera_development_guide.md)
+        - [ISP API Development Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/camera/isp_api_development_guide.md)
+        - [ISP PQ Tools User Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/camera/isp_pq_tools_user_guide.md)
+      - [Multimedia](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/index.md)
+        - [Multimedia Development Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/mpp/index.md)
+          - [Multimedia Framework](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/mpp/01-multimedia_framework.md)
+          - [MPP](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/mpp/02-MPP.md)
+          - [VPU](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/mpp/03-VPU.md)
+          - [JPU](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/mpp/04-JPU.md)
+          - [CPP & ISP & MIPI-CSI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/mpp/05-CPP_ISP_MIPI-CSI.md)
+        - [Gstreamer User Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/media/gstreamer_user_guide.md)
+      - [Graphics Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/graphics/index.md)
+        - [Adapting AMD Graphics Cards on the K1 Platform](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/graphics/AMD_graphics_card_adaptation_reference.md)
+        - [Graphics Driver Framework](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/graphics/graphics_driver_framework.md)
+        - [Graphics Programming Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/graphics/graphics_programming_guide.md)
+        - [OpenCL Programming Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/graphics/openCL_programming_guide.md)
+        - [SpacemiT Display Panel Driver Use Cases](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/graphics/panel_porting_guide.md)
+      - [Kernel Debug](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/kernel_debug/index.md)
+        - [Linux File System Troubleshooting Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/kernel_debug/file_system_guide.md)
+        - [Linux DMA-BUF Debugging Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/kernel_debug/dma_buf_debug_guide.md)
+        - [Linux Memory Debug Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/kernel_debug/memory_debug_guide.md)
+        - [Linux Memory Reservation Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/kernel_debug/memory_reservation_guide.md)
+      - [Images](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/image.md)
+      - [Source Code](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/source.md)
+      - [FAQ](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k1_buildroot/faqs.md)
+    - [Introduction](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/intro.md)
+      - [Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/release_notes/index.md)
+        - [Buildroot 1.0 Release Notes](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/release_notes/bl-v1.0.y.md)
+      - [ESOS Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/index.md)
+        - [ESOS Drivers](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/index.md)
+          - [I2C](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/i2c.md)
+          - [SPI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/spi.md)
+          - [PINCTRL](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/pinctrl.md)
+          - [PWM](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/pwm.md)
+          - [RUART](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/ruart.md)
+          - [RTIMER](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/rtimer.md)
+          - [RPMsg](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/rpmsg.md)
+          - [RGMAC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/rgmac.md)
+          - [RCAN](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/rcan.md)
+          - [DMA](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/dma.md)
+          - [GPIO](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_driver/gpio.md)
+        - [ESOS Development Guides](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_dev_guide.md)
+        - [ESOS Power Management](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_power.md)
+        - [ESOS Heterogeneous Communication](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/esos/esos_comm.md)
+      - [Device Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/index.md)
+        - [Peripheral Drivers](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/index.md)
+          - [USB](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/10-USB/index.md)
+            - [USB General Developer Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/10-USB/1-USB-General-Developer-Guide.md)
+            - [USB Gadget Developer Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/10-USB/2-USB-Gadget-Developer-Guide.md)
+            - [USB SQ Test Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/10-USB/3-USB-SQ-Test-Guide.md)
+          - [Reset](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/Reset.md)
+          - [WDT](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/23-WDT.md)
+          - [Display](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/12-Display.md)
+          - [DDR](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/ddr.md)
+          - [Audio](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/17-Audio.md)
+          - [SPI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/SPI.md)
+          - [Timer](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/Timer.md)
+          - [Clock](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/16-Clock.md)
+          - [QSPI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/07-QSPI.md)
+          - [WIFI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/WIFI.md)
+          - [PMIC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/14-PMIC.md)
+          - [CAN](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/15-CAN.md)
+          - [SDHC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/08-SDHC.md)
+          - [UART](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/05-UART.md)
+          - [V2D](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/13-V2D.md)
+          - [PINCTRL](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/01-PINCTRL.md)
+          - [CPUFREQ](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/15-Cpufreq.md)
+          - [I2C](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/06-I2C.md)
+          - [DMA](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/21-DMA.md)
+          - [EtherCAT](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/22-EtherCAT.md)
+          - [RTC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/24-RTC.md)
+          - [GMAC](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/09-GMAC.md)
+          - [PWM](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/03-PWM.md)
+          - [GPIO](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/02-GPIO.md)
+          - [Thermal](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/thermal.md)
+          - [UFS](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/ufs.md)
+          - [IR-RX](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/04-IR-RX.md)
+          - [BT](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/BT.md)
+          - [PCIe](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/peripheral_driver/11-PCIe.md)
+        - [Device Management](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/device_management.md)
+        - [Solution Management](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/solution_management.md)
+        - [Boot Development Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/boot.md)
+        - [Secure Boot Development Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/secureboot.md)
+        - [Standby](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/standby.md)
+        - [HMP (Heterogeneous Multi-Processing) User Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/hmp.md)
+        - [Product Line Tool](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/plt.md)
+        - [Production Programming Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/device/tlv.md)
+      - [Multimedia](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/index.md)
+        - [Multimedia Developer Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/mpp/index.md)
+          - [Multimedia Framework](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/mpp/01-multimedia_framework.md)
+          - [MPP](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/mpp/02-MPP.md)
+          - [VPU](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/mpp/03-VPU.md)
+          - [MIPI-CSI](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/mpp/05-MIPI-CSI.md)
+        - [FFmpeg Usage Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/ffmpeg_user_guide.md)
+        - [Gstreamer Usage Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/media/gstreamer_user_guide.md)
+      - [Graphics Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/graphics/index.md)
+        - [Graphics Driver Framework](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/graphics/graphics_driver_framework.md)
+        - [Graphic Programming Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/graphics/graphics_programming_guide.md)
+        - [OpenCL Programming Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/graphics/openCL_programming_guide.md)
+        - [SpacemiT Panel Porting Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/graphics/panel_porting_guide.md)
+      - [DPDK Development](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/dpdk/index.md)
+        - [K3 GMAC DPDK User Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/dpdk/k3_GMAC_DPDK_user_guide.md)
+      - [Kernel Debug](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/kernel_debug/index.md)
+        - [Linux File System Troubleshooting Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/kernel_debug/file_system_guide.md)
+        - [Linux DMA-BUF Debugging Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/kernel_debug/dma_buf_debug_guide.md)
+        - [Linux Memory Debugging Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/kernel_debug/memory_debug_guide.md)
+        - [Linux Memory Reservation Guide](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/kernel_debug/memory_reservation_guide.md)
+      - Security
+        - secure\_storage.md
+        - white paper
+        - support matrix
+        - tee architecture
+        - tee image
+        - key\_management\_lifecycle.md
+        - ta guide
         - Documentation group
-          - MUSE Pi / MUSE Pi Pro Expansion I/O Definitions
-      - Remote Desktop Access Guide
-      - FAQ
-      - MIPI Camera Usage and FAQ
-  - Development Guide
-    - Kernel Compile
-    - Qt User Guide
-    - Javascript User Guide
-    - Python User Guide
-    - Docker User Guide
-    - IDE
-    - Coredump
-    - Perf Usage Note
-    - AMD Graphics Card Usage Guide
-    - read-only-rootfs-config Usage Instructions
-    - Package Hosting Service
-    - K3 NOR Second Boot Device Configuration Guide
-    - RT-Linux User Guide
-    - ESOS Development Guide
-  - System Integration
-    - Bianbu 1.0 ROOTFS Creation
-    - Bianbu 2.0 ROOTFS Creation
-    - Bianbu 2.1
-      - Bianbu 2.1/2.2 ROOTFS Creation
-    - Bianbu 3.0 ROOTFS Creation
-    - Single Application ROOTFS Creation
-    - Image Creation Guide
-    - UEFI Firmware and System Image Creation Guide
-    - Bianbu 4.0 ROOTFS Creation
-    - Bianbu 4.0 UEFI Image Creation
-    - ISO Image Creation Guide
-  - FAQ
-- Buildroot
-  - Introduction
-    - Release Notes
-      - Release History
-        - Buildroot v1.0 Release Notes
-        - Buildroot v2.0 Release Notes
-        - Buildroot v2.1 Release Notes
-      - Buildroot v2.2 Release Notes
-    - Device Development
-      - Peripheral Drivers
-        - USB
-          - USB General Developer Guide
-          - USB Gadget Developer Guide
-          - USB SQ Test Guide
-        - WDT
-        - Display
-        - GPADC
-        - DDR
-        - Audio
-        - SPI
-        - QSPI
-        - Clock
-        - RTC
-        - WIFI
-        - PMIC
-        - CAN
-        - SDHC
-        - UART
-        - V2D
-        - PINCTRL
-        - CPUFREQ
-        - I2C
-        - EtherCAT
-        - DMA
-        - GMAC
-        - CRYPTO
-        - PWM
-        - GPIO
-        - Thermal
-        - IR-RX
-        - BT
-        - PCIe
-      - Device Management
-      - Solution Management
-      - Boot Development Guide
-      - Standby
-      - Product Line Tool
-    - Camera Development
-      - Camera Development Guide
-      - ISP API Development Guide
-      - ISP PQ Tools User Guide
-    - Multimedia
-      - Multimedia Development Guide
-        - Multimedia Framework
-        - MPP
-        - VPU
-        - JPU
-        - CPP & ISP & MIPI-CSI
-      - Gstreamer User Guide
-    - Graphics Development
-      - Adapting AMD Graphics Cards on the K1 Platform
-      - Graphics Driver Framework
-      - Graphics Programming Guide
-      - OpenCL Programming Guide
-      - SpacemiT Display Panel Driver Use Cases
-    - Kernel Debug
-      - Linux File System Troubleshooting Guide
-      - Linux DMA-BUF Debugging Guide
-      - Linux Memory Debug Guide
-      - Linux Memory Reservation Guide
-    - Images
-    - Source Code
-    - FAQ
-  - Introduction
-    - Release Notes
-      - Buildroot 1.0 Release Notes
-    - ESOS Development
-      - ESOS Drivers
-        - I2C
-        - SPI
-        - PINCTRL
-        - PWM
-        - RUART
-        - RTIMER
-        - RPMsg
-        - RGMAC
-        - RCAN
-        - DMA
-        - GPIO
-      - ESOS Development Guides
-      - ESOS Power Management
-      - ESOS Heterogeneous Communication
-    - Device Development
-      - Peripheral Drivers
-        - USB
-          - USB General Developer Guide
-          - USB Gadget Developer Guide
-          - USB SQ Test Guide
-        - Reset
-        - WDT
-        - Display
-        - DDR
-        - Audio
-        - SPI
-        - Timer
-        - Clock
-        - QSPI
-        - WIFI
-        - PMIC
-        - CAN
-        - SDHC
-        - UART
-        - V2D
-        - PINCTRL
-        - CPUFREQ
-        - I2C
-        - DMA
-        - EtherCAT
-        - RTC
-        - GMAC
-        - PWM
-        - GPIO
-        - Thermal
-        - UFS
-        - IR-RX
-        - BT
-        - PCIe
-      - Device Management
-      - Solution Management
-      - Boot Development Guide
-      - Secure Boot Development Guide
-      - Standby
-      - HMP (Heterogeneous Multi-Processing) User Guide
-      - Product Line Tool
-      - Production Programming Guide
-    - Multimedia
-      - Multimedia Developer Guide
-        - Multimedia Framework
-        - MPP
-        - VPU
-        - MIPI-CSI
-      - FFmpeg Usage Guide
-      - Gstreamer Usage Guide
-    - Graphics Development
-      - Graphics Driver Framework
-      - Graphic Programming Guide
-      - OpenCL Programming Guide
-      - SpacemiT Panel Porting Guide
-    - DPDK Development
-      - K3 GMAC DPDK User Guide
-    - Kernel Debug
-      - Linux File System Troubleshooting Guide
-      - Linux DMA-BUF Debugging Guide
-      - Linux Memory Debugging Guide
-      - Linux Memory Reservation Guide
-    - Security
-      - secure\_storage.md
-      - white paper
-      - support matrix
-      - tee architecture
-      - tee image
-      - key\_management\_lifecycle.md
-      - ta guide
-      - Documentation group
-        - ca guide
-      - examples
-      - debug\_guide.md
-      - key\_provisioning.md
-    - Images
-    - Source Code
-    - FAQ
-  - Tools
-- OpenHarmony
-  - 1 K1 OH5.0 intro
-    - 2 K1 OH5.0 build flash
-    - 3 K1 OH5.0 porting
-    - 4 K1 OH5.0 customization
-    - 5 K1 OH5.0 debugging
-    - 6 K1 OH5.0 app dev
-    - 7 K1 OH5.0 ai build
-    - 8 K1 OH5.0 driver dev
-    - 9 K1 OH5.0 ota
-    - 10 K1 OH5.0 third party
-    - 11 K1 OH5.0 test apps
-    - 12 K1 OH5.0 mipi sensor
-  - K1 OH6.1
-    - 3 K1 OH6.1 LTS build flash
-    - 4 K1 OH6.1 porting
-    - 5 K1 OH6.1 customization
-    - 6 K1 OH6.1 debugging
-    - 7 K1 OH6.1 ota
-  - K3 OH6.1
-    - 3 K3 OH6.1 LTS build flash
-    - 4 K3 OH6.1 porting
-    - 5 K3 OH6.1 customization
-    - 6 K3 OH6.1 debugging
-    - 7 K3 OH6.1 ota
-  - Technical Topics
-    - index（待对应语言正文发布）
-      - 1 OH AI yolo（待有介绍或可读子项）
-      - 2 OH AI llmchat（待有介绍或可读子项）
-      - 3 OH AI rvvdemo（待有介绍或可读子项）
-      - 4 OH AI ttsdemo（待有介绍或可读子项）
-      - 5 OH AI asrdemo（待有介绍或可读子项）
-      - 6 OH AI opencvdemo（待有介绍或可读子项）
-      - 7 OH AI vlmdemo（待有介绍或可读子项）
-    - index（待对应语言正文发布）
-      - Documentation group（待有介绍或可读子项）
-        - 1 OH6.1 ai inference lib（待有介绍或可读子项）
-      - 2 OH6.1 modelzoo perf（待有介绍或可读子项）
-    - index（待对应语言正文发布）
-      - 1 K1 OH power debug（待有介绍或可读子项）
-    - index（待对应语言正文发布）
-      - 1 oh61 web（待有介绍或可读子项）
-    - index（待对应语言正文发布）
-      - 1 OH6.1 multiscreen dev（待有介绍或可读子项）
-    - Skill
-- OpenWrt
-  - Download and Build
-  - Device Management
-  - Solution Management
-  - Support Devices
-- Other Operating Systems
-  - Ubuntu
-    - 1 ubuntu flashing
-  - openKylin
-    - 1 openkylin flashing
-  - openEuler
-    - 1 openeuler flashing
-
-</details>
-
-<details>
-<summary>Software Stack</summary>
-
-- Overview
-- Application Software Stack
-  - AI SDK
-  - LLM SDK
-  - Speech SDK
-  - LangChain
-  - Ollama
-  - LocalAI
-  - OpenWebUI
-  - LlamaIndex
-- Compute Software Stack
-  - AI Compute Software Stack Overview
-  - AI Compute Software Stack List
-    - SpacemiT-ONNXRuntime
-    - ONNX Runtime EP Accelerated Operators
-    - ONNXRuntime EP FAQ
-    - xslim
-    - llama.cpp
-    - vLLM
-    - Triton
-    - Quick Start Guide
-    - ModelZoo
-  - Computer Vision Libraries
-  - Other Mathematical Libraries
-- Compute Architecture
-  - Design Philosophy
-  - Matrix Extension Instruction Set
-  - SpacemiT AI Matrix Extension Instruction Set
-
-</details>
-
-<details>
-<summary>Tools</summary>
-
-- Bianbu Cloud
-  - SpacemiT Cloud User Guide
-- User Manuals
-  - Cross-Compilation Toolchain User Guide
-  - Flashing Tool User Manual
-  - JTAG Debugging Tool User Guide
-  - Trace User Guide
-- SpacemiT Studio
-  - Overview
-  - Quick Start
-  - User Guide
-    - Development Tools
-      - Flash Tools
-      - System Tools
-      - Remote Device Sharing
-    - Device Management
-    - Terminal
-    - Development Cases
-    - Cloud Development
-    - App Center
-    - SpacemiT AI Assistant
-    - Settings
-  - FAQ
-
-</details>
-
-<details>
-<summary>Get Started（待至少一个下级文档发布）</summary>
-
-- Bianbu Guides and Examples（待对应语言正文发布）
-  - 1. K1 MUSE Pi Pro 教学资料（待对应语言正文发布）
-  - 2. ROS2 使用说明（待对应语言正文发布）
-  - 3. gpiozero 使用说明（待对应语言正文发布）
-  - 4. 外设模块参考说明（待对应语言正文发布）
-  - 5. SpacemiT AI SDK（待对应语言正文发布）
-  - 6. AI基础模块参考说明（待对应语言正文发布）
-  - 7. 综合应用案例目录（待对应语言正文发布）
-  - 8. 案例1—AI聊天机器人（待对应语言正文发布）
-  - 9. 案例2—人脸识别应用（待对应语言正文发布）
-  - 10. 案例3—语音控制电机（待对应语言正文发布）
-  - 11. 案例4—数字识别系统（待对应语言正文发布）
-  - 12. 案例5—IMU惯导模块使用（待对应语言正文发布）
-  - 13. 案例6—驱动开发和使用（待对应语言正文发布）
-  - 14. 案例7—基于EtherCAT控制电机（待对应语言正文发布）
-  - 15. 常见问题解答（待对应语言正文发布）
-- Large Language Model Development Guides and Examples（待对应语言正文发布）
-  - 1. 基于 K1 AI CPU 大模型部署落地（待对应语言正文发布）
-  - 2. 进迭云平台使用指南（待对应语言正文发布）
-  - 3. 大模型部署指南（待对应语言正文发布）
-- OpenHarmony Guides and Examples（待对应语言正文发布）
-  - 简介（待对应语言正文发布）
-
-</details>
-
-<details>
-<summary>AI Computer</summary>
-
-- Functional SDKs
-  - AI SDK
-  - LLM SDK
-  - Speech SDK
-- Agent Applications
-  - Application Overview
-  - AI NAS
-  - Zenow
-  - Yumeet
-  - File2MD
-  - Seewise
-  - Agentforce
-  - Claude Code
-  - OpenClaw
-  - Hermes
-  - DeepSeek Harness
-  - Multi-Stream Video Analysis (YOLO Demo)
-  - Multi-Stream ASR
-  - OpenWebUI
-  - SpacemiT AI Lab
-
-</details>
-
-<details>
-<summary>AI Robot</summary>
-
-- K3
-  - 1. Platform Overview
-  - 2. Quick Start
-    - 2.1 Power-On and Boot
-    - 2.2 Flashing
-    - 2.3 Building and Compilation
-    - 2.4 Running Examples
-  - 3. Reference Solutions
-    - 3.1 Reachy Mini Desktop Robot
-    - 3.2 Linksee Wheeled Robot
-    - 3.3 Robotic Arm
-      - 3.3.1 LeRobot Real-World Training and Inference
-      - 3.3.2 LeRobot Simulation Training and Inference
-      - 3.3.3 LeRobot ONNX Deployment Guide
-      - 3.3.4 Dice Game
-    - 3.4 Humanoid Robot
-    - 3.5 RiVision - Edge AI Video Analytics
-    - 3.6 Unitree Go2 Quadruped Robot
-  - 4. AI and Algorithms
-    - 4.1 Speech
-      - 4.1.1 ASR
-      - 4.1.2 TTS
-      - 4.1.3 VAD
-      - 4.1.4 Voiceprint
-    - 4.2 Vision
-      - 4.2.1 Object Detection
-      - 4.2.2 Instance Segmentation
-      - 4.2.3 Human Pose Estimation
-      - 4.2.4 Face Detection
-      - 4.2.5 Gesture Recognition
-      - 4.2.6 Image Classification
-      - 4.2.7 Facial Expression and Emotion Recognition
-      - 4.2.8 Action Recognition
-      - 4.2.9 Multi-Object Tracking
-      - 4.2.10 Face Recognition
-    - 4.3 Reinforcement Learning
-    - 4.4 LLM
-    - 4.5 Agent
-    - 4.6 VLM
-    - 4.7 Voice Control
-  - 5. Robot Development
-    - 5.1 Machine Perception
-      - 5.1.1 Object Detection
-      - 5.1.2 Face Detection
-      - 5.1.3 Person Detection
-      - 5.1.4 Body Pose Estimation
-      - 5.1.5 Gesture Recognition
-      - 5.1.6 Instance Segmentation
-      - 5.1.7 Semantic Segmentation
-      - 5.1.8 Object Tracking
-      - 5.1.9 Action Recognition
-    - 5.2 Motion Control
-      - 5.2.1 Chassis Control
-      - 5.2.2 Gimbal Control
-      - 5.2.3 Gripper Control
-      - 5.2.4 Robot Arm Control
-      - 5.2.5 Robotic Arm Component Control
-    - 5.3 Localization and Navigation
-      - 5.3.1 Cartographer
-      - 5.3.2 slam\_toolbox
-      - 5.3.3 rtabmap
-      - 5.3.4 ORB-SLAM3
-      - 5.3.5 SpacemiT VSLAM
-    - 5.4 Path Planning
-      - 5.4 nav2
-    - 5.5 Media Transmission
-      - 5.5.1 Encoding
-      - 5.5.2 Decoding
-    - 5.6 Basic Sensors
-      - 5.6.2 IMU
-      - 5.6.3 Motor
-      - 5.6.4 Lidar
-      - 5.6.5 Button
-      - 5.6.6 Power
-      - 5.6.7 LED
-      - 5.6.8 IO
-      - 5.6.9 WiFi
-      - 5.6.11 NFC
-      - 5.6.12 Light Sensor
-  - 6. System and Platform
-    - 6.1 System Services
-      - 6.1.1 dma
-      - 6.1.2 shm
-      - 6.1.3 sys
-    - 6.2 Peripherals and Drivers
-      - 6.2.1 Motor
-      - 6.2.2 Lidar
-      - 6.2.3 IMU
-      - 6.2.4 Key
-      - 6.2.5 Light Sensor
-      - 6.2.6 IO
-      - 6.2.7 NFC
-      - 6.2.8 WiFi
-      - 6.2.9 LED
-      - 6.2.10 5G
-      - 6.2.11 PM
-      - 6.2.12 Gimbal
-    - 6.3 Multimedia
-      - 6.3.1 MPP
-      - Multimedia audio
-      - 6.3.4 Audio Algorithm
-    - 6.4 Real-Time System
-      - 6.4.1 Real-Time Linux
-      - 6.4.2 Real-Time RTOS
-      - 6.4.3 Heterogeneous Communication
-    - 6.5 High-Performance Computing Library
-      - 6.5.1 OpenCV RVV
-      - 6.5.2 Eigen RVV
-      - 6.5.3 OpenBLAS RVV
-      - 6.5.4 OpenVML RVV
-    - 6.6 ROS2
-      - 6.6.1 ROS2 Installation
-      - 6.6.2 ROS2 Camera Sensor Usage
-  - 7. Release Notes
-    - V20260330
-    - V20260430
-    - V20260530
-- K1
-  - Introduction
-  - Images
-  - 1. Quick Start
-    - 1.1 Hardware Overview
-      - 1.1.1 MUSE Pi Pro
-    - 1.2 System Flashing
-      - 1.2.1 MUSE Pi Pro Firmware Flashing
-    - 1.3 Environment Setup
-    - 1.4 Remote Access
-    - 1.5 Resources Summary
-    - 1.6 Supported Hardware List
-  - 2. ROS2\_LXQT Basic Usage
-    - 2.1 System Feature Overview
-    - 2.2 Development Documentation Index
-    - 2.3 System Dependency Installation
-    - 2.4 Python Usage
-    - 2.5 C++ Usage
-    - 2.6 Docker Usage
-      - 2.6.1 Docker Environment Setup
-      - 2.6.2 Node-RED Usage Guide
-      - 2.6.3 JupyterLab Usage Guide
-      - 2.6.4 DemoZoo Container Usage Guide
-    - 2.7 Automatic Startup on Boot
-  - 3. Basic Application Development
-    - 3.1 Image Capture and Applications
-      - 3.1.1 MIPI camera usage
-      - 3.1.2 USB camera usage
-      - 3.1.3 Using a USB Camera with Python
-    - 3.2 Audio Capture and Applications
-      - Microphone Hardware Setup and Debugging
-      - Speaker Hardware Setup and Debugging
-      - Audio Capture with USB Microphone
-      - Array Microphone Usage Guide
-    - 3.3 Pin Applications
-      - 3.3.1 Pin Definition Description
-      - 3.3.2 GPIO Usage Instructions
-      - 3.3.3 PWM Usage Instructions
-      - 3.3.4 I2C Usage Instructions
-      - 3.3.5 SPI Usage Instructions
-    - 3.4 Multimedia Applications
-      - 3.4.1 JDK Introduction
-      - 3.4.2 JDK Reference Examples
-      - 3.4.3 JDK API Guide (with Python Bindings)
-    - 3.5 High-Performance Computing Library Usage
-      - 3.5.1 OpenCV Usage on RVV
-      - 3.5.2 Eigen Usage on RVV
-      - 3.5.3  OpenBLAS RVV Usage
-      - 3.5.4 OpenVML RVV Usage
-    - 3.6 SDK SDK Integration
-      - 3.6.1 Depth Camera Usage Guide
-    - 3.7 Image Processing Acceleration
-      - 3.7.1 OpenCL Image Preprocessing Acceleration
-    - 3.8 RealSense Depth Camera Usage
-      - 3.8.1 RealSense D4xx Series Depth Camera
-      - 3.8.2 RealSense L515 Depth Camera
-  - 4. Model Development Guide
-    - 4.1 Demo Zoo Overview
-    - 4.2 Python Inference Example
-    - 4.3 C++ Inference Example
-    - 4.4 YOLOv8 Training and Deployment Pipeline
-  - 5. AI Algorithm Usage Guide
-    - 5.0 Preliminary Knowledge
-    - 5.1 Quick Start
-      - 5.1.1 Voice Activity Detection (VAD)
-      - 5.1.2 Speech to Text (ASR)
-      - 5.1.3 Large Language Models (LLM)
-      - 5.1.4 Speech Input LLM Output
-      - 5.1.5 Text to Speech (TTS)
-      - 5.1.6 Function Calling
-      - 5.1.7 Vision Language Model (VLM)
-      - 5.1.8 LLMDet
-    - 5.2 AI Framwork Support
-      - 5.2.1 Ultralytics Usage Guide
-  - 6. Robot Application Development
-    - 6.1 OS Preparation
-      - 6.1.1 Bianbu Robot Installation
-      - 6.1.2 ROS2 Installation
-    - 6.2 ROS2 API
-      - 6.2.1 Camera System
-        - USB Camera Node
-        - ROS2 MIPI Camera Node API
-      - 6.2.2 Human-Robot Interaction
-        - Message Interface Specifications
-        - Audio Capture Node
-        - VAD Node
-        - ASR Node
-      - 6.2.3 Robot Perception
-      - 6.2.4 Sensor System
-        - Lidar Usage
-        - CMP10A IMU usage
-    - 6.3 Visual DNN Library
-      - 6.3.1 Object Detection
-        - YOLO
-      - 6.3.2 Image Classification
-        - mobilenetv2
-      - 6.3.3 Image Segmentation
-        - UNet
-    - 6.4 Robot Algorithm Library
-      - 6.4.1 Robot Perception
-        - Human Pose Detection
-        - YOLO-World Object Detection
-        - Mobile Robot Human Following
-        - OCR (Optical Character Recognition)
-        - YOLOE Object Detection
-      - 6.4.2 Human-Robot Interaction
-        - Automatic Speech Recognition (ASR)
-        - Text-to-Speech (TTS)
-        - LLM Chat Module
-        - Sound Localization
-      - 6.4.3 Map Building and Navigation
-        - SLAM
-        - Navigation2
-        - VSLAM (SVO Series)
-        - Dynamic Object Following
-        - VSLAM Based on RTAB-Map
-      - 6.4.4 AI Robotic Arm
-        - LeRobot User Guide
-      - 6.4.5 Control Protocols
-        - Control Motor Based on EtherCAT
-    - 6.5 Robot Application Cases
-      - Human-Robot Interaction
-        - Human-Following AGV
-        - Smart Retail with Robotic Arm
-      - Environmental Perception
-        - AGV Mapping and Navigation
-      - Large Languange Model
-        - AI Chatbot
-      - Wheeltec ROS Differential Drive Robot Adaptation
-        - Wheeltec ROS Differential Drive Robot Adaptation
-    - 6.6 Robot Simulation Development
-      - 6.6.1 Isaac Sim Simulation Mapping
-      - 6.6.2 Isaac Sim Simulation Navigation
-    - 6.7 ROS2 Common ROS2 Functions Guide
-      - 6.7.1 ROS 2 RViz2 Visualization on Windows
-  - 7. Advanced Development
-    - 7.2 perf + FlameGraph Tutorial
-    - 7.1 Model Quantization Development
-    - 7.3 Netdata Tutorial
-  - FAQ
-  - Appendix
-
-</details>
-
-<!-- navigation:end -->
-
-## 维护流程
-
-1. 通过[文档反馈与治理调整](https://github.com/leiw5173/docs_center/issues/new?template=document-feedback.yml)提交分类申请，写清父目录、名称、内容范围、来源仓库和负责人。
-2. 审核后在治理仓库的 PR 修改 `document-center/categories.json`。正文继续由对应仓库维护。治理仓库自有的栏目概述放在对应语言目录下。
-3. 运行 `npm run sync:categories` 生成接入表单、本页和治理仓库的中英文概述索引，再运行 `npm test` 校验结构、生成结果和现有接入流程。使用 `npm run --silent sync:categories -- --directory-form` 可查看切换后的表单。
-4. 正式预览按候选 PR 的完整提交 SHA 从 GitHub 读取 `document-center/categories.json`。启用统一目录后，目录门禁逐项对比预览的节点 ID、父级、排序、标题、正文来源、语言规则和旧入口映射。目录读取失败或比对有差异时，预览检查失败。
+          - ca guide
+        - examples
+        - debug\_guide.md
+        - key\_provisioning.md
+      - [Images](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/image.md)
+      - [Source Code](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/source.md)
+      - [FAQ](https://github.com/spacemit-com/docs-buildroot/blob/main/en/k3_buildroot/faqs.md)
+    - [Tools](https://github.com/spacemit-com/docs-buildroot/blob/main/en/tools.md)
+  - [OpenHarmony](https://github.com/spacemit-com/docs-openharmony/blob/main/en/root_overview.md)
+    - 1 K1 OH5.0 intro
+      - 2 K1 OH5.0 build flash
+      - 3 K1 OH5.0 porting
+      - 4 K1 OH5.0 customization
+      - 5 K1 OH5.0 debugging
+      - 6 K1 OH5.0 app dev
+      - 7 K1 OH5.0 ai build
+      - 8 K1 OH5.0 driver dev
+      - 9 K1 OH5.0 ota
+      - 10 K1 OH5.0 third party
+      - 11 K1 OH5.0 test apps
+      - 12 K1 OH5.0 mipi sensor
+    - K1 OH6.1
+      - 3 K1 OH6.1 LTS build flash
+      - 4 K1 OH6.1 porting
+      - 5 K1 OH6.1 customization
+      - 6 K1 OH6.1 debugging
+      - 7 K1 OH6.1 ota
+    - K3 OH6.1
+      - 3 K3 OH6.1 LTS build flash
+      - 4 K3 OH6.1 porting
+      - 5 K3 OH6.1 customization
+      - 6 K3 OH6.1 debugging
+      - 7 K3 OH6.1 ota
+    - Technical Topics
+      - index（待对应语言正文发布）
+        - 1 OH AI yolo（待有介绍或可读子项）
+        - 2 OH AI llmchat（待有介绍或可读子项）
+        - 3 OH AI rvvdemo（待有介绍或可读子项）
+        - 4 OH AI ttsdemo（待有介绍或可读子项）
+        - 5 OH AI asrdemo（待有介绍或可读子项）
+        - 6 OH AI opencvdemo（待有介绍或可读子项）
+        - 7 OH AI vlmdemo（待有介绍或可读子项）
+      - index（待对应语言正文发布）
+        - Documentation group（待有介绍或可读子项）
+          - 1 OH6.1 ai inference lib（待有介绍或可读子项）
+        - 2 OH6.1 modelzoo perf（待有介绍或可读子项）
+      - index（待对应语言正文发布）
+        - 1 K1 OH power debug（待有介绍或可读子项）
+      - index（待对应语言正文发布）
+        - 1 oh61 web（待有介绍或可读子项）
+      - index（待对应语言正文发布）
+        - 1 OH6.1 multiscreen dev（待有介绍或可读子项）
+      - Skill
+  - [OpenWrt](https://github.com/spacemit-com/docs-openwrt/blob/main/en/root_overview.md)
+    - [Download and Build](https://github.com/spacemit-com/docs-openwrt/blob/main/en/openwrt_quickstart.md)
+    - [Device Management](https://github.com/spacemit-com/docs-openwrt/blob/main/en/openwrt_device_management.md)
+    - [Solution Management](https://github.com/spacemit-com/docs-openwrt/blob/main/en/openwrt_solution_management.md)
+    - [Support Devices](https://github.com/spacemit-com/docs-openwrt/blob/main/en/support_devices.md)
+  - [Other Operating Systems](https://github.com/spacemit-com/docs-ecosys/blob/main/en/root_overview.md)
+    - [Ubuntu](https://github.com/spacemit-com/docs-ecosys/blob/main/zh/ubuntu/index.md)
+      - 1 ubuntu flashing
+    - openKylin
+      - 1 openkylin flashing
+    - openEuler
+      - 1 openeuler flashing
+- [Software Stack](https://github.com/spacemit-com/docs-ai/tree/main/en)
+  - [Overview](https://github.com/spacemit-com/docs-ai/blob/main/en/intro/root_overview.md)
+  - [Application Software Stack](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/index.md)
+    - [AI SDK](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/ai-sdk.md)
+    - [LLM SDK](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/llmsdk.md)
+    - [Speech SDK](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/speechsdk.md)
+    - [LangChain](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/en/application_tools/langchain.md)（历史版本）
+    - [Ollama](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/en/application_tools/ollama.md)（历史版本）
+    - [LocalAI](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/en/application_tools/localai.md)（历史版本）
+    - [OpenWebUI](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/en/application_tools/openwebui.md)（历史版本）
+    - [LlamaIndex](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/en/application_tools/llamaindex.md)（历史版本）
+  - [Compute Software Stack](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/index.md)
+    - [AI Compute Software Stack Overview](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack.md)
+    - [AI Compute Software Stack List](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/index.md)
+      - [SpacemiT-ONNXRuntime](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/onnxruntime.md)
+      - [ONNX Runtime EP Accelerated Operators](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/onnxruntime_ep_ops.md)
+      - [ONNXRuntime EP FAQ](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/onnxruntime_ep_faq.md)
+      - [xslim](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/xslim.md)
+      - [llama.cpp](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/llama.cpp.md)
+      - [vLLM](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/vllm.md)
+      - [Triton](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/triton.md)
+      - [Quick Start Guide](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/quick_start.md)
+      - [ModelZoo](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/ai_compute_stack/modelzoo.md)
+    - [Computer Vision Libraries](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/cv_library.md)
+    - [Other Mathematical Libraries](https://github.com/spacemit-com/docs-ai/blob/main/en/compute_stack/math_library.md)
+  - [Compute Architecture](https://github.com/spacemit-com/docs-ai/blob/main/en/architecture/index.md)
+    - [Design Philosophy](https://github.com/spacemit-com/docs-ai/blob/main/en/architecture/concept.md)
+    - [Matrix Extension Instruction Set](https://github.com/spacemit-com/docs-ai/blob/main/en/architecture/instruction.md)
+    - [SpacemiT AI Matrix Extension Instruction Set](https://github.com/spacemit-com/docs-ai/blob/main/en/architecture/ime_extension.md)
+- [Tools](../en/tools.md)
+  - [Bianbu Cloud](https://github.com/spacemit-com/docs-cloud/blob/main/en/index.md)
+    - [SpacemiT Cloud User Guide](https://github.com/spacemit-com/docs-cloud/blob/main/en/cloud_user_guide.md)
+  - [User Manuals](https://github.com/spacemit-com/docs-tool/tree/main/en/user_guide)
+    - [Cross-Compilation Toolchain User Guide](https://github.com/spacemit-com/docs-tool/blob/main/en/user_guide/cross_compiler_user_guide.md)
+    - [Flashing Tool User Manual](https://github.com/spacemit-com/docs-tool/blob/main/en/user_guide/flasher_user_guide.md)
+    - [JTAG Debugging Tool User Guide](https://github.com/spacemit-com/docs-tool/blob/main/en/user_guide/jtag_debug_user_guide.md)
+    - [Trace User Guide](https://github.com/spacemit-com/docs-tool/blob/main/en/user_guide/trace_user_guide.md)
+  - [SpacemiT Studio](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/index.md)
+    - [Overview](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/overview.md)
+    - [Quick Start](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/quick_start.md)
+    - [User Guide](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/index.md)
+      - [Development Tools](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/dev_tools/index.md)
+        - [Flash Tools](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/dev_tools/flash.md)
+        - [System Tools](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/dev_tools/system_tools.md)
+        - [Remote Device Sharing](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/dev_tools/remote_access.md)
+      - [Device Management](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/devices.md)
+      - [Terminal](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/terminal.md)
+      - [Development Cases](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/cases.md)
+      - [Cloud Development](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/cloud.md)
+      - [App Center](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/app_store.md)
+      - [SpacemiT AI Assistant](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/ai.md)
+      - [Settings](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/user_guide/settings.md)
+    - [FAQ](https://github.com/spacemit-com/docs-tool/blob/main/en/studio/faq.md)
+- Get Started（待至少一个下级文档发布）
+  - Bianbu Guides and Examples（待对应语言正文发布）
+    - 1. K1 MUSE Pi Pro 教学资料（待对应语言正文发布）
+    - 2. ROS2 使用说明（待对应语言正文发布）
+    - 3. gpiozero 使用说明（待对应语言正文发布）
+    - 4. 外设模块参考说明（待对应语言正文发布）
+    - 5. SpacemiT AI SDK（待对应语言正文发布）
+    - 6. AI基础模块参考说明（待对应语言正文发布）
+    - 7. 综合应用案例目录（待对应语言正文发布）
+    - 8. 案例1—AI聊天机器人（待对应语言正文发布）
+    - 9. 案例2—人脸识别应用（待对应语言正文发布）
+    - 10. 案例3—语音控制电机（待对应语言正文发布）
+    - 11. 案例4—数字识别系统（待对应语言正文发布）
+    - 12. 案例5—IMU惯导模块使用（待对应语言正文发布）
+    - 13. 案例6—驱动开发和使用（待对应语言正文发布）
+    - 14. 案例7—基于EtherCAT控制电机（待对应语言正文发布）
+    - 15. 常见问题解答（待对应语言正文发布）
+  - Large Language Model Development Guides and Examples（待对应语言正文发布）
+    - 1. 基于 K1 AI CPU 大模型部署落地（待对应语言正文发布）
+    - 2. 进迭云平台使用指南（待对应语言正文发布）
+    - 3. 大模型部署指南（待对应语言正文发布）
+  - OpenHarmony Guides and Examples（待对应语言正文发布）
+    - 简介（待对应语言正文发布）
+- [AI Computer](https://github.com/spacemit-com/docs-ai/tree/main/en)
+  - [Functional SDKs](https://github.com/spacemit-com/docs-ai/tree/main/en/application_tools)
+    - [AI SDK](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/ai-sdk.md)
+    - [LLM SDK](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/llmsdk.md)
+    - [Speech SDK](https://github.com/spacemit-com/docs-ai/blob/main/en/application_tools/speechsdk.md)
+  - [Agent Applications](https://github.com/spacemit-com/docs-ai/tree/main/en)
+    - [Application Overview](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/index.md)
+    - [AI NAS](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/ainas.md)
+    - [Zenow](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/zenow.md)
+    - [Yumeet](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/yumeet.md)
+    - [File2MD](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/file2md.md)
+    - [Seewise](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/seewise.md)
+    - [Agentforce](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/agentforce.md)
+    - [Claude Code](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/claude.md)
+    - [OpenClaw](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/openclaw.md)
+    - [Hermes](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/hermes.md)
+    - [DeepSeek Harness](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/ds_harness.md)
+    - [Multi-Stream Video Analysis (YOLO Demo)](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/multi_stream_vision.md)
+    - [Multi-Stream ASR](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/multi_stream_asr.md)
+    - [OpenWebUI](https://github.com/spacemit-com/docs-ai/blob/2d6945a210bee66ab17f44d179e4712b222ba4d7/en/application_tools/openwebui.md)（历史版本）
+    - [SpacemiT AI Lab](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/aicomputer_solution/ailab.md)
+- [AI Robot](https://github.com/spacemit-com/docs-ai/blob/main/en/solutions/airobot_solution_list.md)
+  - [K3](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/index.md)
+    - [1. Platform Overview](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/01-%E5%B9%B3%E5%8F%B0%E6%A6%82%E8%A7%88.md)
+    - [2. Quick Start](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/index.md)
+      - [2.1 Power-On and Boot](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.1-%E4%B8%8A%E7%94%B5%E5%BC%80%E6%9C%BA.md)
+      - [2.2 Flashing](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.2-%E9%95%9C%E5%83%8F%E7%83%A7%E5%BD%95.md)
+      - [2.3 Building and Compilation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.3-%E6%9E%84%E5%BB%BA%E7%BC%96%E8%AF%91.md)
+      - [2.4 Running Examples](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/02-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8/2.4-%E7%A4%BA%E4%BE%8B%E8%BF%90%E8%A1%8C.md)
+    - [3. Reference Solutions](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/index.md)
+      - [3.1 Reachy Mini Desktop Robot](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.1-%E6%A1%8C%E9%9D%A2%E6%9C%BA%E5%99%A8%E4%BA%BAReachy-mini.md)
+      - [3.2 Linksee Wheeled Robot](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.2-%E8%BD%AE%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BALinksee.md)
+      - [3.3 Robotic Arm](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/index.md)
+        - [3.3.1 LeRobot Real-World Training and Inference](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.1-%E7%9C%9F%E6%9C%BA%E8%AE%AD%E7%BB%83%E6%8E%A8%E7%90%86.md)
+        - [3.3.2 LeRobot Simulation Training and Inference](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.2-%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E6%8E%A8%E7%90%86.md)
+        - [3.3.3 LeRobot ONNX Deployment Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.3-ONNX%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md)
+        - [3.3.4 Dice Game](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.3-%E6%9C%BA%E6%A2%B0%E8%87%82/3.3.4-%E6%91%87%E9%AA%B0%E5%AD%90%E6%B8%B8%E6%88%8F.md)
+      - [3.4 Humanoid Robot](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.4-%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BAHumanoid.md)
+      - [3.5 RiVision - Edge AI Video Analytics](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.5-%E6%99%BA%E8%83%BD%E8%A7%86%E9%A2%91%E5%88%86%E6%9E%90Rivision.md)
+      - [3.6 Unitree Go2 Quadruped Robot](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/03-%E5%8F%82%E8%80%83%E6%96%B9%E6%A1%88/3.6-%E5%9B%9B%E8%B6%B3%E6%9C%BA%E5%99%A8%E4%BA%BAUnitree-Go2.md)
+    - [4. AI and Algorithms](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/index.md)
+      - [4.1 Speech](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/index.md)
+        - [4.1.1 ASR](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.1-ASR.md)
+        - [4.1.2 TTS](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.2-TTS.md)
+        - [4.1.3 VAD](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.3-VAD.md)
+        - [4.1.4 Voiceprint](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.1-%E8%AF%AD%E9%9F%B3/4.1.4-%E5%A3%B0%E7%BA%B9.md)
+      - [4.2 Vision](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/index.md)
+        - [4.2.1 Object Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.1-%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B.md)
+        - [4.2.2 Instance Segmentation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.2-%E5%AE%9E%E4%BE%8B%E5%88%86%E5%89%B2.md)
+        - [4.2.3 Human Pose Estimation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.3-%E4%BA%BA%E4%BD%93%E5%A7%BF%E6%80%81.md)
+        - [4.2.4 Face Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.4-%E4%BA%BA%E8%84%B8%E6%A3%80%E6%B5%8B.md)
+        - [4.2.5 Gesture Recognition](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.5-%E6%89%8B%E5%8A%BF%E8%AF%86%E5%88%AB.md)
+        - [4.2.6 Image Classification](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.6-%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BB.md)
+        - [4.2.7 Facial Expression and Emotion Recognition](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.7-%E8%A1%A8%E6%83%85%E4%B8%8E%E6%83%85%E7%BB%AA%E8%AF%86%E5%88%AB.md)
+        - [4.2.8 Action Recognition](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.8-%E8%A1%8C%E4%B8%BA%E8%AF%86%E5%88%AB.md)
+        - [4.2.9 Multi-Object Tracking](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.9-%E5%A4%9A%E7%9B%AE%E6%A0%87%E8%B7%9F%E8%B8%AA.md)
+        - [4.2.10 Face Recognition](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.2-%E8%A7%86%E8%A7%89/4.2.10-%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB.md)
+      - [4.3 Reinforcement Learning](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.3-%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.md)
+      - [4.4 LLM](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.4-LLM.md)
+      - [4.5 Agent](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.5-Agent.md)
+      - [4.6 VLM](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.6-VLM.md)
+      - [4.7 Voice Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/04-AI%E4%B8%8E%E7%AE%97%E6%B3%95/4.7-%E8%AF%AD%E9%9F%B3%E6%8E%A7%E5%88%B6.md)
+    - [5. Robot Development](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/index.md)
+      - [5.1 Machine Perception](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/index.md)
+        - [5.1.1 Object Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.1-%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B.md)
+        - [5.1.2 Face Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.2-%E4%BA%BA%E8%84%B8%E6%A3%80%E6%B5%8B.md)
+        - [5.1.3 Person Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.3-%E4%BA%BA%E5%9E%8B%E6%A3%80%E6%B5%8B.md)
+        - [5.1.4 Body Pose Estimation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.4-%E4%BA%BA%E4%BD%93%E5%A7%BF%E6%80%81.md)
+        - [5.1.5 Gesture Recognition](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.5-%E6%89%8B%E5%8A%BF%E8%AF%86%E5%88%AB.md)
+        - [5.1.6 Instance Segmentation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.6-%E5%AE%9E%E4%BE%8B%E5%88%86%E5%89%B2.md)
+        - [5.1.7 Semantic Segmentation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.7-%E8%AF%AD%E4%B9%89%E5%88%86%E5%89%B2.md)
+        - [5.1.8 Object Tracking](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.8-%E7%9B%AE%E6%A0%87%E8%B7%9F%E8%B8%AA.md)
+        - [5.1.9 Action Recognition](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.1-%E6%9C%BA%E5%99%A8%E6%84%9F%E7%9F%A5/5.1.9-%E5%8A%A8%E4%BD%9C%E8%AF%86%E5%88%AB.md)
+      - [5.2 Motion Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/index.md)
+        - [5.2.1 Chassis Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.1-%E5%BA%95%E7%9B%98%E6%8E%A7%E5%88%B6.md)
+        - [5.2.2 Gimbal Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.2-%E4%BA%91%E5%8F%B0%E6%8E%A7%E5%88%B6.md)
+        - [5.2.3 Gripper Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.3-%E5%A4%B9%E7%88%AA%E6%8E%A7%E5%88%B6.md)
+        - [5.2.4 Robot Arm Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.4-%E6%9C%BA%E6%A2%B0%E8%87%82%E6%8E%A7%E5%88%B6.md)
+        - [5.2.5 Robotic Arm Component Control](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.2-%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6/5.2.5-%E6%9C%BA%E6%A2%B0%E8%87%82%E7%BB%84%E4%BB%B6%E6%8E%A7%E5%88%B6.md)
+      - [5.3 Localization and Navigation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/index.md)
+        - [5.3.1 Cartographer](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.1-cartographer.md)
+        - [5.3.2 slam\_toolbox](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.2-slam_toolbox.md)
+        - [5.3.3 rtabmap](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.3-rtabmap.md)
+        - [5.3.4 ORB-SLAM3](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.3-%E5%AE%9A%E4%BD%8D%E5%AF%BC%E8%88%AA/5.3.4-orbslam3.md)
+        - 5.3.5 SpacemiT VSLAM
+      - [5.4 Path Planning](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.4-%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92/index.md)
+        - [5.4 nav2](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.4-%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92/5.4-nav2.md)
+      - [5.5 Media Transmission](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.5-%E5%AA%92%E4%BD%93%E4%BC%A0%E8%BE%93/index.md)
+        - [5.5.1 Encoding](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.5-%E5%AA%92%E4%BD%93%E4%BC%A0%E8%BE%93/5.5.1-%E7%BC%96%E7%A0%81.md)
+        - [5.5.2 Decoding](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.5-%E5%AA%92%E4%BD%93%E4%BC%A0%E8%BE%93/5.5.2-%E8%A7%A3%E7%A0%81.md)
+      - [5.6 Basic Sensors](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/index.md)
+        - [5.6.2 IMU](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.2-IMU.md)
+        - [5.6.3 Motor](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.3-%E7%94%B5%E6%9C%BA.md)
+        - [5.6.4 Lidar](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.4-%E9%9B%B7%E8%BE%BE.md)
+        - [5.6.5 Button](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.5-%E6%8C%89%E9%94%AE.md)
+        - [5.6.6 Power](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.6-%E7%94%B5%E6%BA%90.md)
+        - [5.6.7 LED](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.7-LED.md)
+        - [5.6.8 IO](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.8-IO.md)
+        - [5.6.9 WiFi](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.9-WiFi.md)
+        - [5.6.11 NFC](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.11-NFC.md)
+        - [5.6.12 Light Sensor](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/05-%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BC%80%E5%8F%91/5.6-%E5%9F%BA%E7%A1%80%E4%BC%A0%E6%84%9F%E5%99%A8/5.6.12-%E5%85%89%E6%84%9F.md)
+    - [6. System and Platform](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/index.md)
+      - [6.1 System Services](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/index.md)
+        - [6.1.1 dma](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/6.1.1-dma.md)
+        - [6.1.2 shm](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/6.1.2-shm.md)
+        - [6.1.3 sys](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.1-%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1/6.1.3-sys.md)
+      - [6.2 Peripherals and Drivers](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/index.md)
+        - [6.2.1 Motor](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.1-%E7%94%B5%E6%9C%BA.md)
+        - [6.2.2 Lidar](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.2-%E9%9B%B7%E8%BE%BE.md)
+        - [6.2.3 IMU](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.3-IMU.md)
+        - [6.2.4 Key](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.4-%E6%8C%89%E9%94%AE.md)
+        - [6.2.5 Light Sensor](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.5-%E5%85%89%E6%84%9F.md)
+        - [6.2.6 IO](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.6-IO.md)
+        - [6.2.7 NFC](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.7-NFC.md)
+        - [6.2.8 WiFi](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.8-WiFi.md)
+        - [6.2.9 LED](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.9-LED.md)
+        - [6.2.10 5G](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.10-5G.md)
+        - [6.2.11 PM](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.11-pm.md)
+        - [6.2.12 Gimbal](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.2-%E5%A4%96%E8%AE%BE%E4%B8%8E%E9%A9%B1%E5%8A%A8/6.2.12-gimbal.md)
+      - [6.3 Multimedia](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/index.md)
+        - [6.3.1 MPP](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/6.3.1-mpp.md)
+        - [Multimedia audio](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/6.3.3-audio.md)
+        - [6.3.4 Audio Algorithm](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.3-%E5%A4%9A%E5%AA%92%E4%BD%93/6.3.4-%E9%9F%B3%E9%A2%91%E7%AE%97%E6%B3%95.md)
+      - [6.4 Real-Time System](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/index.md)
+        - [6.4.1 Real-Time Linux](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/6.4.1-%E5%AE%9E%E6%97%B6Linux.md)
+        - [6.4.2 Real-Time RTOS](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/6.4.2-%E5%AE%9E%E6%97%B6RTOS.md)
+        - [6.4.3 Heterogeneous Communication](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.4-%E5%AE%9E%E6%97%B6%E7%B3%BB%E7%BB%9F/6.4.3-%E5%BC%82%E6%9E%84%E9%80%9A%E4%BF%A1.md)
+      - [6.5 High-Performance Computing Library](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/index.md)
+        - [6.5.1 OpenCV RVV](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.1-OpenCV-RVV.md)
+        - [6.5.2 Eigen RVV](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.2-Eigen-RVV.md)
+        - [6.5.3 OpenBLAS RVV](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.3-OpenBLAS-RVV.md)
+        - [6.5.4 OpenVML RVV](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.5-%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97/6.5.4-OpenVML-RVV.md)
+      - [6.6 ROS2](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/index.md)
+        - [6.6.1 ROS2 Installation](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/6.6.1-ROS2-INSTALL.md)
+        - [6.6.2 ROS2 Camera Sensor Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/06-%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%B9%B3%E5%8F%B0/6.6-ROS2/6.6.2-ROS2-Camera-Usage.md)
+    - [7. Release Notes](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/index.md)
+      - [V20260330](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/7.1-V20260330.md)
+      - [V20260430](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/7.2-V20260430.md)
+      - [V20260530](https://github.com/spacemit-com/docs-ros/blob/main/en/k3/07-%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E/7.3-V20260530.md)
+  - [K1](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/index.md)
+    - [Introduction](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/intro.md)
+    - [Images](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/image.md)
+    - [1. Quick Start](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/index.md)
+      - [1.1 Hardware Overview](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.1_Hardware_Overview/index.md)
+        - [1.1.1 MUSE Pi Pro](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.1_Hardware_Overview/1.1.1_MUSE_Pi_Pro.md)
+      - [1.2 System Flashing](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.2_System_Flashing/index.md)
+        - [1.2.1 MUSE Pi Pro Firmware Flashing](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.2_System_Flashing/1.2.1_MUSE_Pi_Pro.md)
+      - [1.3 Environment Setup](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.3_Environment_Setup.md)
+      - [1.4 Remote Access](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.4_Remote_Access.md)
+      - [1.5 Resources Summary](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.5_Resources_Summary.md)
+      - [1.6 Supported Hardware List](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/01_Quick_start/1.6_Supported_Hardware_List.md)
+    - [2. ROS2\_LXQT Basic Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/index.md)
+      - [2.1 System Feature Overview](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.1_System_Functional_Specification.md)
+      - [2.2 Development Documentation Index](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.2_Detailed_List_of_Development_Documents.md)
+      - [2.3 System Dependency Installation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.3_System_Dependency_Installation.md)
+      - [2.4 Python Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.4_Python_Usage.md)
+      - [2.5 C++ Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.5_CPP_Usage.md)
+      - [2.6 Docker Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.6_Docker_Usage/index.md)
+        - [2.6.1 Docker Environment Setup](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.6_Docker_Usage/2.6.1_Docker_setup.md)
+        - [2.6.2 Node-RED Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.6_Docker_Usage/2.6.2_Node-RED_Usage.md)
+        - [2.6.3 JupyterLab Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.6_Docker_Usage/2.6.3_JupyterLab_Usage.md)
+        - [2.6.4 DemoZoo Container Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.6_Docker_Usage/2.6.4_DemoZoo_Usage.md)
+      - [2.7 Automatic Startup on Boot](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/02_System_configuration/2.7_Automatic_Startup.md)
+    - [3. Basic Application Development](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/index.md)
+      - [3.1 Image Capture and Applications](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/index.md)
+        - [3.1.1 MIPI camera usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/3.1.1_Using_MIPI_Camera.md)
+        - [3.1.2 USB camera usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/3.1.2_Using_USB_Camera.md)
+        - [3.1.3 Using a USB Camera with Python](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.1_Image_Capture_and_Applications/3.1.3_USB_Camera_Python_Usage.md)
+      - [3.2 Audio Capture and Applications](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/index.md)
+        - [Microphone Hardware Setup and Debugging](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.1_Mic_Hardware_Preparation.md)
+        - [Speaker Hardware Setup and Debugging](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.2_Speaker_Hardware_Preparation.md)
+        - [Audio Capture with USB Microphone](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.3_USB_Microphone_Audio_Capture.md)
+        - [Array Microphone Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.2_Audio_Capture_and_Applications/3.2.4_Using_Array_Microphone.md)
+      - [3.3 Pin Applications](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.3_Pin_Applications/index.md)
+        - [3.3.1 Pin Definition Description](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.3_Pin_Applications/3.3.1_Pin_Definitions.md)
+        - [3.3.2 GPIO Usage Instructions](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.3_Pin_Applications/3.3.2_GPIO_Applications.md)
+        - [3.3.3 PWM Usage Instructions](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.3_Pin_Applications/3.3.3_Using_PWM.md)
+        - [3.3.4 I2C Usage Instructions](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.3_Pin_Applications/3.3.4_Using_I2C.md)
+        - [3.3.5 SPI Usage Instructions](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.3_Pin_Applications/3.3.5_Using_SPI_.md)
+      - [3.4 Multimedia Applications](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.4_Multimedia_Applications/index.md)
+        - [3.4.1 JDK Introduction](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.4_Multimedia_Applications/3.4.1_Introduction_to_JDK.md)
+        - [3.4.2 JDK Reference Examples](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.4_Multimedia_Applications/3.4.2_JDK_Reference_Examples.md)
+        - [3.4.3 JDK API Guide (with Python Bindings)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.4_Multimedia_Applications/3.4.3_JDK_API_Descriptions.md)
+      - [3.5 High-Performance Computing Library Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/index.md)
+        - [3.5.1 OpenCV Usage on RVV](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.1_opencv_rvv.md)
+        - [3.5.2 Eigen Usage on RVV](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.2_eigen-rvv.md)
+        - [3.5.3  OpenBLAS RVV Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.3_openblas-rvv.md)
+        - [3.5.4 OpenVML RVV Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.5_High_Performance_Computing_Library/3.5.4_openVML-rvv.md)
+      - [3.6 SDK SDK Integration](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.6_SDK_integration/index.md)
+        - [3.6.1 Depth Camera Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.6_SDK_integration/3.6.1_Depth_Camera.md)
+      - [3.7 Image Processing Acceleration](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.7_Image_processing_acceleration/index.md)
+        - [3.7.1 OpenCL Image Preprocessing Acceleration](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.7_Image_processing_acceleration/3.7.1_opengl_img_preproc_acc.md)
+      - [3.8 RealSense Depth Camera Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.8_realsense_usage/index.md)
+        - [3.8.1 RealSense D4xx Series Depth Camera](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.8_realsense_usage/3.8.1_realsense_D4xx.md)
+        - [3.8.2 RealSense L515 Depth Camera](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/03_Basic_applications/3.8_realsense_usage/3.8.2_realsense_L515.md)
+    - [4. Model Development Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/04_Model_deployment/index.md)
+      - [4.1 Demo Zoo Overview](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/04_Model_deployment/4.1_Demo_Zoo_Overview.md)
+      - [4.2 Python Inference Example](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/04_Model_deployment/4.2_Python_Inference_Example.md)
+      - [4.3 C++ Inference Example](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/04_Model_deployment/4.3_CPP_Inference_Example.md)
+      - [4.4 YOLOv8 Training and Deployment Pipeline](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/04_Model_deployment/4.4_Training_and_Deployment_Pipeline.md)
+    - [5. AI Algorithm Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/index.md)
+      - [5.0 Preliminary Knowledge](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.0_preliminary_knowledge.md)
+      - [5.1 Quick Start](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/index.md)
+        - [5.1.1 Voice Activity Detection (VAD)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.1_Voice_Activity_Detection.md)
+        - [5.1.2 Speech to Text (ASR)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.2_Speech_to_Text.md)
+        - [5.1.3 Large Language Models (LLM)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.3_Large_Language_Models.md)
+        - [5.1.4 Speech Input LLM Output](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.4_Speech_Input_LLM_Output.md)
+        - [5.1.5 Text to Speech (TTS)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.5_Text_to_Speech.md)
+        - [5.1.6 Function Calling](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.6_Function_Call.md)
+        - [5.1.7 Vision Language Model (VLM)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.7_Vision_Language_Model.md)
+        - [5.1.8 LLMDet](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.1_quickly_start/5.1.8_LLMDet.md)
+      - [5.2 AI Framwork Support](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.2_AI_Framework_Support/index.md)
+        - [5.2.1 Ultralytics Usage Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/05_AI_Feature_Experience/5.2_AI_Framework_Support/5.2.1_ultralytics_usage.md)
+    - [6. Robot Application Development](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/index.md)
+      - [6.1 OS Preparation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.1_OS_Preparation/index.md)
+        - [6.1.1 Bianbu Robot Installation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.1_OS_Preparation/6.1.1_Bianbu_Robot_Installation.md)
+        - [6.1.2 ROS2 Installation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.1_OS_Preparation/6.1.2_ROS2_Installation.md)
+      - [6.2 ROS2 API](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/index.md)
+        - [6.2.1 Camera System](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.1_Camera_System/index.md)
+          - [USB Camera Node](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.1_Camera_System/1_USB_Camera_Node.md)
+          - [ROS2 MIPI Camera Node API](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.1_Camera_System/2_ROS_Camera_Coding.md)
+        - [6.2.2 Human-Robot Interaction](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/index.md)
+          - [Message Interface Specifications](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/1_Message_Interface_Description.md)
+          - [Audio Capture Node](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/2_Audio_Acquisition_Node.md)
+          - [VAD Node](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/3_VAD_Node.md)
+          - [ASR Node](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.2_Human-Robot_Interaction/4_ASR_Node.md)
+        - [6.2.3 Robot Perception](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.3_Robot_Perception/index.md)
+        - [6.2.4 Sensor System](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.4_Sensor_System/index.md)
+          - [Lidar Usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.4_Sensor_System/1_Using_LiDAR.md)
+          - [CMP10A IMU usage](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.2_ROS2_API/6.2.4_Sensor_System/2_CMP10A_IMU.md)
+      - [6.3 Visual DNN Library](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/index.md)
+        - [6.3.1 Object Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.1_Object_Detection/index.md)
+          - [YOLO](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.1_Object_Detection/6.3.1.1_YOLO.md)
+        - [6.3.2 Image Classification](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.2_Image_Classification/index.md)
+          - [mobilenetv2](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.2_Image_Classification/6.3.2.1_mobilenetv2.md)
+        - [6.3.3 Image Segmentation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.3_Image_Segmentation/index.md)
+          - [UNet](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.3_Visual_DNN_Library/6.3.3_Image_Segmentation/6.3.3.1_unet.md)
+      - [6.4 Robot Algorithm Library](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/index.md)
+        - [6.4.1 Robot Perception](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/index.md)
+          - [Human Pose Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/1_pose_detection.md)
+          - [YOLO-World Object Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/2_yoloworld_detection.md)
+          - [Mobile Robot Human Following](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/3_Robot_Human_Following.md)
+          - [OCR (Optical Character Recognition)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/4_OCR.md)
+          - [YOLOE Object Detection](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.1_Robot_Perception/5_YOLOE_Detection.md)
+        - [6.4.2 Human-Robot Interaction](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/index.md)
+          - [Automatic Speech Recognition (ASR)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/1_Speech_to_Text.md)
+          - [Text-to-Speech (TTS)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/Text_To_Speech.md)
+          - [LLM Chat Module](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/2_LLM_Applications.md)
+          - [Sound Localization](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.2_Human-Robot_Interaction/3_circle_mic_sound_location.md)
+        - [6.4.3 Map Building and Navigation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/index.md)
+          - [SLAM](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/1_SLAM_Mapping.md)
+          - [Navigation2](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/2_Navigation2.md)
+          - [VSLAM (SVO Series)](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/3_VSLAM.md)
+          - [Dynamic Object Following](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/4_Dynamic_Object_Following.md)
+          - [VSLAM Based on RTAB-Map](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.3_SLAM_And_Navigation/5_RTAB%E2%80%90Map_VSLAM.md)
+        - [6.4.4 AI Robotic Arm](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.4_AI_Robotic_Arm/index.md)
+          - [LeRobot User Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.4_AI_Robotic_Arm/1_lerobot.md)
+        - [6.4.5 Control Protocols](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.5_Control_Protocol/index.md)
+          - [Control Motor Based on EtherCAT](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.4_Robot_Application_Module/6.4.5_Control_Protocol/Ethercat_motor_driver.md)
+      - [6.5 Robot Application Cases](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/index.md)
+        - [Human-Robot Interaction](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.1_human-robot-interaction/index.md)
+          - [Human-Following AGV](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.1_human-robot-interaction/1_agv-follow.md)
+          - [Smart Retail with Robotic Arm](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.1_human-robot-interaction/2_smart-retail.md)
+        - [Environmental Perception](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.2_environmental-perception/index.md)
+          - [AGV Mapping and Navigation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.2_environmental-perception/1_slam%26navigation.md)
+        - [Large Languange Model](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.3_large-language-model/index.md)
+          - [AI Chatbot](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.3_large-language-model/1_ai-chat.md)
+        - [Wheeltec ROS Differential Drive Robot Adaptation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.4_WHEELTEC-robot-adaptation/index.md)
+          - [Wheeltec ROS Differential Drive Robot Adaptation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.5_Robot_Application_Cases/6.5.4_WHEELTEC-robot-adaptation/1_adaptation-for-WHEELTEC-robot.md)
+      - [6.6 Robot Simulation Development](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.6_Robot_Simulation_Development/index.md)
+        - [6.6.1 Isaac Sim Simulation Mapping](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.6_Robot_Simulation_Development/6.6.1_Isaac_ROS_VSLAM.md)
+        - [6.6.2 Isaac Sim Simulation Navigation](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.6_Robot_Simulation_Development/6.6.2_Isaac_ROS_Navigation.md)
+      - [6.7 ROS2 Common ROS2 Functions Guide](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.7_ROS2_Development_Tool_Usage/index.md)
+        - [6.7.1 ROS 2 RViz2 Visualization on Windows](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/06_Robot_development/6.7_ROS2_Development_Tool_Usage/6.7.1_Windows_ros2_rviz2.md)
+    - [7. Advanced Development](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/07_Advanced_development/index.md)
+      - [7.2 perf + FlameGraph Tutorial](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/07_Advanced_development/7.2_perf.md)
+      - [7.1 Model Quantization Development](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/07_Advanced_development/7.1_Model_Quantization.md)
+      - [7.3 Netdata Tutorial](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/07_Advanced_development/7.3_netdata.md)
+    - [FAQ](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/faqs.md)
+    - [Appendix](https://github.com/spacemit-com/docs-ros/blob/main/en/k1/Appendix.md)

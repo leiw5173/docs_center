@@ -15,7 +15,8 @@ const belongsToColumn = (id, column) => id === column || id.startsWith(`${column
 function verifySource(source, context) {
     if (!source || !languages.includes(source.language) || !isRepository(source.repository) ||
         !isPath(source.repositoryPath) || !source.repositoryPath.startsWith(`${source.language}/`) ||
-        !source.repositoryPath.endsWith('.md') || !isPath(source.sourcePath) || !source.sourcePath.endsWith('.md')) {
+        !source.repositoryPath.endsWith('.md') || !isPath(source.sourcePath) || !source.sourcePath.endsWith('.md') ||
+        (source.githubRevision !== undefined && !/^[a-f0-9]{40}$/.test(source.githubRevision))) {
         throw Error(`Invalid Markdown source for ${context}`);
     }
 }
