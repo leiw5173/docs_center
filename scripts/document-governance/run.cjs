@@ -11,6 +11,7 @@ const {onboardingFile,validateOnboarding,buildOnboarding,onboardingFiles}=requir
 const {bundleLocation,candidateLocation,makeBundle,validateBundle,candidateFiles}=require('./release-bundle.cjs');
 const {reconcileSource}=require('./reconcile-source.cjs');
 const {documentChanges}=require('./document-changes.cjs');
+const {githubDirectory,sourceInventory,verifyDirectory}=require('./directory-regression.cjs');
 const root=path.resolve(__dirname,'../..');
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const encode=value=>encodeURIComponent(value);
@@ -518,6 +519,8 @@ async function publish(registry,temp) {
 async function backendPreview() {
   const event=read(process.env.GITHUB_EVENT_PATH),pr=event.pull_request,repo=process.env.GITHUB_REPOSITORY;
   if(!pr||pr.head.repo.full_name!==repo||!/^[a-f0-9]{40}$/.test(pr.head.sha))throw Error('Unexpected candidate preview origin');
+  const reviewedDirectory=await githubDirectory(repo,pr.head.sha,process.env.GH_TOKEN);
+  const checkDirectory=reviewedDirectory.schemaVersion===2&&reviewedDirectory.registrationMode==='directory';
   const remoteFile=async file=>{const content=await api(`/repos/${repo}/contents/${file}?ref=${pr.head.sha}`);return JSON.parse(Buffer.from(content.content,'base64').toString());};
   const onboarding=pr.head.ref.startsWith('document-registration/');let registration,manifests;
   if(onboarding){registration=await remoteFile('document-center/registry.json');const file=onboardingFile(pr.head.ref);if(registration.change?.onboarding!==file)throw Error('Unexpected onboarding preview path');const bundle=await remoteFile(file);validateOnboarding(registration,bundle);manifests=bundle.releases;}
@@ -556,6 +559,27 @@ async function backendPreview() {
     const treeResponse=await fetch(treeUrl,{redirect:'error',signal:AbortSignal.timeout(30000)});
     const tree=treeResponse.ok?(await treeResponse.json()).data:null;
     if(!Array.isArray(tree)) throw Error('Candidate document catalog is unavailable');
+    if(checkDirectory){
+      const language=manifest.language,other=language==='zh'?'en':'zh';
+      const navigationUrl=new URL(`/document-previews/${digest}/api/document/get-navigation-tree`,siteUrl);
+      navigationUrl.search=new URLSearchParams({language,presentation:'portal'});
+      const otherUrl=new URL(treeUrl);otherUrl.searchParams.set('language',other);
+      const fetchTree=async endpoint=>{
+        const result=await fetch(endpoint,{redirect:'error',signal:AbortSignal.timeout(30000)});
+        if(!result.ok)throw Error(`Candidate directory evidence is unavailable: HTTP ${result.status}`);
+        return (await result.json()).data;
+      };
+      const [actualNavigation,otherSources]=await Promise.all([fetchTree(navigationUrl),fetchTree(otherUrl)]);
+      const declared=new Set(manifest.scopes.flatMap(scope=>[...previews.declaredDocuments(scope,language)].map(file=>
+        `${scope.prefix}/${file.split('/').slice(1).join('/')}`)));
+      const result=verifyDirectory(reviewedDirectory,{[language]:actualNavigation},{
+        languages:[language],available:{[language]:sourceInventory(tree),[other]:sourceInventory(otherSources)},declared:{[language]:declared},
+      });
+      fs.writeFileSync(path.join(path.dirname(path.resolve(out)),`directory-${language}.json`),
+        JSON.stringify({githubCommit:pr.head.sha,...result},null,2)+'\n',{mode:0o600});
+      if(!result.ok)throw Error(`预览目录与 GitHub 固定配置不一致（${language}）：`+
+        result.issues.slice(0,12).map(f=>`${f.code} ${f.id??'root'}`).join('、'));
+    }
     const visible=new Set();
     const visit=nodes=>{for(const node of nodes){if(!node.isDirectory)visible.add(node.path);visit(node.children||[]);}};
     visit(tree);
@@ -578,4 +602,4 @@ async function main(){
   try{switch(process.argv[2]){case 'candidate':return await candidate(registry,temp);case 'reconcile-sources':return await reconcileSources(registry,temp);case 'registration':return await registration(registry);case 'governance-change':return await governanceChange();case 'validate-registry':return validateRegistry(registry);case 'check-registration':return checkRegistration(registry,temp);case 'check-onboarding':return checkOnboarding(registry,temp);case 'check':return await check(registry,temp);case 'check-release':return await checkRelease(registry,temp);case 'backend-preview':return await backendPreview();case 'publish':return await publish(registry,temp);case 'report-stage':return await require('./report.cjs').reportStage(api,{repository:process.env.GITHUB_REPOSITORY,event:read(process.env.GITHUB_EVENT_PATH),needs:JSON.parse(process.env.DOCUMENT_JOB_RESULTS||'{}'),runId:process.env.GITHUB_RUN_ID});default:throw Error('Use candidate, registration, governance-change, validate-registry, check-registration, check --manifest FILE, backend-preview, publish, or report-stage');}}finally{fs.rmSync(temp,{recursive:true,force:true});}
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1;});
-module.exports={cloneSources,registrationFromIssue,registration,candidate,writeCandidate,checkRegistration};
+module.exports={cloneSources,registrationFromIssue,registration,candidate,writeCandidate,checkRegistration,backendPreview};

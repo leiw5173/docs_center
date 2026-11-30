@@ -19,7 +19,7 @@
 
 `document-center/registry.json` 登记来源、语言、目标栏目和路径前缀。维护人员按[接入填写指南](repository-registration.md)提交 Issue，由自动流程生成接入 PR，文档团队核对登记及首版内容后合并。来源标识、地址前缀和兼容目录层级在新接入时自动生成，调整已有来源时沿用原值，不通过普通接入隐式迁移。
 
-接入表单只选择一个中文“目标分类”，按[分类目录表](category-catalog.md)关联栏目、子类节点 ID 和完整路径。分类登记保存在 `document-center/categories.json`，分类新增或调整先由文档团队通过反馈协调确认；修改分类登记不等于自动创建网站目录。旧版 Issue 的技术字段继续兼容，但不得借此改写已有身份或地址。
+接入表单选择一个中文「目标分类」，系统从 `document-center/categories.json` 关联栏目、子类节点 ID 和完整路径。[完整目录](category-catalog.md)提供中英文层级和 GitHub 正文来源。分类新增或调整先由文档团队通过反馈协调确认。旧版 Issue 的技术字段继续兼容，已有身份或地址通过迁移流程调整。
 
 每个发布 PR 提交 `document-center/releases/<language>/<groupId>.json`，包含来源固定 SHA、逐文件 SHA-256、引用、标题、排序、版本、资源哈希和人工确认清单。静态 HTML/正文只存 CI Artifact 或执行方存储，不提交到治理仓库。
 

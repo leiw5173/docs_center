@@ -2,7 +2,7 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path'),yaml=require('js-yaml');
 const {registrationFromIssue}=require('../../scripts/document-governance/registration.cjs');
-const catalog=require('../../document-center/categories.json');
+const {activeTargets,label}=require('../../scripts/document-governance/categories.cjs');
 const registry=require('../../document-center/registry.json');
 const body=fields=>Object.entries(fields).map(([k,v])=>`### ${k}\n\n${v}\n`).join('\n');
 const fields={'来源仓库':'example/docs-new','语言':'zh','目标分类':'应用案例 / 教学与实践'};
@@ -52,15 +52,14 @@ test('unknown or missing classification never silently falls back to a top-level
   assert.throws(()=>registrationFromIssue(body({...fields,'目标分类':'应用案例 / 不存在'}),registry),/分类表/);
   assert.throws(()=>registrationFromIssue(body({'来源仓库':'example/new','语言':'zh'}),registry),/请选择目标分类/);
 });
-test('every selectable category maps to a unique registered location and matches the handoff table',()=>{
+test('every selectable category maps to a unique registered location',()=>{
   const root=path.resolve(__dirname,'../..');
   const form=yaml.load(fs.readFileSync(path.join(root,'.github/ISSUE_TEMPLATE/document-registration.yml'),'utf8'));
   const options=form.body.find(f=>f.id==='category').attributes.options;
-  assert.deepEqual(options,catalog.categories.map(c=>c.path.join(' / ')));
-  assert.equal(new Set(options).size,options.length);assert.equal(new Set(catalog.categories.map(c=>c.id)).size,options.length);
-  const table=fs.readFileSync(path.join(root,'docs/category-catalog.md'),'utf8');
-  for(const c of catalog.categories){const entry=registrationFromIssue(body({...fields,'目标分类':c.path.join(' / ')}),registry);assert.equal(entry.column,c.column);assert.equal(entry.parentNavigationId,c.id);assert.deepEqual(entry.navigationPath,c.path);assert.ok(table.includes(c.id));assert.ok(table.includes(c.path.join(' / ')));}
-  assert.ok(catalog.categories.every(c=>c.path.length<=2));
+  assert.deepEqual(options,activeTargets.map(label));
+  assert.equal(new Set(options).size,options.length);assert.equal(new Set(activeTargets.map(c=>c.id)).size,options.length);
+  for(const c of activeTargets){const entry=registrationFromIssue(body({...fields,'目标分类':label(c)}),registry);assert.equal(entry.column,c.column);assert.equal(entry.parentNavigationId,c.id);assert.deepEqual(entry.navigationPath,c.path);}
+  assert.ok(activeTargets.every(c=>c.path.length<=2));
   assert.ok(options.includes('操作系统 / Bianbu'));
   for(const label of ['登记 ID','目标路径前缀','目录层级 rootDep','子类节点 ID','分类路径','目标栏目'])assert.ok(!form.body.some(f=>f.attributes?.label===label));
 });

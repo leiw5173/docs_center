@@ -225,6 +225,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DOCUMENT_PREVIEW_URL: ${{ secrets.DOCUMENT_PREVIEW_URL }}
           DOCUMENT_PREVIEW_TOKEN: ${{ secrets.DOCUMENT_PREVIEW_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.staging.outcome != 'skipped' && steps.staging.outcome != ''
+        with:
+          name: directory-regression-${{ github.event.pull_request.head.sha }}
+          path: ${{ runner.temp }}/backend-preview/directory-*.json
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Install browser for deployed preview review
         if: steps.staging.outputs.preview_ready == 'true'
         run: npx --no-install playwright install --with-deps chromium

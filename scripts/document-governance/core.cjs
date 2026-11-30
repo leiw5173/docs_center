@@ -9,6 +9,7 @@ const yaml = require('js-yaml');
 const {checkReport,reportMarkdown}=require('./check-report.cjs');
 const {migrations}=require('./migrations.cjs');
 const {directoryMetadata}=require('./preview-sites.cjs');
+const {supportedColumns}=require('./categories.cjs');
 const md = new MarkdownIt({html: false, linkify: false});
 const sha = data => crypto.createHash('sha256').update(data).digest('hex');
 const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -29,7 +30,7 @@ function validateRegistry(registry) {
     if (ids.has(r.id) || repos.has(r.repository)) throw Error('Duplicate repository registration');
     ids.add(r.id); repos.add(r.repository);
     if (!Array.isArray(r.languages) || !r.languages.length || r.languages.some(l=>!['zh','en'].includes(l)) || new Set(r.languages).size!==r.languages.length) throw Error('Invalid registered languages');
-    if (!['hardware','os','ai','cases','tools'].includes(r.column) || !r.branch || !Number.isInteger(r.rootDep) || r.rootDep<1) throw Error('Missing column, branch or rootDep');
+    if (!supportedColumns.has(r.column) || !r.branch || !Number.isInteger(r.rootDep) || r.rootDep<1) throw Error('Missing column, branch or rootDep');
     if(!/^[A-Za-z0-9][A-Za-z0-9_./-]*$/.test(r.branch)||r.branch.includes('..')||r.branch.includes('//')||r.branch.endsWith('/'))throw Error('Invalid source branch');
     if(r.parentNavigationId!==undefined && (typeof r.parentNavigationId!=='string'||!r.parentNavigationId||r.parentNavigationId.length>256||!/^[\w/-]+$/.test(r.parentNavigationId)||r.parentNavigationId.split('/').some(p=>!p||p==='..')))throw Error('Invalid target category ID');
     if(r.navigationPath!==undefined && (!Array.isArray(r.navigationPath)||!r.navigationPath.length||r.navigationPath.length>12||r.navigationPath.some(p=>typeof p!=='string'||!p.trim()||p.length>100||/[\x00-\x1f]/.test(p))))throw Error('Invalid target category path');

@@ -1,24 +1,144 @@
-const fs=require('node:fs'),path=require('node:path'),yaml=require('js-yaml');
-const root=path.resolve(__dirname,'../..');
-const catalog=require('../../document-center/categories.json');
-const names={hardware:'硬件',os:'操作系统',ai:'AI软件栈',cases:'应用案例',tools:'常用工具'};
-const ids=new Set(),labels=new Set();
-if(catalog.schemaVersion!==1||!Array.isArray(catalog.categories)||!catalog.categories.length)throw Error('Missing category catalog');
-for(const c of catalog.categories){
-  if(!names[c.column]||typeof c.id!=='string'||!/^[\w/-]+$/.test(c.id)||c.id.split('/').some(p=>!p||p==='..')||!Array.isArray(c.path)||!c.path.length||c.path.length>2||c.path[0]!==names[c.column]||c.path.some(p=>typeof p!=='string'||!p.trim()||/[|\r\n]/.test(p)))throw Error('Invalid category: use a top-level column or its direct subcategory');
-  const label=c.path.join(' / ');if(ids.has(c.id)||labels.has(label))throw Error('Duplicate category');ids.add(c.id);labels.add(label);
+const fs = require('node:fs');
+const path = require('node:path');
+const yaml = require('js-yaml');
+const { activeTargets, catalog, children, directoryTargets, label, navigation } = require('./categories.cjs');
+const { repositories } = require('../../document-center/registry.json');
+
+const root = path.resolve(__dirname, '../..');
+const formFile = path.join(root, '.github/ISSUE_TEMPLATE/document-registration.yml');
+const docFile = path.join(root, 'docs/category-catalog.md');
+const branches = new Map(repositories.map(({ repository, branch }) => [repository.toLowerCase(), branch]));
+const formText = fs.readFileSync(formFile, 'utf8');
+const form = yaml.load(formText);
+const field = form.body.find(entry => entry.id === 'category');
+if (!field || field.type !== 'dropdown') throw Error('Missing category selector');
+
+function formWithTargets(targets) {
+    field.attributes.options = targets.map(label);
+    return yaml.dump(form, { lineWidth: 120, noRefs: true });
 }
-const formFile=path.join(root,'.github/ISSUE_TEMPLATE/document-registration.yml');
-const formText=fs.readFileSync(formFile,'utf8'),form=yaml.load(formText);
-const field=form.body.find(f=>f.id==='category');if(!field||field.type!=='dropdown')throw Error('Missing category selector');
-field.attributes.options=[...labels];
-const nextForm=yaml.dump(form,{lineWidth:120,noRefs:true});
-const docFile=path.join(root,'docs/category-catalog.md'),doc=fs.readFileSync(docFile,'utf8');
-const start='<!-- categories:start -->',end='<!-- categories:end -->';
-if(doc.split(start).length!==2||doc.split(end).length!==2||doc.indexOf(start)>doc.indexOf(end))throw Error('Missing category table markers');
-const table='| 目标分类（表单显示） | 栏目 | 子类节点 ID（自动填写，无需抄写） |\n| --- | --- | --- |\n'+catalog.categories.map(c=>`| ${c.path.join(' / ')} | ${names[c.column]} | \`${c.id}\` |`).join('\n');
-const nextDoc=doc.slice(0,doc.indexOf(start)+start.length)+'\n\n'+table+'\n\n'+doc.slice(doc.indexOf(end));
-const changed=[[formFile,formText,nextForm],[docFile,doc,nextDoc]].filter(([,old,next])=>old!==next);
-if(process.argv.includes('--check')){if(changed.length)throw Error('分类表或表单未同步，请运行 npm run sync:categories');}
-else for(const [file,,next] of changed)fs.writeFileSync(file,next);
-console.log(`Category catalog ${process.argv.includes('--check')?'checked':'synchronized'}: ${catalog.categories.length} locations`);
+
+const escape = text => text.replace(/[\\\[\]_*\x60]/g, '\\$&')
+    .replace(/^(\d{1,9})([.)])(?=\s|$)/, '$1\\$2')
+    .replace(/^([+#-])(?=\s|$)/, '\\$1')
+    .replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const escapeHtml = text => text.replace(/[&<>"]/g, char =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]);
+const segment = part => encodeURIComponent(part).replace(/[!'()*]/g, char =>
+    '%' + char.charCodeAt(0).toString(16).toUpperCase());
+const encodePath = file => file.split('/').map(segment).join('/');
+const binding = entry => entry.overviewSource || entry.source;
+const conditions = {
+    'source-published': '待对应语言正文发布',
+    'child-published': '待至少一个下级文档发布',
+    'source-or-child-published': '待有介绍或可读子项',
+};
+const languageIndexText = {
+    zh: ['分类概述', '从下面各栏目的概述进入对应文档。'],
+    en: ['Category overviews', 'Open a category overview to find its documentation.'],
+};
+
+function sourceLink(source, kind) {
+    const repository = source.repository.toLowerCase();
+    const file = encodePath(source.repositoryPath);
+    if (repository === catalog.governanceRepository.toLowerCase()) return '../' + file;
+    const origin = 'https://github.com/' + source.repository;
+    const ref = source.githubRevision || branches.get(repository);
+    return ref ? `${origin}/${kind}/${segment(ref)}/${file}` : origin;
+}
+
+function directoryLink(entry, tree) {
+    const source = binding(entry);
+    if (source) return sourceLink(source, 'blob');
+    if (entry.kind !== 'directory') return null;
+
+    const pending = [...(tree.get(entry.id) || [])];
+    const descendants = [];
+    for (const child of pending) {
+        const childSource = binding(child);
+        if (childSource) descendants.push(childSource);
+        pending.push(...(tree.get(child.id) || []));
+    }
+    const first = descendants[0];
+    if (!first || descendants.some(item => item.repository.toLowerCase() !== first.repository.toLowerCase())) return null;
+
+    const folders = descendants.map(item => path.posix.dirname(item.repositoryPath).split('/'));
+    const common = folders[0].slice();
+    for (const folder of folders) {
+        while (common.length && (common.length > folder.length ||
+            common.some((part, index) => part !== folder[index]))) common.pop();
+    }
+    return common.length ? sourceLink({ repository: first.repository, repositoryPath: common.join('/') }, 'tree') : null;
+}
+
+function governanceIndexes() {
+    return Object.entries(languageIndexText).map(([language, [heading, introduction]]) => {
+        const overviewLinks = children[language].get(null).flatMap(entry => {
+            const source = entry.overviewSource;
+            if (source?.repository.toLowerCase() !== catalog.governanceRepository.toLowerCase()) return [];
+            const href = path.posix.relative(language, source.repositoryPath);
+            return [`- [${escape(entry.title)}](${href})`];
+        });
+        const file = path.join(root, language, 'index.md');
+        const text = [`# ${heading}`, '', introduction, '', '<!-- Generated by npm run sync:categories -->', '',
+            ...overviewLinks, ''].join('\n');
+        return [file, fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null, text];
+    });
+}
+
+function renderNavigation() {
+    const output = ['# 文档中心目录表', ''];
+    const suffix = entry => [
+        entry.showWhen ? `（${conditions[entry.showWhen]}）` : '',
+        binding(entry)?.githubRevision ? '（历史版本）' : '',
+    ].join('');
+    for (const [language, name] of [['zh', '中文'], ['en', 'English']]) {
+        const tree = children[language];
+        const render = (entry, depth) => {
+            const title = escape(entry.title);
+            const link = directoryLink(entry, tree);
+            output.push(`${'  '.repeat(depth)}- ${link ? `[${title}](${link})` : title}${suffix(entry)}`);
+            for (const child of tree.get(entry.id) || []) render(child, depth + 1);
+        };
+        output.push(`## ${name}`, '');
+        for (const entry of tree.get(null)) {
+            const subdirectories = tree.get(entry.id);
+            if (!subdirectories?.length) {
+                render(entry, 0);
+                output.push('');
+                continue;
+            }
+            const title = escapeHtml(entry.title);
+            const link = directoryLink(entry, tree);
+            const summary = link ? `<a href="${escapeHtml(link)}">${title}</a>` : title;
+            output.push('<details>', `<summary>${summary}${escapeHtml(suffix(entry))}</summary>`, '');
+            for (const child of subdirectories) render(child, 0);
+            output.push('', '</details>', '');
+        }
+    }
+    return output.join('\n');
+}
+
+for (const index of Object.values(navigation)) {
+    for (const entry of index.values()) {
+        for (const source of [entry.source, entry.overviewSource]) {
+            if (source?.repository.toLowerCase() === catalog.governanceRepository.toLowerCase() &&
+                !fs.statSync(path.join(root, source.repositoryPath), { throwIfNoEntry: false })?.isFile()) {
+                throw Error(`Missing governance Markdown source: ${source.repositoryPath}`);
+            }
+        }
+    }
+}
+
+if (process.argv.includes('--directory-form')) {
+    process.stdout.write(formWithTargets(directoryTargets));
+} else {
+    const doc = fs.readFileSync(docFile, 'utf8');
+    const updatedDoc = renderNavigation();
+    const changed = [[formFile, formText, formWithTargets(activeTargets)], [docFile, doc, updatedDoc], ...governanceIndexes()]
+        .filter(([, before, after]) => before !== after);
+    const check = process.argv.includes('--check');
+    if (check && changed.length) throw Error('分类表或表单未同步，请运行 npm run sync:categories');
+    for (const [file, , text] of changed) fs.writeFileSync(file, text);
+    console.log(`Category catalog ${check ? 'checked' : 'synchronized'}: ${activeTargets.length} active, ${directoryTargets.length} from the directory`);
+}
