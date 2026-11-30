@@ -1,5 +1,5 @@
 const {validateRegistry}=require('./core.cjs');
-const catalog=require('../../document-center/categories.json');
+const {activeTargets,label}=require('./categories.cjs');
 
 function registrationFromIssue(body,registry={repositories:[]}) {
   const fields={};let name=null;
@@ -21,9 +21,9 @@ function registrationFromIssue(body,registry={repositories:[]}) {
   const selected=value('目标分类');
   let placement;
   if(selected) {
-    const matches=catalog.categories.filter(c=>c.path.join(' / ')===selected);
-    if(matches.length!==1)throw Error('目标分类不在当前分类表中，请重新选择；新增分类需先提交分类申请');
-    const c=matches[0];placement={column:c.column,parentNavigationId:c.id,navigationPath:[...c.path]};
+    const c=activeTargets.find(target=>label(target)===selected);
+    if(!c)throw Error('目标分类不在当前分类表中，请重新选择；新增分类需先提交分类申请');
+    placement={column:c.column,parentNavigationId:c.id,navigationPath:[...c.path]};
   }else if(value('目标栏目')) {
     // Old submitted issues remain readable; new forms never ask for these internals.
     placement={column:value('目标栏目'),...(value('子类节点 ID')?{parentNavigationId:value('子类节点 ID')}:{}),...(value('分类路径')?{navigationPath:value('分类路径').split('/').map(p=>p.trim()).filter(Boolean)}:{})};
