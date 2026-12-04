@@ -1,21 +1,71 @@
-name: 文档反馈与治理调整
-description: 由文档团队协调正文修正、地址迁移、标签与版本归档
-title: '[文档反馈] '
+name: 文档反馈 / Documentation feedback
+description: 报告现有文档的问题，包括内容、翻译、链接和目录。 Report an issue with existing documentation.
+title: "[文档反馈] "
 body:
   - type: markdown
     attributes:
-      value: 本表单由文档团队人工协调，不会直接修改正文、目录或发布内容。分类申请请先查看[分类目录表](https://github.com/leiw5173/docs_center/blob/main/docs/category-catalog.md)；说明父分类、名称、内容范围、来源仓库和负责人。
+      value: |
+        如果你已经准备好修正，可以在文档所属的业务仓库提交 PR。建议新增教程、示例或 Q&A 时，请使用[新增内容建议](https://github.com/leiw5173/docs_center/issues/new?template=document-content-suggestion.yml)。
+
+        If you have a fix, open a pull request in the repository that owns the document. To suggest a new guide, example, or Q&A entry, use the [new content form](https://github.com/leiw5173/docs_center/issues/new?template=document-content-suggestion.yml).
+
+        申请分类调整时，请参考[分类目录表](https://github.com/leiw5173/docs_center/blob/main/docs/category-catalog.md)，注明父分类、名称、内容范围、来源仓库和负责人。
+
+        For category changes, refer to the [category catalog](https://github.com/leiw5173/docs_center/blob/main/docs/category-catalog.md) and list the parent category, name, content scope, source repository, and maintainer.
   - type: input
     id: document
-    attributes: {label: 文档或发布 PR, description: 填写文档地址或发布 PR 链接；分类申请填写来源仓库或现有父分类页面地址}
-    validations: {required: true}
+    attributes:
+      label: 文档地址 / Documentation URL
+      description: 从正文页打开时自动填写。从 GitHub 或 README 打开时，填写页面、栏目、来源仓库或发布 PR 链接。 Prefilled when opened from a documentation page. Otherwise, link the relevant page, section, source repository, or release PR.
+    validations:
+      required: true
   - type: dropdown
     id: kind
     attributes:
-      label: 问题类型
-      options: [正文或资源错误, 目录链接错误, 分类新增或调整, 地址迁移映射, 标签调整, 版本归档, 其他]
-    validations: {required: true}
+      label: 问题类型 / Issue type
+      options:
+        - 错别字或表述 / Typos or wording
+        - 翻译错误或缺译 / Translation error or missing translation
+        - 正文或资源错误 / Incorrect content or resources
+        - 目录链接错误 / Broken navigation link
+        - 分类新增或调整 / Category addition or change
+        - 地址迁移映射 / Redirect mapping
+        - 标签调整 / Tag change
+        - 版本归档 / Version archiving
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: 章节或原文 / Section or excerpt
+      description: 填写小节标题、锚点或有问题的一小段原文。 Share a heading, anchor, or short excerpt.
   - type: textarea
     id: details
-    attributes: {label: 问题与期望结果}
-    validations: {required: true}
+    attributes:
+      label: 发现的问题 / What is the issue?
+      description: 说明哪里有问题。涉及失效的图片、下载链接或命令时，请贴出对应内容。 Describe the issue and include the affected asset URL or command where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 / Expected result
+      description: 说明你希望看到的内容或结果。知道正确写法时，可以直接贴出建议。 Describe what you expect to see and include suggested wording if you have it.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 适用环境 / Platform and version
+      description: 按需填写板卡、操作系统、SDK 或工具版本。 Include the relevant board, operating system, SDK, or tool version.
+  - type: textarea
+    id: references
+    attributes:
+      label: 补充资料 / Supporting information
+      description: 可附对应译文、截图、参考链接、复现步骤或最小示例。 Add a translation link, screenshot, reference, reproduction steps, or minimal example if helpful.
+  - type: textarea
+    id: metadata
+    attributes:
+      label: 文档来源 / Documentation source
+      description: 从正文页打开时自动填写来源仓库、源文件、语言和版本等信息。其他入口可留空。 Prefilled with source details when opened from a documentation page. Optional for other entry points.

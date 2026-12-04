@@ -1,0 +1,49 @@
+name: 新增文档或 Q&A 建议 / New documentation or Q&A suggestion
+description: 建议新增教程、参考资料、示例或 Q&A 条目。 Propose a new guide, reference, example, or Q&A entry.
+title: "[文档建议] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请说明想补充的内容，以及它能帮助哪些读者解决什么问题。修正现有页面请走[文档反馈](https://github.com/leiw5173/docs_center/issues/new?template=document-feedback.yml)。
+
+        Tell us what to add, who needs it, and what it would help them do. To suggest a fix for an existing page, use [documentation feedback](https://github.com/leiw5173/docs_center/issues/new?template=document-feedback.yml).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 内容类型 / Content type
+      options:
+        - 教程或操作指南 / Tutorial or how-to guide
+        - 技术参考 / Technical reference
+        - 示例或案例 / Example or use case
+        - Q&A 条目 / Q&A entry
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: 产品或栏目 / Product or section
+      description: 填写相关产品、平台或希望新增内容的栏目。 Name the product, platform, or section where the content belongs.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议内容 / Proposal
+      description: 说明要补充什么、目标读者和使用场景。建议新增 Q&A 时，请写出具体问题。 Describe what to add, who needs it, and when. For a Q&A entry, include the question.
+    validations:
+      required: true
+  - type: dropdown
+    id: languages
+    attributes:
+      label: 建议语言 / Suggested languages
+      multiple: true
+      options:
+        - 中文 / Chinese
+        - English / 英文
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考资料或答案 / References or proposed answer
+      description: 可以填写适用版本、现有文档链接、示例或建议答案。 Include applicable versions, related pages, examples, or a proposed answer if available.
